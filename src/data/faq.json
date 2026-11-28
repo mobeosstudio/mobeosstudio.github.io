@@ -2,7 +2,7 @@
  "en": [
   {
    "q": "What is Knitmetry and what do I need to run it?",
-   "a": "Knitmetry is an Android app that works out a knitting pattern from your own measurements and your gauge. You get step-by-step instructions, a schematic with your numbers on it, a row counter inside the pattern and a PDF. There is no account to create, and the app itself makes no network requests, so it works without a connection; the internet is only needed to buy or check a subscription."
+   "a": "Knitmetry is an Android app that works out a knitting pattern from your own measurements and your gauge. You get step-by-step instructions, a schematic with your numbers on it, a row counter inside the pattern and a PDF. There is no account to create. The app does not send your measurements or projects anywhere; from the network it only downloads articles from the studio's website, and it needs the internet to buy or check a subscription. Calculations work without a connection."
   },
   {
    "q": "Which garments can it calculate?",
@@ -68,7 +68,7 @@
   },
   {
    "q": "Куда попадают мои мерки и проекты?",
-   "a": "Аккаунта в приложении нет, сетевых запросов оно не делает, к нам ваши мерки не попадают. Проекты хранятся на устройстве, при этом включено стандартное резервное копирование Android в ваш Google Диск. Единственное, что уходит от вас, — письма, которые вы сами отправите в поддержку. Все проекты можно выгрузить в файл и потом загрузить обратно."
+   "a": "Аккаунта в приложении нет. Приложение не отправляет ваши мерки и проекты; из сети оно только скачивает статьи с сайта студии. Проекты хранятся на устройстве, при этом включено стандартное резервное копирование Android в ваш Google Диск. Единственное, что уходит от вас, — письма, которые вы сами отправите в поддержку. Все проекты можно выгрузить в файл и потом загрузить обратно."
   },
   {
    "q": "Будет ли версия для iPhone?",
@@ -110,7 +110,7 @@
   },
   {
    "q": "Куди потрапляють мої мірки і проєкти?",
-   "a": "Облікового запису немає, і до нас ваші дані не потрапляють — мережевих запитів у застосунку немає, хіба що ви самі надішлете нам лист. Проєкти зберігаються на телефоні; при цьому увімкнено стандартне резервне копіювання Android у ваш Google Drive. Також усі проєкти можна експортувати у файл і потім імпортувати з нього. Реклами в застосунку немає."
+   "a": "Облікового запису немає. Застосунок не надсилає ваші мірки й проєкти; з мережі він лише завантажує статті з сайту студії. До нас потрапляє тільки лист, який ви самі надішлете. Проєкти зберігаються на телефоні; при цьому увімкнено стандартне резервне копіювання Android у ваш Google Drive. Також усі проєкти можна експортувати у файл і потім імпортувати з нього. Реклами в застосунку немає."
   },
   {
    "q": "Чи буде версія для iPhone?",
@@ -124,7 +124,7 @@
  "de": [
   {
    "q": "Was ist Knitmetry und was brauche ich dafür?",
-   "a": "Knitmetry ist eine Android-App aus Google Play, die aus Ihren eigenen Maßen und Ihrer Maschenprobe eine Strickanleitung berechnet: Schritt für Schritt, mit Schnittskizze, PDF und Reihenzähler. Ein Konto gibt es nicht, die App schickt keine Daten ins Netz und zeigt keine Werbung. Internet brauchen Sie nur zum Abschließen und Prüfen des Abos; ohne Verbindung bleibt ein Abo 30 Tage gültig."
+   "a": "Knitmetry ist eine Android-App aus Google Play, die aus Ihren eigenen Maßen und Ihrer Maschenprobe eine Strickanleitung berechnet: Schritt für Schritt, mit Schnittskizze, PDF und Reihenzähler. Ein Konto gibt es nicht, die App sendet Ihre Maße und Projekte nicht weiter und zeigt keine Werbung; aus dem Netz lädt sie nur Artikel von der Website des Studios. Internet brauchen Sie nur zum Abschließen und Prüfen des Abos; ohne Verbindung bleibt ein Abo 30 Tage gültig."
   },
   {
    "q": "Welche Strickstücke kann die App berechnen?",
@@ -212,7 +212,7 @@
   },
   {
    "q": "Faut-il une connexion internet ?",
-   "a": "Non, l'application ne fait aucune requête réseau pour calculer ou afficher les patrons. Internet sert seulement à souscrire l'abonnement et à le vérifier auprès de Google Play ; sans connexion, l'abonnement reste valable 30 jours après la dernière vérification."
+   "a": "Non, le calcul et l'affichage des patrons fonctionnent sans connexion. L'application n'envoie pas vos mesures ni vos projets ; elle télécharge seulement les articles du site du studio. Internet sert aussi à souscrire l'abonnement et à le vérifier auprès de Google Play ; sans connexion, l'abonnement reste valable 30 jours après la dernière vérification."
   },
   {
    "q": "Comment fonctionne l'essai de 7 jours ?",
@@ -240,7 +240,7 @@
   },
   {
    "q": "Mes mesures et mes projets sont-ils envoyés quelque part ?",
-   "a": "Il n'y a pas de compte et l'application ne contient aucune requête réseau : vos mesures et vos projets ne nous parviennent pas. Ils sont enregistrés sur votre téléphone ; la sauvegarde automatique d'Android peut les copier dans votre propre Google Drive. La seule chose qui nous arrive, ce sont les messages que vous nous envoyez vous-même."
+   "a": "Il n'y a pas de compte et l'application n'envoie ni vos mesures ni vos projets ; côté réseau, elle télécharge seulement les articles du site du studio. Ils sont enregistrés sur votre téléphone ; la sauvegarde automatique d'Android peut les copier dans votre propre Google Drive. La seule chose qui nous arrive, ce sont les messages que vous nous envoyez vous-même."
   },
   {
    "q": "Y aura-t-il une version iPhone, et comment joindre le support ?",
@@ -250,7 +250,7 @@
  "it": [
   {
    "q": "Che cos'è Knitmetry e su quali dispositivi funziona?",
-   "a": "Knitmetry è un'app Android che calcola lo schema di un capo a maglia partendo dalle tue misure e dal tuo campione. Ottieni le istruzioni passo per passo, lo schema del pezzo con le misure, un PDF e un contaferri dentro lo schema. L'app non richiede un account e non fa richieste di rete: l'unica cosa per cui serve la connessione è sottoscrivere e verificare l'abbonamento, che senza rete resta valido per 30 giorni dall'ultimo controllo."
+   "a": "Knitmetry è un'app Android che calcola lo schema di un capo a maglia partendo dalle tue misure e dal tuo campione. Ottieni le istruzioni passo per passo, lo schema del pezzo con le misure, un PDF e un contaferri dentro lo schema. L'app non richiede un account e non invia le tue misure né i tuoi progetti: dalla rete scarica solo gli articoli dal sito dello studio. La connessione serve per sottoscrivere e verificare l'abbonamento, che senza rete resta valido per 30 giorni dall'ultimo controllo."
   },
   {
    "q": "Come funziona la prova gratuita di 7 giorni?",
@@ -338,7 +338,7 @@
   },
   {
    "q": "Funciona sem internet?",
-   "a": "Sim. A app não envia pedidos à rede e tudo é calculado no telemóvel. A subscrição mantém-se ativa até 30 dias sem ligação depois da última verificação com a loja."
+   "a": "Sim. A app não envia as suas medidas nem os seus projetos; da rede só descarrega artigos do site do estúdio, e tudo é calculado no telemóvel. A subscrição mantém-se ativa até 30 dias sem ligação depois da última verificação com a loja."
   },
   {
    "q": "Como funciona o período de teste de 7 dias?",
