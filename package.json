@@ -1,0 +1,7 @@
+{
+  "name": "mobeosstudio-site",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "astro dev", "build": "astro build", "preview": "astro preview", "check": "node scripts/check_dist.mjs" },
+  "dependencies": { "astro": "^7.4.13", "@astrojs/sitemap": "^3.7.6" }
+}

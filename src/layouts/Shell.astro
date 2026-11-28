@@ -1,0 +1,57 @@
+---
+import { LOCALES, NAMES, UI, href, DEFAULT, type Locale } from '../i18n/locales';
+interface Props { locale: Locale; path: string; title: string; description: string; theme: 'studio' | 'knit'; }
+const { locale, path, title, description, theme } = Astro.props;
+const ui = UI[locale];
+const site = 'https://mobeosstudio.com';
+const nav = theme === 'studio'
+  ? [['/knitmetry', 'Knitmetry'], ['/about', ui.about], ['/contact', ui.contact]]
+  : [['/knitmetry/tools', ui.tools], ['/knitmetry/articles', ui.articles], ['/knitmetry/pieces', ui.pieces], ['/knitmetry/news', ui.news], ['/knitmetry/support', ui.faq]];
+const homePath = theme === 'studio' ? '/' : '/knitmetry';
+---
+<!doctype html>
+<html lang={locale} data-theme={theme}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={site + href(locale, path)}>
+  {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={site + href(l, path)} />)}
+  <link rel="alternate" hreflang="x-default" href={site + href(DEFAULT, path)}>
+  <link rel="icon" href="/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content={site + href(locale, path)}>
+  <slot name="head" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href={href(locale, homePath)}>
+        {theme === 'studio'
+          ? <img src="/logo-lockup-dark.png" alt="Mobeos Studio" width="217" height="38">
+          : <span>Knitmetry</span>}
+      </a>
+      <nav class="nav" aria-label="Main">
+        {nav.map(([p, label]) => <a href={href(locale, p)} aria-current={p === path ? 'page' : undefined}>{label}</a>)}
+      </nav>
+      <label class="lang">
+        <span class="sr">Language</span>
+        <select id="lang" data-path={path}>
+          {LOCALES.map((l) => <option value={href(l, path)} selected={l === locale}>{NAMES[l]}</option>)}
+        </select>
+      </label>
+    </header>
+    <main><slot /></main>
+    <footer>
+      <a href="/privacy">{ui.privacy}</a> · <a href={href(locale, '/contact')}>{ui.contact}</a> · © Mobeos Studio
+    </footer>
+  </div>
+  <script is:inline>
+    document.getElementById('lang').addEventListener('change', function (e) { location.href = e.target.value; });
+  </script>
+</body>
+</html>

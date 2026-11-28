@@ -1,0 +1,7 @@
+/* Тема студии: чёрно-золотая, цвета лок-апа студии из brand/REGISTRY.md (#EDCB70 золото, #F5F0E4 крем) */
+:root {
+  --bg: #0B0B0C; --surface: #151517; --text: #F5F0E4; --muted: #B9B3A3; --border: #2B2A27;
+  --accent: #EDCB70; --on-accent: #1A1405;
+  --serif: Georgia, "Noto Serif", "Times New Roman", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}

@@ -1,0 +1,34 @@
+---
+import StudioLayout from '../layouts/StudioLayout.astro';
+import KnitLayout from '../layouts/KnitLayout.astro';
+import { LOCALES, DEFAULT, UI, href } from '../i18n/locales';
+import { PAGES } from '../pages-def';
+
+export function getStaticPaths() {
+  const out = [];
+  for (const locale of LOCALES) {
+    for (const page of PAGES) {
+      const full = href(locale, page.path).replace(/^\/|\/$/g, '');
+      out.push({ params: { route: full === '' ? undefined : full }, props: { locale, page } });
+    }
+  }
+  return out;
+}
+
+const { locale, page } = Astro.props;
+const ui = UI[locale];
+const heading = page.key ? (ui as Record<string, string>)[page.key] : page.brand;
+const Layout = page.theme === 'studio' ? StudioLayout : KnitLayout;
+const title = page.key ? `${heading} — ${page.theme === 'studio' ? 'Mobeos Studio' : 'Knitmetry'}` : `${heading}`;
+const description = page.theme === 'studio' ? 'Mobeos Studio — apps for makers.' : 'Knitmetry — knitting patterns that fit your measurements.';
+---
+<Layout locale={locale} path={page.path} title={title} description={description}>
+  <h1>{heading}</h1>
+  {page.path === '/' || page.path === '/knitmetry'
+    ? <p class="lead">{description}</p>
+    : null}
+  <div class="card"><p>{ui.soon}</p></div>
+  {page.theme === 'knit' && page.path === '/knitmetry' && (
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.mobeos.knitmetry" rel="noopener">{ui.play}</a>
+  )}
+</Layout>

@@ -1,0 +1,10 @@
+/* Тема Knitmetry: тёплая, ягодный #8A2C5B из приложения (без новой палитры) */
+:root {
+  --bg: #FAF6F8; --surface: #FFFFFF; --text: #261B21; --muted: #64555D; --border: #E3D6DC;
+  --accent: #8A2C5B; --on-accent: #FFFFFF;
+  --serif: Georgia, "Noto Serif", "Times New Roman", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161114; --surface: #21191D; --text: #F3E9EE; --muted: #BBA8B2; --border: #40323A; --accent: #EE97BF; --on-accent: #33101F; }
+}

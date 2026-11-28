@@ -1,0 +1,7 @@
+---
+import Shell from './Shell.astro';
+import '../styles/base.css';
+import '../styles/studio.css';
+const props = Astro.props;
+---
+<Shell {...props} theme="studio"><slot /></Shell>
