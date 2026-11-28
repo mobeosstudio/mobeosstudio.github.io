@@ -110,6 +110,7 @@
     {
       "id": "raglan",
       "slug": "raglan-sweater",
+      "schematicDir": "raglan",
       "order": 3,
       "nameKey": "garmentRaglan",
       "name": {

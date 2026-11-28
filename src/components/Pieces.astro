@@ -8,6 +8,7 @@ import cta from '../i18n/cta.json';
 import data from '../data/pieces.json';
 import app from '../i18n/pieces.app.json';
 import { UI, href, type Locale } from '../i18n/locales';
+import fs from 'node:fs';
 
 interface Props { locale: Locale; slug?: string }
 const { locale, slug } = Astro.props;
@@ -21,6 +22,17 @@ const nameOf = (p: (typeof pieces)[number]) => (p.name as Record<string, string>
 const blurbOf = (p: (typeof pieces)[number]) => ((p.blurb as Record<string, string>)[locale] ?? '').trim();
 const piece = slug ? pieces.find((p) => p.slug === slug) : undefined;
 const listPath = '/knitmetry/pieces';
+// Чертежи из пакета @knit/schematic (git claude/blueprint-110): целиком + детали; public/media/pieces/<dir>/{whole,parts}-<lang>.svg
+const drawings = (dir?: string) => {
+  if (!dir) return [] as { src: string; width: number; height: number }[];
+  return ['whole', 'parts'].map((kind) => {
+    const lang = fs.existsSync(`public/media/pieces/${dir}/${kind}-${locale}.svg`) ? locale : 'en';
+    const file = `public/media/pieces/${dir}/${kind}-${lang}.svg`;
+    const m = /viewBox="0 0 (\d+) (\d+)"/.exec(fs.readFileSync(file, 'utf8'))!;
+    return { src: `/media/pieces/${dir}/${kind}-${lang}.svg`, width: +m[1], height: +m[2] };
+  });
+};
+const drawn = piece ? drawings((piece as { schematicDir?: string }).schematicDir) : [];
 ---
 {piece ? (
   <article class="piece">
@@ -34,7 +46,11 @@ const listPath = '/knitmetry/pieces';
       ))}
     </div>
 
-    {piece.schematic ? (
+    {drawn.length > 0 ? (
+      <figure class="schematic">
+        {drawn.map((d) => <img src={d.src} width={d.width} height={d.height} alt={nameOf(piece)} loading="lazy" decoding="async" />)}
+      </figure>
+    ) : piece.schematic ? (
       <figure class="schematic">
         <img src={(piece.schematic as Schematic)!.src} width={(piece.schematic as Schematic)!.width} height={(piece.schematic as Schematic)!.height} alt={nameOf(piece)} loading="lazy" decoding="async" />
       </figure>
@@ -89,7 +105,8 @@ const listPath = '/knitmetry/pieces';
   .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; margin: 20px 0; }
   .gallery img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--border); }
   .schematic { margin: 20px 0; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
-  .schematic img { display: block; margin: 0 auto; }
+  .schematic img { display: block; margin: 0 auto 16px; }
+  .schematic img:last-child { margin-bottom: 0; }
   h2 { font: 700 22px/1.2 var(--serif); margin: 0 0 10px; }
   h3 { font: 700 17px/1.3 var(--sans); margin: 18px 0 6px; color: var(--muted); }
   .list { margin: 0; padding-left: 20px; }
