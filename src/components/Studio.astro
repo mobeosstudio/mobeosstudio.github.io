@@ -1,0 +1,73 @@
+---
+// Страницы студии и новости из src/data/studio.json (тексты Fable, заказ API 28.11; факты из facts_1.0.3 и RELEASES).
+import studio from '../data/studio.json';
+import { UI, href } from '../i18n/locales';
+import PlayBadge from './PlayBadge.astro';
+interface Props { locale: string; kind: 'home' | 'about' | 'contact' | 'news' }
+const { locale, kind } = Astro.props;
+const s = (studio as Record<string, any>)[locale] ?? (studio as Record<string, any>).en;
+const EMAIL = 'support@mobeosstudio.com';
+const FORM: Record<string, string[]> = {
+  en: ['Your name', 'Your email', 'Message', 'Write an email'],
+  ru: ['Ваше имя', 'Ваша почта', 'Сообщение', 'Написать письмо'],
+  uk: ["Ваше ім'я", 'Ваша пошта', 'Повідомлення', 'Написати листа'],
+  de: ['Ihr Name', 'Ihre E-Mail', 'Nachricht', 'E-Mail schreiben'],
+  es: ['Tu nombre', 'Tu correo', 'Mensaje', 'Escribir un correo'],
+  fr: ['Votre nom', 'Votre e-mail', 'Message', 'Écrire un e-mail'],
+  it: ['Il tuo nome', 'La tua email', 'Messaggio', 'Scrivi una email'],
+  pl: ['Imię', 'Twój e-mail', 'Wiadomość', 'Napisz e-mail'],
+  pt: ['O seu nome', 'O seu e-mail', 'Mensagem', 'Escrever um e-mail'],
+};
+const f = FORM[locale] ?? FORM.en;
+const linkify = (t: string) => t.replace(EMAIL, `<a href="mailto:${EMAIL}">${EMAIL}</a>`);
+const fmt = (d: string) => new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(d));
+---
+{kind === 'home' && (<>
+  <h1>{s.home.h1}</h1>
+  <p class="lead">{s.home.lead}</p>
+  <div class="card">
+    <h2>{s.home.knit_title}</h2>
+    <p>{s.home.knit_text}</p>
+    <p><a class="btn" href={href(locale, '/knitmetry')}>{s.home.cta}</a></p>
+    <PlayBadge locale={locale} />
+  </div>
+</>)}
+{kind === 'about' && (<>
+  <h1>{s.about.title}</h1>
+  <p class="lead">{s.about.intro}</p>
+  <ul class="facts">{s.about.facts.map((x: string) => <li class="card">{x}</li>)}</ul>
+  <p>{s.about.closing}</p>
+</>)}
+{kind === 'contact' && (<>
+  <h1>{s.contact.title}</h1>
+  <p class="lead" set:html={linkify(s.contact.text)} />
+  <form class="card" id="cform" data-email={EMAIL}>
+    <label>{f[0]}<input name="n" autocomplete="name"></label>
+    <label>{f[1]}<input name="e" type="email" autocomplete="email"></label>
+    <label>{f[2]}<textarea name="m" rows="6" required></textarea></label>
+    <button class="btn" type="submit">{f[3]}</button>
+  </form>
+  <script is:inline>
+    document.getElementById('cform').addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var d = new FormData(ev.target);
+      var body = d.get('m') + '\n\n' + (d.get('n') || '') + ' ' + (d.get('e') || '');
+      location.href = 'mailto:' + ev.target.dataset.email + '?subject=' + encodeURIComponent('Mobeos / Knitmetry') + '&body=' + encodeURIComponent(body);
+    });
+  </script>
+</>)}
+{kind === 'news' && (<>
+  <h1>{(UI as Record<string, { news: string }>)[locale]?.news}</h1>
+  {s.news.map((n: { date: string; title: string; text: string }) => (
+    <article class="card"><time datetime={n.date}>{fmt(n.date)}</time><h2>{n.title}</h2><p>{n.text}</p></article>
+  ))}
+</>)}
+<style>
+  .facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; }
+  .facts .card { margin: 8px 0; }
+  form label { display: block; margin-bottom: 14px; font-size: 15px; }
+  form input, form textarea { display: block; width: 100%; margin-top: 6px; font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+  form button { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+  time { color: var(--muted); font-size: 14px; }
+  article h2, .card h2 { margin: 6px 0 8px; font: 700 22px/1.2 var(--serif); }
+</style>

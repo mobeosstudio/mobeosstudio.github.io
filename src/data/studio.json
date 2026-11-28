@@ -1,0 +1,326 @@
+{
+ "en": {
+  "home": {
+   "h1": "Tools made with care, for people who make things.",
+   "lead": "Mobeos is a software studio for Android. Its first product is Knitmetry, an app that turns a knitter's own measurements and gauge into a pattern that fits.",
+   "knit_title": "Knitmetry: patterns from your numbers",
+   "knit_text": "Measure the person, knit a swatch, enter the gauge. Knitmetry writes the pattern step by step, draws the schematic with your measurements and exports a PDF for eleven garments, from hats and socks to top-down raglans and dresses. Patterns in nine languages, no account, no ads.",
+   "cta": "See Knitmetry"
+  },
+  "about": {
+   "title": "About Mobeos",
+   "intro": "Mobeos builds apps for Android. Knitmetry, our first release, calculates knitting patterns from the measurements and gauge you enter, so the garment is shaped for the body that will wear it. We check the fit of our models on digital mannequins in the studio before a pattern reaches the app.",
+   "facts": [
+    "Eleven garments, from hats, socks and mittens to raglans, round-yoke sweaters, dresses, blankets and a vest and top.",
+    "Patterns written in nine languages, English in US and UK versions, with British terms such as cast off and tension.",
+    "No account and no ads. Your measurements and projects do not reach us; only the emails you choose to send do.",
+    "Lessons, calculators, size charts and a stand-alone row counter are free; a seven-day trial without a card opens the hat in full."
+   ],
+   "closing": "If you knit from your own numbers, we would love to hear how the garment turned out."
+  },
+  "contact": {
+   "title": "Contact",
+   "text": "Write to support@mobeosstudio.com or use the form below. If your question is about a pattern, name the garment, your gauge and the measurements you entered, and we can follow the calculation with you."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3: vest and top, and a keypad for inches",
+    "text": "The eleventh garment arrives: a vest and top, knit top-down without seams or in pieces. Inch measurements now get their own keypad with ⅛, ¼, ½ and ¾, the row counter inside a pattern keeps its place when you go back, skip a step or restart, and tablets get a wider knitting screen with the step schematic."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "Knitmetry comes to Google Play",
+    "text": "The first build of Knitmetry reaches Google Play with ten garments, step-by-step instructions in nine languages, a schematic with your measurements, PDF export and a row counter inside the pattern. Calculators, size charts and lessons come with it, along with a seven-day trial that needs no card."
+   }
+  ]
+ },
+ "ru": {
+  "home": {
+   "h1": "Mobeos. Инструменты для тех, кто делает своими руками.",
+   "lead": "Mobeos — студия мобильных приложений. Наш первый продукт — Knitmetry для Android: приложение строит выкройку по вашим меркам и плотности образца, без аккаунта и без рекламы.",
+   "knit_title": "Knitmetry — выкройка по вашим меркам",
+   "knit_text": "Введите мерки и плотность образца, и Knitmetry построит описание по шагам, чертёж детали и PDF. Одиннадцать изделий: от шапки и носков до реглана сверху вниз, платья и пледа. Семь дней пробы без карты, шапка в это время открыта целиком.",
+   "cta": "Подробнее о Knitmetry"
+  },
+  "about": {
+   "title": "О студии",
+   "intro": "Mobeos — студия мобильных приложений, и Knitmetry — наш первый продукт. Это приложение для Android, которое превращает мерки и плотность образца в готовую выкройку с чертежом, пошаговым описанием и PDF. Мы хотим, чтобы вещь села именно на того, кто её вяжет, поэтому посадку моделей проверяем на цифровых манекенах у себя.",
+   "facts": [
+    "Без аккаунта: мерки и проекты вы вводите на своём телефоне, к нам они не попадают.",
+    "Одиннадцать изделий: шапка, носки, варежки, снуд, реглан, кардиган, кокетка, спущенное плечо, платье, плед, жилет и топ.",
+    "Текст выкройки на девяти языках, английский в двух вариантах — американском и британском.",
+    "Без рекламы. Уроки, калькуляторы, размерные сетки и отдельный счётчик рядов — бесплатно."
+   ],
+   "closing": "Если вы вяжете, надеемся, Knitmetry сэкономит вам вечер расчётов и пару распущенных рядов."
+  },
+  "contact": {
+   "title": "Связаться с нами",
+   "text": "Напишите на support@mobeosstudio.com или заполните форму ниже. Если вопрос о выкройке, назовите изделие, плотность образца и мерки — так мы быстрее разберёмся, что пошло не так."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3: жилет и топ, дюймы с дробями, счётчик",
+    "text": "В Knitmetry появилось одиннадцатое изделие — жилет и топ. Для мерок в дюймах добавлена клавиатура с дробями ⅛, ¼, ½, ¾, счётчик рядов внутри выкройки больше не сбивается после возврата, пропуска шага и перезапуска, а на планшете экран вязания и чертёж шага используют всю ширину. При первом запуске — короткое знакомство из четырёх экранов, его можно повторить из настроек."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "Первая сборка Knitmetry отправлена в Google Play",
+    "text": "Первая рабочая сборка приложения ушла в Google Play. Десять изделий по меркам и плотности образца: шапка, носки, варежки, снуд, реглан сверху, круглая кокетка, свитер со спущенным плечом, кардиган, платье и плед; пошаговые описания на девяти языках, чертёж детали, PDF и счётчик рядов внутри выкройки. Рядом — калькуляторы, размерные сетки, конструктор жаккардовых узоров и уроки во вкладке «Учиться»."
+   }
+  ]
+ },
+ "uk": {
+  "home": {
+   "h1": "Mobeos. Застосунки для тих, хто творить руками.",
+   "lead": "Mobeos — студія, що створює мобільні застосунки. Перший із них — Knitmetry: застосунок для Android, який складає опис в'язання за вашими мірками та щільністю зразка.",
+   "knit_title": "Knitmetry — в'язання за вашими мірками",
+   "knit_text": "Зніміть мірки, зв'яжіть зразок і введіть щільність — Knitmetry складе покроковий опис, креслення деталі та PDF. Одинадцять виробів: від шапки і шкарпеток до реглана, сукні та пледа. Без реклами й без облікового запису, тексти описів дев'ятьма мовами.",
+   "cta": "Дізнатися про Knitmetry"
+  },
+  "about": {
+   "title": "Про студію",
+   "intro": "Mobeos робить застосунки для людей, які працюють руками. Knitmetry — наш перший продукт: застосунок для Android, що перетворює мірки та щільність в'язання на готовий опис із кресленням. Ми розповідаємо про нього лише те, що вже є в поточній версії.",
+   "facts": [
+    "11 виробів: шапка, шкарпетки, рукавиці, снуд і хомут, плед, сукня, жилет і топ, реглан, кардиган-реглан, кругла кокетка, спущене плече.",
+    "Без облікового запису: ваші мірки й проєкти не потрапляють до нас.",
+    "Опис в'язання дев'ятьма мовами, англійська — у двох варіантах: американському та британському.",
+    "Уроки, калькулятори, розмірні сітки та окремий лічильник рядів — безкоштовно завжди."
+   ],
+   "closing": "Якщо у вас є ідея або зауваження до опису, напишіть нам — нам важливо чути тих, хто в'яже."
+  },
+  "contact": {
+   "title": "Зв'язатися з нами",
+   "text": "Пишіть на support@mobeosstudio.com або скористайтеся формою нижче. Якщо питання стосується опису, назвіть виріб, щільність зразка та мірки — так ми швидше зрозуміємо, що саме пішло не так."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3: жилет і топ, клавіатура для дюймів",
+    "text": "В одинадцятому виробі — жилеті й топі — можна в'язати зверху вниз без швів або деталями зі швами. Для мірок у дюймах з'явилася власна клавіатура з дробами ⅛, ¼, ½ і ¾, а лічильник рядів у викрійці більше не збивається після повернення, пропуску кроку чи перезапуску. Додано знайомство з чотирьох екранів при першому запуску та зручніший вигляд на планшетах."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "Перший випуск Knitmetry для Android",
+    "text": "Десять виробів за власними мірками та щільністю: шапка, шкарпетки, рукавиці, снуд, реглан згори, кругла кокетка, спущене плече, кардиган, сукня та плед. Покрокові описи, креслення деталі з мірками, PDF і лічильник рядів усередині викрійки, а поруч — калькулятори, розмірні сітки та короткі уроки з ілюстраціями."
+   }
+  ]
+ },
+ "de": {
+  "home": {
+   "h1": "Mobeos. Apps für Menschen, die mit den Händen arbeiten.",
+   "lead": "Mobeos ist ein Studio für Android-Apps. Unser erstes Produkt ist Knitmetry: eine App, die aus den eigenen Maßen und der Maschenprobe fertige Strickanleitungen rechnet.",
+   "knit_title": "Knitmetry – Strickanleitungen nach Maß",
+   "knit_text": "Maße eingeben, Maschenprobe eintragen, fertig ist die Anleitung: Schritt für Schritt, mit Schnittzeichnung und PDF. Elf Modelle von der Mütze bis zum Rundpassenpullover, Anleitungstexte in neun Sprachen. Ohne Konto, ohne Werbung, und die Mütze lässt sich sieben Tage lang ohne Karte komplett ausprobieren.",
+   "cta": "Knitmetry entdecken"
+  },
+  "about": {
+   "title": "Über Mobeos",
+   "intro": "Mobeos entwickelt Apps für Android. Den Anfang macht Knitmetry, eine App für Strickerinnen und Stricker, die ihre Anleitung lieber aus den eigenen Maßen rechnen lassen, statt in Standardgrößen zu suchen. Die Passform unserer Modelle prüfen wir bei uns auf digitalen Schneiderpuppen.",
+   "facts": [
+    "Elf Modelle in einer App: Mütze, Socken, Fäustlinge, Loop, Raglan, Rundpasse, Drop Shoulder, Cardigan, Kleid, Decke, Weste und Top.",
+    "Kein Konto, keine Anmeldung: Ihre Maße und Projekte kommen nicht zu uns.",
+    "Anleitungstexte in neun Sprachen, Englisch in US- und UK-Fassung, wahlweise in Zentimetern oder Zoll.",
+    "Ohne Werbung. Lektionen, Rechner, Größentabellen und der separate Reihenzähler bleiben dauerhaft kostenlos."
+   ],
+   "closing": "Wir freuen uns über jedes Foto eines fertigen Stücks und über jede Rückmeldung, die Knitmetry besser macht."
+  },
+  "contact": {
+   "title": "Kontakt",
+   "text": "Schreiben Sie uns an support@mobeosstudio.com oder nutzen Sie das Formular unten. Bei einer Frage zu einer Anleitung hilft es sehr, wenn Sie das Modell, Ihre Maschenprobe und die eingegebenen Maße gleich mitschicken."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3: Weste und Top sind da",
+    "text": "Mit Weste und Top rechnet Knitmetry jetzt elf Modelle, wahlweise von oben nach unten ohne Naht oder in Teilen mit Nähten. Neu ist außerdem eine eigene Tastatur für Zollmaße mit den Brüchen ⅛, ¼, ½ und ¾, und auf Tablets nutzen der Strickbildschirm und die Schnittzeichnung des Schritts die ganze Breite. Der Reihenzähler in der Anleitung merkt sich den Stand jetzt auch, wenn Sie zurückgehen, einen Schritt überspringen oder die App neu starten."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "Knitmetry erscheint bei Google Play",
+    "text": "Die erste Version rechnet zehn Modelle aus Maßen und Maschenprobe: Mütze, Socken, Fäustlinge, Loop, Raglan von oben, Rundpasse, Drop Shoulder, Cardigan, Kleid und Decke, mit Schnittzeichnung, PDF und Reihenzähler in der Anleitung. Dazu kommen Rechner für Maschenprobe, Maschenzahl, gleichmäßige Zu- und Abnahmen und Garnverbrauch, Größentabellen, ein separater Reihenzähler, der Designer für Jacquardmuster und Lektionen unter „Lernen“. Sieben Tage lassen sich ohne Karte testen, danach gibt es das Abo für ein Jahr oder einen Monat."
+   }
+  ]
+ },
+ "es": {
+  "home": {
+   "h1": "Aplicaciones hechas con oficio, para manos que crean",
+   "lead": "Mobeos es un estudio que desarrolla aplicaciones para Android. Su primer producto es Knitmetry, que convierte tus medidas y tu muestra en patrones de punto listos para tejer.",
+   "knit_title": "Knitmetry: patrones a tu medida",
+   "knit_text": "Mides tu cuerpo, tejes una muestra y Knitmetry calcula el patrón paso a paso: once prendas, del gorro al vestido, con esquema acotado, PDF y contador de vueltas. Sin cuenta ni publicidad, y con las instrucciones en nueve idiomas.",
+   "cta": "Descubre Knitmetry"
+  },
+  "about": {
+   "title": "Sobre Mobeos",
+   "intro": "Mobeos es el estudio detrás de Knitmetry. Hacemos aplicaciones para Android con una idea sencilla: que la tecnología respete el oficio y hable el idioma de quien la usa. Nuestra primera app nació para una pregunta muy concreta: cómo pasar de tus medidas y tu muestra a un patrón que te quede bien.",
+   "facts": [
+    "Once prendas a partir de tus medidas y tu muestra: gorro, calcetines, manoplas, snood, suéteres, cárdigan, chaleco, vestido y manta.",
+    "Sin cuenta de usuario: tus medidas y tus proyectos no nos llegan, se quedan contigo.",
+    "Las instrucciones del patrón están en nueve idiomas, con el inglés en versión estadounidense y británica.",
+    "Sin publicidad. Las lecciones, las calculadoras, las tablas de tallas y el contador de vueltas independiente son gratis."
+   ],
+   "closing": "Si tejes con Knitmetry, nos gustaría saber cómo te queda lo que haces con tus propias manos."
+  },
+  "contact": {
+   "title": "Contacto",
+   "text": "Escríbenos a support@mobeosstudio.com o usa el formulario de más abajo. Si tu duda es sobre un patrón, indícanos la prenda, la tensión de tu muestra (puntos y vueltas en 10 cm) y tus medidas: así podremos revisarlo con calma."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3: chaleco y top, y mejoras al tejer",
+    "text": "La actualización suma la undécima prenda, chaleco y top, que se teje de arriba abajo sin costuras o por piezas con costura. El contador de vueltas dentro del patrón ya conserva la cuenta al volver atrás, saltar un paso o reiniciar, y las medidas en pulgadas tienen un teclado propio con fracciones de ⅛, ¼, ½ y ¾. En tabletas, la pantalla de tejido y el esquema del paso aprovechan todo el ancho, y al abrir la app por primera vez hay una presentación de cuatro pantallas."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "Knitmetry llega a Google Play",
+    "text": "Primera versión pública de la app: diez prendas calculadas con tus medidas y tu muestra, instrucciones paso a paso, esquema de la pieza con cotas, PDF y contador de vueltas dentro del patrón. Trae además calculadoras de tensión, recálculo de puntos, aumentos y disminuciones repartidos y rendimiento de hilo, tablas de tallas, un diseñador de motivos de jacquard y lecciones en la pestaña Aprender."
+   }
+  ]
+ },
+ "fr": {
+  "home": {
+   "h1": "Des applications pour les mains qui créent.",
+   "lead": "Mobeos est un studio de création d'applications. Son premier produit, Knitmetry, calcule des patrons de tricot d'après vos propres mesures et votre échantillon.",
+   "knit_title": "Knitmetry, le patron à vos mesures",
+   "knit_text": "Entrez vos mesures et votre échantillon, Knitmetry calcule le patron : 11 modèles, du bonnet au gilet, avec explications pas à pas, schéma coté et PDF. Les instructions existent en neuf langues, le tout sans compte ni publicité, sur Android.",
+   "cta": "Découvrir Knitmetry"
+  },
+  "about": {
+   "title": "À propos de Mobeos",
+   "intro": "Mobeos est un studio qui conçoit des applications mobiles. Knitmetry, son premier produit, s'adresse aux tricoteuses et tricoteurs qui veulent un patron calculé sur leur corps et leur laine plutôt que sur un tableau de tailles. L'application est disponible sur Android.",
+   "facts": [
+    "11 modèles : bonnet, chaussettes, moufles, snood, raglan, cardigan, empiècement rond, épaules tombantes, robe, plaid, gilet et top.",
+    "Patron et interface en neuf langues, dont l'anglais en deux variantes, britannique et américaine.",
+    "Sans compte ni publicité : vos mesures et vos projets ne nous parviennent pas.",
+    "Leçons, calculatrices, grilles de tailles et compte-rangs séparé restent gratuits, sans abonnement."
+   ],
+   "closing": "Si vous tricotez avec Knitmetry, nous serons heureux de voir ce que vos aiguilles en ont fait."
+  },
+  "contact": {
+   "title": "Nous écrire",
+   "text": "Écrivez-nous à support@mobeosstudio.com ou utilisez le formulaire ci-dessous. Pour une question sur un patron, indiquez le modèle, votre échantillon (mailles et rangs pour 10 cm) et vos mesures : la réponse n'en sera que plus utile."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3 : le gilet et le top rejoignent les modèles",
+    "text": "Onzième modèle du catalogue, le gilet et le top se tricotent de haut en bas sans couture ou en pièces à assembler. Cette version apporte aussi un clavier pour les mesures en pouces avec les fractions ⅛, ¼, ½ et ¾, un compte-rangs dans le patron qui garde sa valeur quand on revient en arrière ou saute une étape, et un écran de tricot adapté aux tablettes."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "Knitmetry arrive sur Google Play",
+    "text": "Première version publique de l'application : dix modèles calculés d'après vos mesures et votre échantillon, du bonnet au plaid, avec explications pas à pas, schéma coté de la pièce et PDF. Les calculatrices, les leçons et le compte-rangs séparé sont gratuits, et un essai de 7 jours sans carte bancaire permet de découvrir l'application."
+   }
+  ]
+ },
+ "it": {
+  "home": {
+   "h1": "Strumenti precisi per chi crea con le mani",
+   "lead": "Mobeos è uno studio di sviluppo software. Il primo prodotto è Knitmetry, un'app Android che calcola schemi di maglia sulle misure e sul campione di chi lavora ai ferri.",
+   "knit_title": "Knitmetry, lo schema sulle tue misure",
+   "knit_text": "Inserisci le misure e la tensione del campione: Knitmetry calcola lo schema passo per passo di 11 capi, dal cappello al maglione raglan lavorato dall'alto senza cuciture, con disegno quotato e PDF. Senza account e senza pubblicità. Sette giorni di prova senza carta, con il cappello aperto per intero.",
+   "cta": "Scopri Knitmetry"
+  },
+  "about": {
+   "title": "Chi siamo",
+   "intro": "Mobeos è lo studio che ha creato Knitmetry. Ci interessano gli strumenti che fanno una cosa sola e la fanno bene: in questo caso, trasformare un metro da sarta e un campione da 10 cm in uno schema che calza davvero. La vestibilità dei modelli la verifichiamo da noi su manichini digitali.",
+   "facts": [
+    "Knitmetry calcola 11 capi: cappello, calze, muffole, scaldacollo, plaid, abito, gilet e top, tre maglioni e un cardigan.",
+    "Nessun account da creare: le tue misure e i tuoi progetti non arrivano a noi.",
+    "Le istruzioni sono scritte in 9 lingue, con l'inglese in due varianti, americana e britannica.",
+    "Lezioni, calcolatori, tabelle taglie e contaferri sono gratuiti, e nell'app non c'è pubblicità."
+   ],
+   "closing": "Se lavori ai ferri e qualcosa nello schema non ti torna, scrivici: leggiamo ogni messaggio."
+  },
+  "contact": {
+   "title": "Contatti",
+   "text": "Scrivi a support@mobeosstudio.com oppure usa il modulo qui sotto. Se la domanda riguarda uno schema, indica il capo, la tensione del campione e le misure inserite: così possiamo rifare il calcolo con i tuoi numeri."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3: arrivano gilet e top",
+    "text": "Abbiamo caricato su Google Play la versione 1.0.3. L'undicesimo capo è il gilet e top, lavorato dall'alto senza cuciture o a pezzi da cucire. Per chi misura in pollici c'è un tastierino con le frazioni ⅛ ¼ ½ ¾, il contaferri dentro lo schema ricorda la posizione anche dopo un riavvio e sui tablet il disegno del passo sta accanto al testo."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "La prima versione di Knitmetry",
+    "text": "Pubblicata la prima build funzionante di Knitmetry. Calcola 10 capi sulle tue misure e sul tuo campione, con istruzioni passo per passo, disegno quotato, PDF e contaferri. Nella stessa versione: calcolatori per tensione, ricalcolo delle maglie, aumenti e diminuzioni distribuiti e consumo di filato, tabelle taglie e lezioni illustrate nella scheda Impara."
+   }
+  ]
+ },
+ "pl": {
+  "home": {
+   "h1": "Mobeos. Rzemiosło policzone co do oczka.",
+   "lead": "Mobeos to studio tworzące aplikacje na Androida. Naszym pierwszym produktem jest Knitmetry: wykroje na drutach liczone z własnych wymiarów i gęstości próbki, zamiast gotowych rozmiarów z tabeli.",
+   "knit_title": "Knitmetry — wykroje na Twoje wymiary",
+   "knit_text": "Wpisujesz wymiary i gęstość próbki, a Knitmetry liczy czapkę, skarpety, raglan od góry, sukienkę, pled i sześć innych projektów: opis krok po kroku, rysunek elementu z wymiarami, PDF i licznik rzędów. Bez konta, bez reklam, w 9 językach, w centymetrach albo w calach.",
+   "cta": "Poznaj Knitmetry"
+  },
+  "about": {
+   "title": "O studiu",
+   "intro": "Mobeos tworzy aplikacje, które pomagają w ręcznej robocie. Knitmetry, nasz pierwszy produkt, powstał dla osób dziergających na drutach: zamiast dopasowywać cudzy opis do figury, dostajesz wykrój policzony z własnych wymiarów i własnej próbki. Posadzenie modeli sprawdzamy u siebie na cyfrowych manekinach.",
+   "facts": [
+    "11 projektów: od czapki i skarpet po sweter z okrągłym karczkiem, kardigan raglan, sukienkę oraz kamizelkę i top.",
+    "Opisy w 9 językach, w tym po polsku. Centymetry albo cale, jedno ustawienie na całą aplikację.",
+    "Bez konta i bez reklam. Twoje wymiary i projekty do nas nie trafiają.",
+    "Bezpłatnie na zawsze: 15 lekcji z ilustracjami, 4 kalkulatory, tabele rozmiarów i osobny licznik rzędów."
+   ],
+   "closing": "Dziergaj na swoje wymiary, a liczenie zostaw nam."
+  },
+  "contact": {
+   "title": "Kontakt",
+   "text": "Napisz na support@mobeosstudio.com albo skorzystaj z formularza poniżej. Jeśli pytanie dotyczy wykroju, podaj nazwę projektu, gęstość próbki i wpisane wymiary, bo wtedy łatwiej sprawdzić, co poszło nie tak."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3: kamizelka i top oraz licznik, który pamięta",
+    "text": "W wersji 1.0.3 doszedł jedenasty projekt, kamizelka i top: od góry bez szwów albo w częściach ze szwami. Licznik rzędów w wykroju nie gubi się już po powrocie, pominięciu kroku ani ponownym uruchomieniu, a wymiary w calach wpiszesz na własnej klawiaturze z ułamkami ⅛, ¼, ½ i ¾. Na tablecie ekran dziergania i rysunek kroku korzystają z całej szerokości wyświetlacza."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "Pierwsza wersja Knitmetry wysłana do Google Play",
+    "text": "12 listopada 2026 wysłaliśmy do Google Play pierwszą działającą wersję Knitmetry. Na start dziesięć projektów: czapka, skarpety, rękawice jednopalczaste, komin, raglan od góry, sweter z okrągłym karczkiem, sweter ze spuszczonym ramieniem, kardigan, sukienka i pled. Do tego opisy w 9 językach, rysunek elementu z wymiarami, PDF, kalkulatory, tabele rozmiarów i lekcje dla początkujących."
+   }
+  ]
+ },
+ "pt": {
+  "home": {
+   "h1": "Ferramentas pensadas para quem faz à mão",
+   "lead": "A Mobeos é um estúdio que cria aplicações para Android. O primeiro produto é a Knitmetry: receitas de tricô calculadas a partir das suas medidas e da sua amostra.",
+   "knit_title": "Knitmetry: moldes de tricô à sua medida",
+   "knit_text": "Introduza as suas medidas e a tensão da amostra; a aplicação devolve a receita passo a passo, o esquema da peça com as medidas e o PDF. Onze peças, do gorro ao casaco raglã, com instruções em português. Sem publicidade, sem conta e com as aulas e calculadoras sempre gratuitas.",
+   "cta": "Conhecer a Knitmetry"
+  },
+  "about": {
+   "title": "Sobre a Mobeos",
+   "intro": "A Mobeos é um estúdio de aplicações para Android. Começámos pela Knitmetry, uma aplicação para quem tricota e quer uma receita feita para o seu corpo, não para um tamanho de tabela. Trabalhamos com números reais: as suas medidas, a sua amostra, a sua lã.",
+   "facts": [
+    "A Knitmetry calcula 11 peças: gorro, meias, camisola e casaco raglã, luvas de polegar, camisola de ombro descaído, manta, vestido, gola, camisola com encaixe redondo, colete e top.",
+    "Sem conta de utilizador. As suas medidas e projetos não nos são enviados; só recebemos as mensagens que decidir escrever-nos.",
+    "As instruções existem em 9 idiomas, o inglês em duas variantes, e o português é um deles. Pode escolher centímetros ou polegadas.",
+    "A aplicação não tem publicidade. As 15 aulas, as 4 calculadoras, as grelhas de tamanhos e o contador de carreiras são gratuitos."
+   ],
+   "closing": "Se tricotar alguma coisa com a Knitmetry, gostávamos muito de ver como ficou."
+  },
+  "contact": {
+   "title": "Fale connosco",
+   "text": "Escreva para support@mobeosstudio.com ou use o formulário abaixo. Se a dúvida for sobre uma receita, ajuda-nos saber qual a peça, a tensão da amostra e as medidas que introduziu."
+  },
+  "news": [
+   {
+    "date": "2026-11-22",
+    "title": "Knitmetry 1.0.3: chega o colete e top",
+    "text": "A versão 1.0.3 traz uma peça nova, o colete e top, e passa a contar 11 peças. Para quem mede em polegadas há um teclado próprio com as frações ⅛, ¼, ½ e ¾, e o contador de carreiras dentro da receita guarda a posição ao voltar atrás, saltar um passo ou recomeçar. Em tablet, o ecrã de tricotar e o esquema do passo aproveitam a largura do ecrã."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "A Knitmetry sai para o Google Play",
+    "text": "Primeira versão da aplicação: receitas a partir das medidas e da amostra para gorro, meias, luvas de polegar, gola, raglã de cima para baixo, encaixe redondo, ombro descaído, casaco, vestido e manta. Cada receita vem com esquema da peça, PDF e contador de carreiras; a par disso, calculadoras de amostra, de malhas, de aumentos e diminuições e de consumo de lã, grelhas de tamanhos, aulas no separador Aprender e um construtor de motivos jacquard."
+   }
+  ]
+ }
+}

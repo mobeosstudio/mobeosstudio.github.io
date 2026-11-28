@@ -24,11 +24,11 @@ for (const u of URLS) {
   const file = path.join(out, u.replace(/\//g, '_') + '.json');
   const r = spawnSync(process.execPath, [
     path.resolve('node_modules/lighthouse/cli/index.js'), 'http://127.0.0.1:4411' + u,
-    '--chrome-path=' + EDGE, '--chrome-flags=--headless=new --no-sandbox', '--quiet',
+    '--chrome-path=' + EDGE, '--chrome-flags=--headless=new --no-sandbox',
     '--output=json', '--output-path=' + file,
     '--only-categories=performance,accessibility,best-practices,seo',
-  ], { encoding: 'utf8', timeout: 150000 });
-  if (!fs.existsSync(file)) { console.log(u, 'FAILED', (r.stderr || '').slice(0, 300)); continue; }
+  ], { encoding: 'utf8', timeout: 170000 });
+  if (!fs.existsSync(file)) { console.log(u, 'FAILED', (r.stderr || '').slice(-300), r.error?.message ?? ''); continue; }
   const c = JSON.parse(fs.readFileSync(file, 'utf8')).categories;
   console.log(u.padEnd(26), Object.entries(c).map(([k, v]) => `${k.slice(0, 4)} ${Math.round(v.score * 100)}`).join('  '));
 }
