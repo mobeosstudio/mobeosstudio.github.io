@@ -1,0 +1,40 @@
+---
+import { articlesFor, renderArticle } from '../data/articles.js';
+import { href } from '../i18n/locales';
+import app from '../i18n/articles.app.json';
+interface Props { locale: string; id?: string }
+const { locale, id } = Astro.props;
+const t = (app as Record<string, Record<string, string>>)[locale] ?? app.en;
+const list = articlesFor(locale);
+const article = id ? list.find((a) => a.id === id) : undefined;
+const body = article ? renderArticle(article.id, locale) : '';
+---
+{article ? (
+  <article class="article">
+    <p class="muted"><a href={href(locale, '/knitmetry/articles')}>← {t.learnArticlesAll}</a></p>
+    <h1>{article.title[locale]}</h1>
+    <div class="prose" set:html={body} />
+  </article>
+) : (
+  <section>
+    <h1>{t.learnArticles}</h1>
+    {list.length === 0
+      ? <div class="card"><p>{t.learnArticlesEmpty}</p></div>
+      : <ul class="alist">{list.map((a) => (
+          <li class="card">
+            <h2><a href={href(locale, `/knitmetry/articles/${a.id}`)}>{a.title[locale]}</a></h2>
+            {a.summary?.[locale] && <p>{a.summary[locale]}</p>}
+          </li>
+        ))}</ul>}
+  </section>
+)}
+<style>
+  .alist { list-style: none; padding: 0; margin: 0; }
+  .alist h2 { font: 700 1.25rem/1.25 var(--serif); margin: 0 0 6px; }
+  .muted { color: var(--muted); font-size: 15px; }
+  .prose { max-width: 68ch; }
+  .prose :global(img) { border-radius: 12px; display: block; margin: 16px 0; }
+  .prose :global(h2) { font: 700 1.4rem/1.3 var(--serif); margin: 28px 0 8px; }
+  .prose :global(h3) { font: 700 1.15rem/1.3 var(--serif); margin: 22px 0 6px; }
+  .prose :global(pre), .prose :global(table) { overflow-x: auto; display: block; max-width: 100%; }
+</style>

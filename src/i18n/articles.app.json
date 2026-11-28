@@ -1,0 +1,47 @@
+{
+ "en": {
+  "learnArticles": "Articles",
+  "learnArticlesEmpty": "Articles will appear here soon",
+  "learnArticlesAll": "All articles"
+ },
+ "ru": {
+  "learnArticles": "Статьи",
+  "learnArticlesEmpty": "Скоро здесь появятся статьи",
+  "learnArticlesAll": "Все статьи"
+ },
+ "uk": {
+  "learnArticles": "Статті",
+  "learnArticlesEmpty": "Незабаром тут з’являться статті",
+  "learnArticlesAll": "Усі статті"
+ },
+ "de": {
+  "learnArticles": "Artikel",
+  "learnArticlesEmpty": "Hier erscheinen bald Artikel",
+  "learnArticlesAll": "Alle Artikel"
+ },
+ "es": {
+  "learnArticles": "Artículos",
+  "learnArticlesEmpty": "Pronto habrá artículos aquí",
+  "learnArticlesAll": "Todos los artículos"
+ },
+ "fr": {
+  "learnArticles": "Articles",
+  "learnArticlesEmpty": "Des articles arriveront bientôt ici",
+  "learnArticlesAll": "Tous les articles"
+ },
+ "it": {
+  "learnArticles": "Articoli",
+  "learnArticlesEmpty": "Presto qui troverai degli articoli",
+  "learnArticlesAll": "Tutti gli articoli"
+ },
+ "pl": {
+  "learnArticles": "Artykuły",
+  "learnArticlesEmpty": "Wkrótce pojawią się tu artykuły",
+  "learnArticlesAll": "Wszystkie artykuły"
+ },
+ "pt": {
+  "learnArticles": "Artigos",
+  "learnArticlesEmpty": "Em breve haverá artigos aqui",
+  "learnArticlesAll": "Todos os artigos"
+ }
+}

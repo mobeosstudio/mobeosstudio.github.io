@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "updated": "2026-11-22",
+  "articles": [
+    {
+      "id": "test-article",
+      "updated": "2026-11-22",
+      "langs": ["ru", "en"],
+      "title": { "ru": "Тестовая статья", "en": "Test article" },
+      "summary": { "ru": "Проверка вёрстки: все элементы разметки в одной статье.", "en": "Layout check: every markup element in one article." },
+      "cover": "test-article/img/sample.png",
+      "draft": true
+    }
+  ]
+}
