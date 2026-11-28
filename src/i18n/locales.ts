@@ -27,7 +27,7 @@ export const UI: Record<Locale, Nav> = {
   pt: { about: 'Sobre', contact: 'Contacto', tools: 'Ferramentas grátis', articles: 'Guias', pieces: 'Peças', news: 'Novidades', faq: 'FAQ e suporte', privacy: 'Privacidade', soon: 'Esta secção está em construção.', play: 'Disponível no Google Play' },
   nb: { about: 'Om oss', contact: 'Kontakt', tools: 'Gratis verktøy', articles: 'Guider', pieces: 'Plagg', news: 'Nyheter', faq: 'FAQ og støtte', privacy: 'Personvern', soon: 'Denne delen er under bygging.', play: 'Last ned på Google Play' },
   nl: { about: 'Over ons', contact: 'Contact', tools: 'Gratis tools', articles: 'Gidsen', pieces: 'Patronen', news: 'Nieuws', faq: 'FAQ en support', privacy: 'Privacy', soon: 'Dit onderdeel is in aanbouw.', play: 'Download op Google Play' },
-  tr: { about: 'Hakkımızda', contact: 'İletişim', tools: 'Ücretsiz araçlar', articles: 'Rehberler', pieces: 'Modeller', news: 'Haberler', faq: 'SSS ve destek', privacy: 'Gizlilik', soon: 'Bu bölüm hazırlanıyor.', play: 'Google Play'den indir' },
+  tr: { about: 'Hakkımızda', contact: 'İletişim', tools: 'Ücretsiz araçlar', articles: 'Rehberler', pieces: 'Modeller', news: 'Haberler', faq: 'SSS ve destek', privacy: 'Gizlilik', soon: 'Bu bölüm hazırlanıyor.', play: "Google Play'den indir" },
   fi: { about: 'Tietoa meistä', contact: 'Yhteystiedot', tools: 'Ilmaiset työkalut', articles: 'Oppaat', pieces: 'Mallit', news: 'Uutiset', faq: 'UKK ja tuki', privacy: 'Tietosuoja', soon: 'Tämä osio on työn alla.', play: 'Lataa Google Playsta' },
   ja: { about: '会社概要', contact: 'お問い合わせ', tools: '無料ツール', articles: 'ガイド', pieces: '編み図', news: 'お知らせ', faq: 'FAQ・サポート', privacy: 'プライバシー', soon: 'このセクションは準備中です。', play: 'Google Play で入手' },
 };
