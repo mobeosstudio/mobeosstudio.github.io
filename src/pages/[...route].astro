@@ -8,6 +8,8 @@ export function getStaticPaths() {
   const out = [];
   for (const locale of ENABLED) {
     for (const page of PAGES) {
+      // /knitmetry (en) — статический лендинг моста из public/knitmetry/ (bridge); остальные языки ведут на него с ?lang=
+      if (page.path === '/knitmetry' && locale === 'en') continue;
       const full = href(locale, page.path).replace(/^\/|\/$/g, '');
       out.push({ params: { route: full === '' ? undefined : full }, props: { locale, page } });
     }
@@ -18,11 +20,14 @@ export function getStaticPaths() {
 const { locale, page } = Astro.props;
 const ui = UI[locale];
 const heading = page.key ? (ui as Record<string, string>)[page.key] : page.brand;
+const bridgeRedirect = page.path === '/knitmetry' ? `/knitmetry/?lang=${locale}` : null;
 const Layout = page.theme === 'studio' ? StudioLayout : KnitLayout;
 const title = page.key ? `${heading} — ${page.theme === 'studio' ? 'Mobeos Studio' : 'Knitmetry'}` : `${heading}`;
 const description = page.theme === 'studio' ? 'Mobeos Studio — apps for makers.' : 'Knitmetry — knitting patterns that fit your measurements.';
 ---
-<Layout locale={locale} path={page.path} title={title} description={description}>
+{bridgeRedirect
+? <html lang={locale}><head><meta charset="utf-8"><title>Knitmetry</title><meta name="robots" content="noindex"><link rel="canonical" href={'https://mobeosstudio.com' + bridgeRedirect}><meta http-equiv="refresh" content={'0; url=' + bridgeRedirect}></head><body><a href={bridgeRedirect}>Knitmetry</a></body></html>
+: <Layout locale={locale} path={page.path} title={title} description={description}>
   <h1>{heading}</h1>
   {page.path === '/' || page.path === '/knitmetry'
     ? <p class="lead">{description}</p>
@@ -32,3 +37,4 @@ const description = page.theme === 'studio' ? 'Mobeos Studio — apps for makers
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.mobeos.knitmetry" rel="noopener">{ui.play}</a>
   )}
 </Layout>
+}
