@@ -6,7 +6,7 @@
   },
   {
    "q": "Which garments can it calculate?",
-   "a": "Eleven: hat, socks, raglan sweater, raglan cardigan, mittens, drop-shoulder sweater, blanket, dress, snood and cowl, round-yoke sweater, and vest and top. The raglans are knitted top-down and seamless, the round-yoke sweater also has a bottom-up option, and the blanket comes in sizes from baby to sofa throw. A colourwork motif can be added to every garment except the vest and top."
+   "a": "Eleven: hat, socks, raglan sweater, raglan cardigan, mittens, drop-shoulder sweater, blanket, dress, snood and cowl, round-yoke sweater, and vest and top. The raglans are knitted top-down and seamless, the round-yoke sweater also has a bottom-up option, and the blanket comes in sizes from baby to sofa throw. A colorwork motif can be added to every garment except the vest and top."
   },
   {
    "q": "How does the 7-day trial work?",
@@ -22,7 +22,7 @@
   },
   {
    "q": "Which measurements do I need, and how do I take them?",
-   "a": "Each garment wizard lists the measurements it needs; take them with a tape over the clothes you plan to wear underneath, in centimetres or inches, whichever you set in the app. Optional measurements can be left blank: the app estimates them from the others and marks them as estimates in the instructions. You can save sets like Me, Husband or Child and reuse them for any garment, and the app warns you if a measurement looks inconsistent or the ease is out of range."
+   "a": "Each garment wizard lists the measurements it needs; take them with a tape measure over the clothes you plan to wear underneath, in centimeters or inches, whichever you set in the app. Optional measurements can be left blank: the app estimates them from the others and marks them as estimates in the instructions. You can save sets like Me, Husband or Child and reuse them for any garment, and the app warns you if a measurement looks inconsistent or the ease is out of range."
   },
   {
    "q": "What is gauge and why does the app ask for it?",
@@ -30,7 +30,7 @@
   },
   {
    "q": "Where are my measurements and projects stored?",
-   "a": "They are kept in the app's own database on your phone, and the app has no account. Android's automatic backup to your own Google Drive is enabled, so your data may be in your backup as well. Nothing is sent to us, apart from an email you choose to write to support. You can also export all your projects to a file and import them later."
+   "a": "They are kept in the app's own database on your phone, and there is no account to create. Android's automatic backup to your own Google Drive is enabled, so your data may be in your backup as well. Nothing is sent to us, apart from an email you choose to write to support. You can also export all your projects to a file and import them later."
   },
   {
    "q": "Is there an iPhone version?",
@@ -44,7 +44,7 @@
  "ru": [
   {
    "q": "Что такое Knitmetry и на чём оно работает?",
-   "a": "Это приложение для Android, которое считает описание вязаной вещи по вашим меркам и плотности образца: пошаговый текст, чертёж детали с размерами, PDF и счётчик рядов внутри описания. Аккаунт не нужен, расчёт идёт прямо на телефоне, интернет не требуется. Сеть понадобится только для оформления и проверки подписки в Google Play; без связи подписка действует ещё 30 дней после последней проверки."
+   "a": "Это приложение для Android, которое рассчитывает выкройку вязаной вещи по вашим меркам и плотности образца: пошаговый текст, чертёж детали с размерами, PDF и счётчик рядов внутри описания. Аккаунт не нужен, расчёт идёт прямо на телефоне, интернет не требуется. Сеть понадобится только для оформления и проверки подписки в Google Play; без связи подписка действует ещё 30 дней после последней проверки."
   },
   {
    "q": "Что открыто в пробные 7 дней и что останется бесплатным потом?",
@@ -52,19 +52,19 @@
   },
   {
    "q": "Как устроена подписка и как её отменить?",
-   "a": "Есть два плана — на месяц и на год. Подписка открывает все 11 изделий, счётчик внутри описания, PDF и конструктор узоров. Оформляется она через Google Play, там же, в разделе подписок вашего аккаунта, её можно отменить."
+   "a": "Есть два плана — на месяц и на год. Подписка открывает все 11 изделий, счётчик внутри описания, PDF и конструктор узоров. Оформляется она через Google Play. Отменить её можно там же, в разделе «Подписки» вашего аккаунта."
   },
   {
    "q": "Какие изделия умеет считать приложение?",
    "a": "Сейчас их 11: шапка, носки, варежки, свитер-реглан, кардиган-реглан, свитер со спущенным плечом, свитер с круглой кокеткой, платье, плед, снуд и хомут, жилет и топ. Реглан и кардиган вяжутся сверху вниз без швов, у кокетки есть вариант снизу вверх. На все изделия, кроме жилета и топа, можно положить жаккардовый узор."
   },
   {
-   "q": "Как снимать мерки?",
+   "q": "Какие мерки нужны?",
    "a": "Мастер каждого изделия сам спрашивает нужные мерки — обхват груди, талии, бёдер, рост и так далее. Необязательные мерки можно пропустить: приложение оценит их по остальным и отметит в описании как оценку. Если мерки не согласуются между собой или свобода облегания выходит за разумные пределы, вы увидите предупреждение. Наборы мерок — «Я», «Муж», «Ребёнок» или под своим именем — сохраняются и подходят к любому изделию. Единицы — сантиметры или дюймы, для дюймов есть клавиатура с дробями."
   },
   {
    "q": "Что такое плотность и зачем вязать образец?",
-   "a": "Плотность — это сколько петель и рядов у вас получается в 10 см или 4 дюймах вашей пряжей и вашими спицами. Именно по ней считается число петель во всём описании, поэтому без образца вещь выйдет другого размера. Введите петли по образцу, ряды — по желанию. Для шапки можно обойтись без образца и взять плотность по классу пряжи CYC 1–6. Как связать и измерить образец, показано в уроках во вкладке «Учиться»."
+   "a": "Плотность — это сколько петель и рядов у вас получается в 10 см или 4 дюймах вашей пряжей и вашими спицами. Именно по ней считается число петель во всём описании, поэтому без образца вещь может выйти не того размера. Введите петли по образцу, ряды — по желанию. Для шапки можно обойтись без образца и взять плотность по классу пряжи CYC 1–6. Как связать и измерить образец, показано в уроках во вкладке «Учиться»."
   },
   {
    "q": "Куда попадают мои мерки и проекты?",
@@ -82,7 +82,7 @@
  "uk": [
   {
    "q": "Що таке Knitmetry і на чому він працює?",
-   "a": "Knitmetry — застосунок для Android, який рахує викрійку виробу за вашими мірками та щільністю зразка. Ви отримуєте покрокове описання, креслення деталі з мірками, PDF і лічильник рядів усередині викрійки. Облікового запису немає, інтернет потрібен лише для оформлення й перевірки підписки; без мережі підписка тримається 30 днів після останньої перевірки."
+   "a": "Knitmetry — застосунок для Android, який розраховує викрійку виробу за вашими мірками та щільністю зразка. Ви отримуєте покроковий опис, креслення деталі з мірками, PDF і лічильник рядів усередині викрійки. Облікового запису немає, інтернет потрібен лише для оформлення й перевірки підписки; без мережі підписка тримається 30 днів після останньої перевірки."
   },
   {
    "q": "Які вироби можна порахувати?",
@@ -90,7 +90,7 @@
   },
   {
    "q": "Що відкрито в пробний період і що залишається безкоштовним потім?",
-   "a": "Пробний період триває 7 днів, без картки, його відлічує сам застосунок від першого запуску. У цей час повністю відкрита шапка: розрахунок, описання, креслення, PDF і лічильник у викрійці; інші вироби показуються як передперегляд — креслення і початок описання. Після проби перша шапка, яку ви почали, лишається відкритою для читання, нічого не видаляється. Завжди безкоштовні уроки, калькулятори, розмірні сітки, «Мій розмір», окремий лічильник рядів, список проєктів, налаштування та експорт і імпорт."
+   "a": "Пробний період триває 7 днів, без картки, його відлічує сам застосунок від першого запуску. У цей час повністю відкрита шапка: розрахунок, описання, креслення, PDF і лічильник у викрійці; інші вироби доступні в попередньому перегляді — креслення і початок опису. Після проби перша шапка, яку ви почали, лишається відкритою для читання, нічого не видаляється. Завжди безкоштовні уроки, калькулятори, розмірні сітки, «Мій розмір», окремий лічильник рядів, список проєктів, налаштування та експорт і імпорт."
   },
   {
    "q": "Як працює підписка і що вона дає?",
@@ -124,27 +124,27 @@
  "de": [
   {
    "q": "Was ist Knitmetry und was brauche ich dafür?",
-   "a": "Knitmetry ist eine Android-App aus Google Play, die aus Ihren eigenen Maßen und Ihrer Maschenprobe eine Strickanleitung berechnet: Schritt für Schritt, mit Schnittskizze, PDF und Reihenzähler. Ein Konto gibt es nicht, die App sendet Ihre Maße und Projekte nicht weiter und zeigt keine Werbung; aus dem Netz lädt sie nur Artikel von der Website des Studios. Internet brauchen Sie nur zum Abschließen und Prüfen des Abos; ohne Verbindung bleibt ein Abo 30 Tage gültig."
+   "a": "Knitmetry ist eine Android-App, erhältlich bei Google Play,, die aus Ihren eigenen Maßen und Ihrer Maschenprobe eine Strickanleitung berechnet: Schritt für Schritt, mit Schnittskizze, PDF und Reihenzähler. Ein Konto gibt es nicht, die App sendet Ihre Maße und Projekte nicht weiter und zeigt keine Werbung; aus dem Netz lädt sie nur Artikel von der Website des Studios. Internet brauchen Sie nur zum Abschließen und Prüfen des Abos; ohne Verbindung bleibt ein Abo 30 Tage gültig."
   },
   {
    "q": "Welche Strickstücke kann die App berechnen?",
-   "a": "Elf Stück: Mütze, Socken, Raglanpullover, Raglan-Strickjacke, Fäustlinge, Pullover mit überschnittener Schulter, Decke, Kleid, Loop und Halswärmer, Pullover mit Rundpasse sowie Weste und Top. Raglan und Raglan-Strickjacke werden von oben nach unten ohne Nähte gestrickt, die Decke gibt es auch in Baby- und Sofagröße, die Mütze für Erwachsene, Kinder und Babys. Ein eigenes Farbmuster lässt sich auf zehn der elf Stücke legen, nur nicht auf Weste und Top."
+   "a": "Elf Modelle: Mütze, Socken, Raglanpullover, Raglan-Strickjacke, Fäustlinge, Pullover mit überschnittener Schulter, Decke, Kleid, Loop und Schlauchschal, Pullover mit runder Passe sowie Weste und Top. Raglanpullover und Raglan-Strickjacke werden von oben nach unten ohne Nähte gestrickt, die Decke gibt es auch in Baby- und Sofagröße, die Mütze für Erwachsene, Kinder und Babys. Ein eigenes Farbmuster lässt sich mit Abo auf zehn der elf Modelle legen, nur nicht auf Weste und Top."
   },
   {
    "q": "Wie funktioniert die 7-Tage-Probezeit?",
-   "a": "Die Probezeit zählt die App selbst ab dem ersten Start, ohne Karte und ohne Anmeldung. In diesen sieben Tagen ist die Mütze komplett offen: Berechnung, Anleitung, Skizze, PDF und Reihenzähler in der Anleitung. Alle anderen Stücke sehen Sie als Vorschau mit Skizze und den ersten Schritten, ohne PDF und Zähler. Drei Tage vor dem Ende bekommen Sie einen Hinweis."
+   "a": "Die Probezeit zählt die App selbst ab dem ersten Start, ohne Karte und ohne Anmeldung. In diesen sieben Tagen ist die Mütze vollständig freigeschaltet: Berechnung, Anleitung, Skizze, PDF und Reihenzähler in der Anleitung. Alle anderen Stücke sehen Sie als Vorschau mit Skizze und den ersten Schritten, ohne PDF und Zähler. Drei Tage vor dem Ende bekommen Sie einen Hinweis."
   },
   {
    "q": "Was bleibt nach der Probezeit kostenlos?",
-   "a": "Dauerhaft kostenlos sind die 15 kurzen Lektionen, die vier Rechner (Maschenprobe, Umrechnen der Maschenzahl auf eine andere Maschenprobe, gleichmäßige Zu- und Abnahmen, Garnverbrauch), die Größentabellen und Meine Größe, der separate Reihenzähler, die Projektliste, die Einstellungen sowie Export und Import Ihrer Projekte. Die erste Mütze, die Sie in der Probezeit angefangen haben, bleibt zum Lesen offen, bis Sie sie als fertig markieren. Die Vorschau der übrigen Stücke bleibt ebenfalls erhalten, gelöscht wird nichts."
+   "a": "Dauerhaft kostenlos sind die 15 kurzen Lektionen, die vier Rechner (Maschenprobe, Umrechnen der Maschenzahl auf eine andere Maschenprobe, gleichmäßige Zu- und Abnahmen, Garnverbrauch), die Größentabellen und „Meine Größe“, der separate Reihenzähler, die Projektliste, die Einstellungen sowie Export und Import Ihrer Projekte. Die erste Mütze, die Sie in der Probezeit angefangen haben, bleibt zum Lesen offen, bis Sie sie als fertig markieren. Die Vorschau der übrigen Stücke bleibt ebenfalls erhalten, gelöscht wird nichts."
   },
   {
    "q": "Wie funktioniert das Abo und wie kündige ich es?",
-   "a": "Es gibt zwei Pläne, einen Jahres- und einen Monatsplan. Das Abo öffnet alle elf Stücke, den Reihenzähler in der Anleitung, den PDF-Export und den Musterbaukasten mit 16 fertigen Motiven. Das Abo läuft über Google Play; verwalten und kündigen Sie es dort in Ihren Abo-Einstellungen, nicht in der App."
+   "a": "Es gibt zwei Pläne, einen Jahres- und einen Monatsplan. Das Abo schaltet alle elf Modelle frei, den Reihenzähler in der Anleitung, den PDF-Export und den Musterbaukasten mit 16 fertigen Motiven. Das Abo läuft über Google Play; verwalten und kündigen Sie es dort in Ihren Abo-Einstellungen, nicht in der App."
   },
   {
    "q": "Wie nehme ich die Maße richtig?",
-   "a": "Geben Sie die Maße in Zentimetern oder Zoll ein, die Einheit stellen Sie einmal für die ganze App ein; für Zoll gibt es eine Tastatur mit Brüchen wie ¼ und ½. Nur die Pflichtmaße sind nötig: fehlende Maße schätzt die App aus den übrigen und kennzeichnet sie in der Anleitung als Schätzung. Bei unstimmigen Werten oder ungewöhnlicher Bequemlichkeitszugabe warnt die App. Maßsätze wie „Ich“, „Mann“ oder „Kind“ lassen sich speichern und für jedes Stück wiederverwenden; unter Meine Größe finden Sie Ihre Größe nach Brust-, Taillen- und Hüftumfang und Körpergröße in US- und Craft-Yarn-Council-Tabellen."
+   "a": "Geben Sie die Maße in Zentimetern oder Zoll ein, die Einheit stellen Sie einmal für die ganze App ein; für Zoll gibt es eine Tastatur mit Brüchen wie ¼ und ½. Nur die Pflichtmaße sind nötig: fehlende Maße schätzt die App aus den übrigen und kennzeichnet sie in der Anleitung als Schätzung. Bei unstimmigen Werten oder einer ungewöhnlichen Bewegungszugabe warnt die App. Maßsätze wie „Ich“, „Mann“ oder „Kind“ lassen sich speichern und für jedes Stück wiederverwenden; unter „Meine Größe“ finden Sie Ihre Größe nach Brust-, Taillen- und Hüftumfang und Körpergröße in US- und Craft-Yarn-Council-Tabellen."
   },
   {
    "q": "Was ist die Maschenprobe und warum ist sie so wichtig?",
@@ -165,7 +165,7 @@
  ],
  "es": [
   {
-   "q": "¿Qué es Knitmetry y en qué funciona?",
+   "q": "¿Qué es Knitmetry y en qué dispositivos funciona?",
    "a": "Knitmetry es una app para Android que calcula el patrón de una prenda a partir de tus medidas y de la muestra de tu lana. Obtienes las instrucciones paso a paso, el esquema de la pieza con las medidas y el patrón en PDF. Solo está en Google Play, de momento no hay versión para iPhone."
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "q": "¿Qué prendas puedo calcular?",
-   "a": "Once prendas: gorro, calcetines, jersey raglán, chaqueta raglán, manoplas, jersey de hombro caído, manta, vestido, cuello y snood, jersey de canesú redondo, y chaleco y top. El raglán y la chaqueta raglán se tejen de arriba abajo sin costuras. En todas menos en el chaleco puedes añadir un motivo de jacquard."
+   "a": "Once prendas: gorro, calcetines, jersey raglán, cárdigan raglán, manoplas, jersey de hombro caído, manta, vestido, cuello circular (snood), jersey con canesú redondo, y chaleco y top. El jersey y el cárdigan raglán se tejen de arriba abajo sin costuras. En todas menos en el chaleco puedes añadir un motivo de jacquard."
   },
   {
    "q": "¿Cómo funciona la prueba de 7 días?",
@@ -186,7 +186,7 @@
   },
   {
    "q": "¿Cómo funciona la suscripción y cómo la cancelo?",
-   "a": "Hay dos planes, anual y mensual, y los dos abren todas las prendas, el contador de vueltas dentro del patrón, el PDF y el diseñador de motivos de jacquard. El diseñador de motivos solo está con suscripción, no se abre en la prueba. La suscripción se contrata y se gestiona en Google Play, y desde allí, en el apartado de suscripciones, se cancela."
+   "a": "Hay dos planes, anual y mensual, y los dos abren todas las prendas, el contador de vueltas dentro del patrón, el PDF y el diseñador de motivos de jacquard. El diseñador de motivos solo está disponible con la suscripción; la prueba no lo incluye. La suscripción se contrata y se gestiona en Google Play, y se cancela desde el apartado de suscripciones de Google Play."
   },
   {
    "q": "¿Qué medidas necesito y cómo las introduzco?",
@@ -194,11 +194,11 @@
   },
   {
    "q": "¿Qué es la muestra y por qué importa tanto?",
-   "a": "La muestra es un trozo de tejido que haces con tu lana y tus agujas para contar cuántos puntos caben en 10 cm o 4 pulgadas; las vueltas son opcionales. Todo el patrón se calcula sobre ese número, así que con una muestra mal medida la prenda no sale a tu talla. Solo en el gorro puedes saltarte la muestra y elegir la densidad por la clase de lana CYC 1 a 6."
+   "a": "La muestra es un trozo de tejido que haces con tu lana y tus agujas para contar cuántos puntos caben en 10 cm o 4 pulgadas; las vueltas son opcionales. Todo el patrón se calcula sobre ese número, así que con una muestra mal medida la prenda no sale a tu talla. Solo en el gorro puedes saltarte la muestra y elegir la densidad según el grosor del hilo en la escala CYC (1 a 6)."
   },
   {
    "q": "¿Dónde se guardan mis medidas y mis proyectos?",
-   "a": "Los proyectos se guardan en tu teléfono, no hay cuenta y tus medidas no nos llegan a nosotros. Lo único que sale de la app es un correo si tú decides enviarlo desde ella. Ten en cuenta que la copia de seguridad automática de Android está activada, así que los datos pueden copiarse a tu propio Google Drive. Además puedes exportar todos los proyectos a un archivo e importarlos después."
+   "a": "Los proyectos se guardan en tu teléfono, no hay cuenta y tus medidas no nos llegan. Lo único que sale de la app es un correo si tú decides enviarlo desde ella. Ten en cuenta que la copia de seguridad automática de Android está activada, así que los datos pueden copiarse a tu propio Google Drive. Además puedes exportar todos los proyectos a un archivo e importarlos después."
   },
   {
    "q": "¿Cómo contacto con soporte?",
@@ -216,19 +216,19 @@
   },
   {
    "q": "Comment fonctionne l'essai de 7 jours ?",
-   "a": "L'essai dure 7 jours, sans carte bancaire, et se compte dans l'application à partir du premier lancement. Pendant l'essai, seul le bonnet est entièrement ouvert : calcul, explications, schéma, PDF et compteur de rangs. Les autres modèles sont en aperçu, avec le schéma et le début des explications. Le concepteur de motifs jacquard n'est pas inclus dans l'essai."
+   "a": "L'essai dure 7 jours, sans carte bancaire, et se compte dans l'application à partir du premier lancement. Pendant l'essai, seul le bonnet est entièrement accessible : calcul, explications, schéma, PDF et compteur de rangs. Les autres modèles sont en aperçu, avec le schéma et le début des explications. Le concepteur de motifs jacquard n'est pas inclus dans l'essai."
   },
   {
    "q": "Que reste-t-il gratuit après l'essai ?",
-   "a": "Rien n'est supprimé. Restent gratuits : les 15 leçons illustrées, les 4 calculateurs, les grilles de tailles et « Ma taille », le compteur de rangs indépendant, la liste des projets, les réglages ainsi que l'export et l'import de vos projets. Le premier bonnet commencé pendant l'essai reste lisible jusqu'à ce que vous le marquiez comme terminé, et l'aperçu des autres modèles reste disponible."
+   "a": "Rien n'est supprimé. Restent gratuits : les 15 leçons illustrées, les 4 calculateurs, les grilles de tailles et « Ma taille », le compteur de rangs indépendant, la liste des projets, les réglages ainsi que l'export et l'import de vos projets. Le premier bonnet commencé pendant l'essai reste consultable, en lecture seule, jusqu'à ce que vous le marquiez comme terminé, et l'aperçu des autres modèles reste disponible."
   },
   {
    "q": "Comment marche l'abonnement et comment le résilier ?",
-   "a": "Il existe deux formules, mensuelle et annuelle, qui ouvrent les 11 modèles, le compteur de rangs dans le patron, le PDF et le concepteur de motifs jacquard. L'abonnement est souscrit et géré par Google Play : la résiliation se fait dans la rubrique Abonnements de votre compte Google Play, pas dans l'application."
+   "a": "Il existe deux formules, mensuelle et annuelle, qui donnent accès aux 11 modèles, le compteur de rangs dans le patron, le PDF et le concepteur de motifs jacquard. L'abonnement se souscrit et se gère via Google Play : la résiliation se fait dans la rubrique Abonnements de votre compte Google Play, pas dans l'application."
   },
   {
    "q": "Quels modèles peut-on tricoter ?",
-   "a": "Onze modèles : bonnet, chaussettes, pull raglan, cardigan raglan, moufles, pull à épaules tombantes, couverture, robe, snood et col, pull à empiècement rond, débardeur et top. Le raglan et le cardigan raglan se tricotent de haut en bas, sans couture ; le pull à empiècement rond existe aussi de bas en haut. Un motif jacquard peut être ajouté sur tous les modèles sauf le débardeur et le top."
+   "a": "Onze modèles : bonnet, chaussettes, pull raglan, cardigan raglan, moufles, pull à épaules tombantes, couverture, robe, snood et tour de cou, pull à empiècement rond, gilet sans manches et top. Le raglan et le cardigan raglan se tricotent de haut en bas, sans couture ; le pull à empiècement rond existe aussi de bas en haut. Un motif jacquard peut être ajouté sur tous les modèles sauf le gilet sans manches et top."
   },
   {
    "q": "Comment prendre ses mesures ?",
@@ -240,7 +240,7 @@
   },
   {
    "q": "Mes mesures et mes projets sont-ils envoyés quelque part ?",
-   "a": "Il n'y a pas de compte et l'application n'envoie ni vos mesures ni vos projets ; côté réseau, elle télécharge seulement les articles du site du studio. Ils sont enregistrés sur votre téléphone ; la sauvegarde automatique d'Android peut les copier dans votre propre Google Drive. La seule chose qui nous arrive, ce sont les messages que vous nous envoyez vous-même."
+   "a": "Il n'y a pas de compte et l'application n'envoie ni vos mesures ni vos projets ; côté réseau, elle télécharge seulement les articles du site du studio. Ils sont enregistrés sur votre téléphone ; la sauvegarde automatique d'Android peut les copier dans votre propre Google Drive. Seuls les messages que vous nous envoyez vous-même nous parviennent."
   },
   {
    "q": "Y aura-t-il une version iPhone, et comment joindre le support ?",
@@ -250,11 +250,11 @@
  "it": [
   {
    "q": "Che cos'è Knitmetry e su quali dispositivi funziona?",
-   "a": "Knitmetry è un'app Android che calcola lo schema di un capo a maglia partendo dalle tue misure e dal tuo campione. Ottieni le istruzioni passo per passo, lo schema del pezzo con le misure, un PDF e un contaferri dentro lo schema. L'app non richiede un account e non invia le tue misure né i tuoi progetti: dalla rete scarica solo gli articoli dal sito dello studio. La connessione serve per sottoscrivere e verificare l'abbonamento, che senza rete resta valido per 30 giorni dall'ultimo controllo."
+   "a": "Knitmetry è un'app Android che calcola lo schema di un capo a maglia partendo dalle tue misure e dal tuo campione. Ottieni le istruzioni passo per passo, il disegno quotato del pezzo, un PDF e un contaferri dentro lo schema. L'app non richiede un account e non invia le tue misure né i tuoi progetti: dalla rete scarica solo gli articoli dal sito dello studio. La connessione serve per sottoscrivere e verificare l'abbonamento, che senza rete resta valido per 30 giorni dall'ultimo controllo."
   },
   {
    "q": "Come funziona la prova gratuita di 7 giorni?",
-   "a": "La prova dura 7 giorni, la conta l'app stessa dal primo avvio e non chiede nessuna carta. In questi giorni il cappello è aperto per intero: calcolo, istruzioni, schema, PDF e contaferri. Gli altri capi si vedono in anteprima, cioè lo schema e le prime righe delle istruzioni, senza PDF e senza contaferri. Tre giorni prima della scadenza l'app ti avvisa."
+   "a": "La prova dura 7 giorni, la conta l'app stessa dal primo avvio e non chiede nessuna carta. In questi giorni il cappello è aperto per intero: calcolo, istruzioni, schema, PDF e contaferri. Gli altri capi si vedono in anteprima, cioè il disegno quotato e i primi passi delle istruzioni, senza PDF e senza contaferri. Tre giorni prima della scadenza l'app ti avvisa."
   },
   {
    "q": "Cosa resta gratis dopo la prova?",
@@ -266,11 +266,11 @@
   },
   {
    "q": "Quali capi posso calcolare?",
-   "a": "Sono 11: cappello, calze, maglione raglan, cardigan raglan, muffole, maglione a spalla scesa, coperta, vestito, scaldacollo e snood, maglione con sprone rotondo, gilet e top. Il raglan e il cardigan raglan si lavorano dall'alto in basso senza cuciture, il gilet si può fare anche a pezzi con cuciture. Il motivo jacquard si può aggiungere a tutti i capi tranne gilet e top."
+   "a": "Sono 11: cappello, calzini, maglione raglan, cardigan raglan, muffole, maglione a spalla scesa, coperta, abito, scaldacollo e snood, maglione con sprone rotondo, gilet e top. Il raglan e il cardigan raglan si lavorano dall'alto in basso senza cuciture, il gilet si può fare anche a pezzi con cuciture. Il motivo jacquard si può aggiungere a tutti i capi tranne gilet e top."
   },
   {
    "q": "Come prendo le misure?",
-   "a": "Misura il corpo con un metro da sarta e inserisci i valori in centimetri o in pollici, come preferisci nelle impostazioni; per i pollici c'è una tastiera con le frazioni ⅛, ¼, ½ e ¾. Le misure facoltative che non inserisci vengono stimate dalle altre e segnalate come stima nel testo. Puoi salvare più set di misure, ad esempio «Io», «Marito», «Bambino», e usarli per qualsiasi capo. Se una misura non torna con le altre o la vestibilità esce dai limiti, l'app ti avverte."
+   "a": "Misura il corpo con un metro da sarta e inserisci i valori in centimetri o in pollici, a scelta nelle impostazioni; per i pollici c'è una tastiera con le frazioni ⅛, ¼, ½ e ¾. Le misure facoltative che non inserisci vengono stimate dalle altre e segnalate come stima nel testo. Puoi salvare più set di misure, ad esempio «Io», «Marito», «Bambino», e usarli per qualsiasi capo. Se una misura non torna con le altre o la vestibilità esce dai limiti, l'app ti avverte."
   },
   {
    "q": "Che cos'è il campione e perché è così importante?",
@@ -300,7 +300,7 @@
   },
   {
    "q": "Co zostaje za darmo po okresie próbnym?",
-   "a": "Zawsze bezpłatne są: 15 krótkich lekcji z ilustracjami, 4 kalkulatory (gęstość z próbki, przeliczenie oczek na inną gęstość, równomierne dodawanie i ujmowanie oczek, zużycie włóczki), tabele rozmiarów i Mój rozmiar, osobny licznik rzędów, lista projektów, ustawienia oraz eksport i import projektów. Pierwsza czapka zaczęta w okresie próbnym zostaje otwarta do odczytu, podgląd innych modeli nadal działa. Nic nie jest usuwane."
+   "a": "Zawsze bezpłatne są: 15 krótkich lekcji z ilustracjami, 4 kalkulatory (gęstość z próbki, przeliczenie oczek na inną gęstość, równomierne dodawanie i ujmowanie oczek, zużycie włóczki), tabele rozmiarów i ekran „Mój rozmiar”, osobny licznik rzędów, lista projektów, ustawienia oraz eksport i import projektów. Pierwsza czapka zaczęta w okresie próbnym zostaje otwarta do odczytu, podgląd innych modeli nadal działa. Nic nie jest usuwane."
   },
   {
    "q": "Jak działa subskrypcja i jak ją anulować?",
@@ -311,11 +311,11 @@
    "a": "Jedenaście: czapka (dla dorosłego, dziecka i niemowlaka), skarpety, sweter z reglanem od góry bez szwów, kardigan z reglanem, rękawice z jednym palcem, sweter ze spuszczonym ramieniem, koc (m.in. rozmiar dziecięcy i narzuta na sofę), sukienka, komin, sweter z okrągłym karczkiem (także od dołu) oraz kamizelka i top, nowość w wersji 1.0.3. Wzór żakardowy można nałożyć na wszystkie modele poza kamizelką i topem."
   },
   {
-   "q": "Jak zmierzyć siebie, żeby opis wyszedł dobrze?",
+   "q": "Jak wpisuje się wymiary?",
    "a": "Wprowadzasz wymiary w centymetrach lub calach, jedno ustawienie na całą aplikację; dla cali jest własna klawiatura z ułamkami ⅛, ¼, ½, ¾. Wymiary można zapisać jako zestaw (Ja, Mąż, Dziecko, własna nazwa) i użyć w każdym modelu. Jeśli pominiesz nieobowiązkowy wymiar, aplikacja oszacuje go z pozostałych i zaznaczy to w opisie. Przy niespójnych wymiarach lub nietypowym luzie dostaniesz ostrzeżenie."
   },
   {
-   "q": "Czym jest próbka i gęstość, i czemu to ważne?",
+   "q": "Czym są próbka i gęstość i dlaczego są ważne?",
    "a": "Gęstość to liczba oczek, a opcjonalnie rzędów, na 10 cm lub 4 cale Twojej dzianiny, zmierzona na próbce z tej włóczki i tych drutów. Cały opis liczy się właśnie z niej, więc bez próbki wymiary nie będą się zgadzać. Tylko przy czapce możesz zamiast próbki wybrać klasę włóczki CYC 1–6."
   },
   {
@@ -324,7 +324,7 @@
   },
   {
    "q": "Kiedy będzie wersja na iPhone'a?",
-   "a": "Na razie Knitmetry jest tylko na Androida, w Google Play. Wersja na iPhone'a jest planowana później; daty nie podajemy."
+   "a": "Na razie Knitmetry jest tylko na Androida, w Google Play. Wersja na iPhone'a ma powstać później; daty nie podajemy."
   },
   {
    "q": "Jak skontaktować się z pomocą?",
@@ -333,7 +333,7 @@
  ],
  "pt": [
   {
-   "q": "O que é o Knitmetry e o que preciso para o usar?",
+   "q": "O que é a Knitmetry e o que preciso para a usar? e o que preciso para o usar?",
    "a": "É uma app Android que calcula a receita de uma peça de tricot a partir das suas medidas e da sua amostra. Recebe a descrição passo a passo, o esquema da peça com as medidas, o PDF e um contador de carreiras dentro da receita. Não precisa de conta nem de ligação à internet para calcular; a internet só é necessária para ativar ou verificar a subscrição."
   },
   {
@@ -350,7 +350,7 @@
   },
   {
    "q": "Como funciona a subscrição e como a cancelo?",
-   "a": "Há dois planos, anual e mensal, feitos através do Google Play. A subscrição abre todas as 11 peças, o contador dentro da receita, o PDF e o editor de motivos jacquard. Para cancelar, abra a app Google Play, entre em Subscrições e cancele a do Knitmetry; o cancelamento é gerido pela Google, não por nós."
+   "a": "Há dois planos, anual e mensal, subscritos através do Google Play. A subscrição abre todas as 11 peças, o contador dentro da receita, o PDF e o editor de motivos jacquard. Para cancelar, abra a app Google Play, entre em Subscrições e cancele a da Knitmetry; o cancelamento é gerido pela Google, não por nós."
   },
   {
    "q": "Que peças posso calcular?",
@@ -362,7 +362,7 @@
   },
   {
    "q": "O que é a amostra e porque é tão importante?",
-   "a": "A amostra é um quadrado tricotado com a sua lã e as suas agulhas, onde conta quantos pontos tem em 10 cm (ou 4 polegadas); as carreiras são opcionais. Toda a receita é calculada com base nesse número, por isso sem amostra as medidas finais não correspondem às suas. Só no gorro pode saltar a amostra e escolher a classe de fio CYC 1 a 6. Nas ferramentas há uma calculadora que ajuda a converter a amostra."
+   "a": "A amostra é um quadrado tricotado com a sua lã e as suas agulhas, onde conta quantas malhas tem em 10 cm (ou 4 polegadas); as carreiras são opcionais. Toda a receita é calculada com base nesse número, por isso sem amostra as medidas finais não correspondem às suas. Só no gorro pode saltar a amostra e escolher a classe de fio CYC 1 a 6. No separador Ferramentas há uma calculadora que ajuda a converter a amostra."
   },
   {
    "q": "As minhas medidas ficam privadas?",
@@ -370,7 +370,7 @@
   },
   {
    "q": "Existe versão para iPhone e como contacto o suporte?",
-   "a": "Por agora o Knitmetry existe só para Android. A versão para iPhone está prevista para mais tarde, ainda sem data. Para dúvidas ou problemas escreva para support@mobeosstudio.com."
+   "a": "Por agora a Knitmetry existe só para Android. A versão para iPhone está prevista para mais tarde, ainda sem data. Para dúvidas ou problemas escreva para support@mobeosstudio.com."
   }
  ]
 }
