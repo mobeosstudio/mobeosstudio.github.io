@@ -3,6 +3,7 @@ import StudioLayout from '../layouts/StudioLayout.astro';
 import KnitLayout from '../layouts/KnitLayout.astro';
 import { ENABLED, UI, href } from '../i18n/locales';
 import { PAGES } from '../pages-def';
+import Tools from '../components/Tools.astro';
 
 export function getStaticPaths() {
   const out = [];
@@ -32,7 +33,9 @@ const description = page.theme === 'studio' ? 'Mobeos Studio — apps for makers
   {page.path === '/' || page.path === '/knitmetry'
     ? <p class="lead">{description}</p>
     : null}
-  <div class="card"><p>{ui.soon}</p></div>
+  {page.path === '/knitmetry/tools'
+    ? <Tools locale={locale} />
+    : <div class="card"><p>{ui.soon}</p></div>}
   {page.theme === 'knit' && page.path === '/knitmetry' && (
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.mobeos.knitmetry" rel="noopener">{ui.play}</a>
   )}

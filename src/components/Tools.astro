@@ -1,0 +1,108 @@
+---
+// Free online «Tools» page: the four calculators of the app's Tools tab (gauge, restitch, even inc/dec, yarn).
+// All texts are the app's own strings (src/i18n/tools.json); numbers by src/engine/appTools.js, wording by src/engine/appToolsFormat.js.
+import dictAll from '../i18n/tools.json';
+import { makeFormat } from '../engine/appToolsFormat.js';
+import { UI } from '../i18n/locales';
+
+interface Props { locale: keyof typeof dictAll }
+const { locale } = Astro.props;
+const dict = dictAll[locale] as Record<string, string>;
+const { th, unitWord, perWord } = makeFormat(dict, locale);
+const ui = UI[locale as keyof typeof UI];
+const units = 'metric';
+const P = { u: unitWord(units), per: perWord(units) };
+const PLAY = 'https://play.google.com/store/apps/details?id=com.mobeos.knitmetry';
+
+type Field = { id: string; key: string; keyImperial?: string; mode?: 'decimal' | 'numeric' };
+const TOOLS: { id: string; tab: string; hint: string; fields: Field[] }[] = [
+  { id: 'gauge', tab: 'toolGauge', hint: 'gaHint', fields: [
+    { id: 'st', key: 'gaStitches', mode: 'decimal' }, { id: 'w', key: 'gaWidth' },
+    { id: 'rows', key: 'gaRows', mode: 'decimal' }, { id: 'h', key: 'gaHeight' } ] },
+  { id: 'rescale', tab: 'toolRescale', hint: 'rsHint', fields: [
+    { id: 'count', key: 'rsCount', mode: 'numeric' }, { id: 'from', key: 'rsFrom' }, { id: 'to', key: 'rsTo' } ] },
+  { id: 'even', tab: 'toolEven', hint: 'evHint', fields: [
+    { id: 'from', key: 'evFrom', mode: 'numeric' }, { id: 'to', key: 'evTo', mode: 'numeric' } ] },
+  { id: 'yarn', tab: 'toolYarn', hint: 'yaHint', fields: [
+    { id: 'grams', key: 'yaGrams' }, { id: 'sw', key: 'gaWidth' }, { id: 'sh', key: 'gaHeight' },
+    { id: 'aw', key: 'yaAreaW' }, { id: 'ah', key: 'yaAreaH' }, { id: 'metres', key: 'yaMeters', keyImperial: 'yaYards' } ] },
+];
+const json = JSON.stringify(dict).replace(/</g, '\\u003c');
+---
+<section class="tools" data-tools aria-label={ui.tools}>
+  <script type="application/json" id="tools-dict" set:html={json}></script>
+
+  <div class="tools-bar">
+    <fieldset class="units">
+      <legend class="sr">{dict.unitCm} / {dict.unitIn}</legend>
+      <label><input type="radio" name="units" value="metric" checked><span>{dict.unitCm}</span></label>
+      <label><input type="radio" name="units" value="imperial"><span>{dict.unitIn}</span></label>
+    </fieldset>
+  </div>
+
+  <p class="pick" id="tools-pick">{dict.toolsPick}</p>
+  <div class="tabs" role="tablist" aria-labelledby="tools-pick">
+    {TOOLS.map((t, i) => (
+      <button type="button" role="tab" id={`tab-${t.id}`} aria-controls={`panel-${t.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-tab={t.id}>{dict[t.tab]}</button>
+    ))}
+  </div>
+
+  {TOOLS.map((t, i) => (
+    <div class="panel" role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} data-panel={t.id} hidden={i !== 0}>
+      <p class="hint">{dict[t.hint]}</p>
+      <div class="fields">
+        {t.fields.map((f) => (
+          <label class="field" for={`${t.id}-${f.id}`}>
+            <span class="lab" data-k={f.key} data-k-imperial={f.keyImperial}>{th(f.key, P)}</span>
+            <input type="text" id={`${t.id}-${f.id}`} data-f={f.id} inputmode={f.mode ?? 'decimal'} enterkeyhint="next" autocomplete="off" autocapitalize="off" spellcheck="false">
+          </label>
+        ))}
+      </div>
+      <div class="result" aria-live="polite" data-result={t.id}>
+        <p class="muted">{dict.toolsFill}</p>
+      </div>
+    </div>
+  ))}
+
+  <div class="cta card">
+    <a class="btn" href={PLAY} rel="noopener">{ui.play}</a>
+  </div>
+</section>
+
+<script>
+  import '../scripts/tools.js';
+</script>
+
+<style>
+  .tools { margin-top: 18px; min-width: 0; }
+  .tools-bar { display: flex; justify-content: flex-end; margin-bottom: 14px; }
+  .units { display: inline-flex; margin: 0; padding: 3px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); min-width: 0; }
+  .units label { position: relative; display: block; }
+  .units input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .units span { display: block; padding: 7px 18px; border-radius: 9px; font-size: 15px; font-weight: 600; color: var(--text); }
+  .units input:checked + span { background: var(--accent); color: var(--on-accent); }
+  .units input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .pick { margin: 0 0 10px; font-weight: 600; }
+  .tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 8px; }
+  .tabs button { font: inherit; font-size: 15px; line-height: 1.3; font-weight: 600; text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; min-width: 0; overflow-wrap: anywhere; }
+  .tabs button:hover { border-color: var(--accent); }
+  .tabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .tabs button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; margin: 14px 0 0; min-width: 0; }
+  .panel[hidden] { display: none; }
+  .hint { margin: 0 0 18px; color: var(--muted); font-size: 16px; line-height: 1.55; max-width: 62ch; }
+  .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px 20px; }
+  .field { display: grid; gap: 6px; align-content: start; min-width: 0; }
+  .lab { font-size: 15px; line-height: 1.35; font-weight: 600; }
+  .field input { width: 100%; min-width: 0; font: inherit; font-size: 17px; padding: 11px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+  .field input:hover { border-color: var(--muted); }
+  .field input:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+  .result { margin-top: 22px; padding: 16px 18px; border-radius: 12px; background: var(--bg); border: 1px dashed var(--border); min-width: 0; }
+  .result.has { border-style: solid; border-color: var(--accent); }
+  .result :global(h2) { margin: 0 0 8px; font: 700 20px/1.2 var(--serif); }
+  .result :global(p) { margin: 6px 0; overflow-wrap: anywhere; }
+  .result :global(p.muted), .muted { color: var(--muted); margin: 0; }
+  .cta { display: flex; justify-content: center; text-align: center; }
+  .cta .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  @media (max-width: 420px) { .panel { padding: 16px; } .tools-bar { justify-content: stretch; } .units { width: 100%; } .units label { flex: 1; } .units span { text-align: center; } }
+</style>
