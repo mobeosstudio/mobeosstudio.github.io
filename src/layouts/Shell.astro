@@ -33,7 +33,7 @@ const homePath = theme === 'studio' ? '/' : '/knitmetry';
       <a class="brand" href={href(locale, homePath)}>
         {theme === 'studio'
           ? <img src="/logo-lockup-dark.png" alt="Mobeos Studio" width="217" height="38">
-          : <span>Knitmetry</span>}
+          : <><img src="/knitmetry/icon-96.png" alt="" width="36" height="36"><span>Knitmetry</span></>}
       </a>
       <nav class="nav" aria-label="Main">
         {nav.map(([p, label]) => <a href={href(locale, p)} aria-current={p === path ? 'page' : undefined}>{label}</a>)}

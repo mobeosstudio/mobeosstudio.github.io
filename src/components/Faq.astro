@@ -1,0 +1,31 @@
+---
+// FAQ из src/data/faq.json (тексты Fable, заказ API 28.11, сверены с facts_1.0.3.md). Адрес поддержки превращается в ссылку mailto.
+import faq from '../data/faq.json';
+import { UI } from '../i18n/locales';
+interface Props { locale: string }
+const { locale } = Astro.props;
+const items = (faq as Record<string, { q: string; a: string }[]>)[locale] ?? faq.en;
+const title = (UI as Record<string, { faq: string }>)[locale]?.faq ?? 'FAQ';
+const EMAIL = 'support@mobeosstudio.com';
+const linkify = (s: string) => s.replace(EMAIL, `<a href="mailto:${EMAIL}">${EMAIL}</a>`);
+const ld = JSON.stringify({
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: items.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })),
+});
+---
+<h1>{title}</h1>
+<div class="faq">
+  {items.map((x, i) => (
+    <details class="card" open={i === 0}>
+      <summary>{x.q}</summary>
+      <p set:html={linkify(x.a)} />
+    </details>
+  ))}
+</div>
+<script type="application/ld+json" set:html={ld} />
+<style>
+  .faq .card { padding: 0; }
+  .faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; list-style-position: inside; overflow-wrap: anywhere; }
+  .faq summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 12px; }
+  .faq p { margin: 0; padding: 0 20px 18px; overflow-wrap: anywhere; }
+</style>

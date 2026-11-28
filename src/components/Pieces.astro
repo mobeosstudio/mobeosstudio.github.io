@@ -1,4 +1,6 @@
 ---
+import PlayBadge from './PlayBadge.astro';
+import cta from '../i18n/cta.json';
 // «Patterns / pieces» section: the list of the app's garments (cards) and one page per garment.
 // Data: src/data/pieces.json (id, slug, photos, optional schematic, per-language name and blurb);
 // measurement labels are the app's own strings (src/i18n/pieces.app.json, from git claude/release-104).
@@ -54,7 +56,7 @@ const listPath = '/knitmetry/pieces';
       ) : null}
     </section>
 
-    <p class="cta"><a class="btn" href={PLAY} rel="noopener">{ui.play}</a></p>
+    <p class="cta"><p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} /></p>
   </article>
 ) : (
   <>
@@ -72,7 +74,7 @@ const listPath = '/knitmetry/pieces';
         );
       })}
     </ul>
-    <p class="cta"><a class="btn" href={PLAY} rel="noopener">{ui.play}</a></p>
+    <p class="cta"><p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} /></p>
   </>
 )}
 <style>
@@ -93,4 +95,6 @@ const listPath = '/knitmetry/pieces';
   .list { margin: 0; padding-left: 20px; }
   .list li { margin: 3px 0; overflow-wrap: anywhere; }
   .cta { margin: 24px 0 0; }
+  .cta-text { margin: 0 0 14px; max-width: 52ch; }
+  .cta { flex-direction: column; align-items: center; }
 </style>

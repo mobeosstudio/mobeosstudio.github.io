@@ -1,0 +1,16 @@
+---
+// Официальный значок Google Play (brand_ext/google_play_badge). Для языков без значка (uk) — английский.
+import { UI } from '../i18n/locales';
+interface Props { locale: string }
+const { locale } = Astro.props;
+const HAVE = ['en', 'ru', 'de', 'es', 'fr', 'it', 'pl', 'pt'];
+const file = HAVE.includes(locale) ? locale : 'en';
+const alt = (UI as Record<string, { play: string }>)[locale]?.play ?? 'Get it on Google Play';
+---
+<a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mobeos.knitmetry" rel="noopener">
+  <img src={`/media/badges/play-${file}.png`} width="168" height="65" alt={alt} loading="lazy">
+</a>
+<style>
+  .play-badge { display: inline-block; line-height: 0; }
+  .play-badge img { width: 168px; height: auto; max-width: 100%; }
+</style>

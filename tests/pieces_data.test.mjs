@@ -67,3 +67,15 @@ test('every photo is listed in src/data/pieces.sources.md', () => {
   const md = fs.readFileSync(path.join(root, 'src/data/pieces.sources.md'), 'utf8');
   for (const p of pieces) for (const ph of p.photos) assert.ok(md.includes(ph.src), ph.src);
 });
+
+import faqData from '../src/data/faq.json' with { type: 'json' };
+import ctaData from '../src/i18n/cta.json' with { type: 'json' };
+import piecesJson from '../src/data/pieces.json' with { type: 'json' };
+test('texts: every piece has a blurb, CTA and FAQ in all 9 languages; no unreplaced placeholders', () => {
+  for (const l of ['en', 'ru', 'uk', 'de', 'es', 'fr', 'it', 'pl', 'pt']) {
+    assert.ok(ctaData[l]?.length > 20, `cta ${l}`);
+    assert.ok(faqData[l]?.length >= 8, `faq ${l}`);
+    for (const p of piecesJson.pieces) assert.ok(p.blurb[l]?.trim().length > 40, `blurb ${p.id}/${l}`);
+    assert.ok(!JSON.stringify(faqData[l]).includes('SUPPORT_EMAIL'), `placeholder left in faq ${l}`);
+  }
+});

@@ -13,5 +13,8 @@
     "@astrojs/sitemap": "^3.7.6",
     "astro": "^7.4.13",
     "marked": "^15.0.12"
+  },
+  "devDependencies": {
+    "lighthouse": "^13.6.0"
   }
 }

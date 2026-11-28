@@ -1,4 +1,6 @@
 ---
+import PlayBadge from './PlayBadge.astro';
+import cta from '../i18n/cta.json';
 // Free online «Tools» page: the four calculators of the app's Tools tab (gauge, restitch, even inc/dec, yarn).
 // All texts are the app's own strings (src/i18n/tools.json); numbers by src/engine/appTools.js, wording by src/engine/appToolsFormat.js.
 import dictAll from '../i18n/tools.json';
@@ -65,7 +67,7 @@ const json = JSON.stringify(dict).replace(/</g, '\\u003c');
   ))}
 
   <div class="cta card">
-    <a class="btn" href={PLAY} rel="noopener">{ui.play}</a>
+    <p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} />
   </div>
 </section>
 
@@ -105,4 +107,6 @@ const json = JSON.stringify(dict).replace(/</g, '\\u003c');
   .cta { display: flex; justify-content: center; text-align: center; }
   .cta .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
   @media (max-width: 420px) { .panel { padding: 16px; } .tools-bar { justify-content: stretch; } .units { width: 100%; } .units label { flex: 1; } .units span { text-align: center; } }
+  .cta-text { margin: 0 0 14px; max-width: 52ch; }
+  .cta { flex-direction: column; align-items: center; }
 </style>

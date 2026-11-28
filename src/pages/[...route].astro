@@ -1,10 +1,12 @@
 ---
+import PlayBadge from '../components/PlayBadge.astro';
 import StudioLayout from '../layouts/StudioLayout.astro';
 import KnitLayout from '../layouts/KnitLayout.astro';
 import { ENABLED, UI, href } from '../i18n/locales';
 import { PAGES } from '../pages-def';
 import Tools from '../components/Tools.astro';
 import Pieces from '../components/Pieces.astro';
+import Faq from '../components/Faq.astro';
 import Articles from '../components/Articles.astro';
 import { articlesFor } from '../data/articles.js';
 import piecesData from '../data/pieces.json';
@@ -52,16 +54,18 @@ const description = pieceBlurb ? pieceBlurb : page.theme === 'studio' ? 'Mobeos 
     ? <Pieces locale={locale} slug={pieceSlug} />
     : page.path.startsWith('/knitmetry/articles')
     ? <Articles locale={locale} id={articleId} />
+    : page.path === '/knitmetry/support'
+    ? <Faq locale={locale} />
     : <h1>{heading}</h1>}
   {page.path === '/' || page.path === '/knitmetry'
     ? <p class="lead">{description}</p>
     : null}
   {page.path === '/knitmetry/tools'
     ? <Tools locale={locale} />
-    : page.path.startsWith('/knitmetry/pieces') || page.path.startsWith('/knitmetry/articles') ? null
+    : page.path.startsWith('/knitmetry/pieces') || page.path.startsWith('/knitmetry/articles') || page.path === '/knitmetry/support' ? null
     : <div class="card"><p>{ui.soon}</p></div>}
   {page.theme === 'knit' && page.path === '/knitmetry' && (
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.mobeos.knitmetry" rel="noopener">{ui.play}</a>
+    <PlayBadge locale={locale} />
   )}
 </Layout>
 }
