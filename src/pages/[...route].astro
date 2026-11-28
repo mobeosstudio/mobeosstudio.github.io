@@ -4,6 +4,8 @@ import KnitLayout from '../layouts/KnitLayout.astro';
 import { ENABLED, UI, href } from '../i18n/locales';
 import { PAGES } from '../pages-def';
 import Tools from '../components/Tools.astro';
+import Pieces from '../components/Pieces.astro';
+import piecesData from '../data/pieces.json';
 
 export function getStaticPaths() {
   const out = [];
@@ -14,27 +16,39 @@ export function getStaticPaths() {
       const full = href(locale, page.path).replace(/^\/|\/$/g, '');
       out.push({ params: { route: full === '' ? undefined : full }, props: { locale, page } });
     }
+    // one page per garment: /knitmetry/pieces/<slug>
+    for (const piece of piecesData.pieces) {
+      const path = `/knitmetry/pieces/${piece.slug}`;
+      const full = href(locale, path).replace(/^\/|\/$/g, '');
+      out.push({ params: { route: full }, props: { locale, page: { path, theme: 'knit', key: 'pieces' }, pieceSlug: piece.slug } });
+    }
   }
   return out;
 }
 
-const { locale, page } = Astro.props;
+const { locale, page, pieceSlug } = Astro.props;
 const ui = UI[locale];
 const heading = page.key ? (ui as Record<string, string>)[page.key] : page.brand;
 const bridgeRedirect = page.path === '/knitmetry' ? `/knitmetry/?lang=${locale}` : null;
 const Layout = page.theme === 'studio' ? StudioLayout : KnitLayout;
-const title = page.key ? `${heading} — ${page.theme === 'studio' ? 'Mobeos Studio' : 'Knitmetry'}` : `${heading}`;
-const description = page.theme === 'studio' ? 'Mobeos Studio — apps for makers.' : 'Knitmetry — knitting patterns that fit your measurements.';
+const piece = pieceSlug ? piecesData.pieces.find((p) => p.slug === pieceSlug) : undefined;
+const pieceName = piece ? (piece.name as Record<string, string>)[locale] : '';
+const pieceBlurb = piece ? ((piece.blurb as Record<string, string>)[locale] ?? '').trim() : '';
+const title = piece ? `${pieceName} — Knitmetry` : page.key ? `${heading} — ${page.theme === 'studio' ? 'Mobeos Studio' : 'Knitmetry'}` : `${heading}`;
+const description = pieceBlurb ? pieceBlurb : page.theme === 'studio' ? 'Mobeos Studio — apps for makers.' : 'Knitmetry — knitting patterns that fit your measurements.';
 ---
 {bridgeRedirect
 ? <html lang={locale}><head><meta charset="utf-8"><title>Knitmetry</title><meta name="robots" content="noindex"><link rel="canonical" href={'https://mobeosstudio.com' + bridgeRedirect}><meta http-equiv="refresh" content={'0; url=' + bridgeRedirect}></head><body><a href={bridgeRedirect}>Knitmetry</a></body></html>
 : <Layout locale={locale} path={page.path} title={title} description={description}>
-  <h1>{heading}</h1>
+  {page.path.startsWith('/knitmetry/pieces')
+    ? <Pieces locale={locale} slug={pieceSlug} />
+    : <h1>{heading}</h1>}
   {page.path === '/' || page.path === '/knitmetry'
     ? <p class="lead">{description}</p>
     : null}
   {page.path === '/knitmetry/tools'
     ? <Tools locale={locale} />
+    : page.path.startsWith('/knitmetry/pieces') ? null
     : <div class="card"><p>{ui.soon}</p></div>}
   {page.theme === 'knit' && page.path === '/knitmetry' && (
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.mobeos.knitmetry" rel="noopener">{ui.play}</a>

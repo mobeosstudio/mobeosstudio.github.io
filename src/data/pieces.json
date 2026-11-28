@@ -1,0 +1,649 @@
+{
+ "_note": "blurb: empty until the text step; schematic: {src,width,height} or null; name/measurement labels = app strings from claude/release-104 (see pieces.app.json)",
+ "pieces": [
+  {
+   "id": "hat",
+   "slug": "hat",
+   "order": 1,
+   "freeTrial": true,
+   "nameKey": "garmentHat",
+   "name": {
+    "en": "Hat",
+    "ru": "Шапка",
+    "uk": "Шапка",
+    "de": "Mütze",
+    "es": "Gorro",
+    "fr": "Bonnet",
+    "it": "Cappello",
+    "pl": "Czapka",
+    "pt": "Gorro"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "wzHead",
+    "wzBrimHeight"
+   ],
+   "optionalMeasurements": [],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "wzGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/hat-1.jpg",
+     "thumb": "/media/pieces/hat-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/hat-2.jpg",
+     "thumb": "/media/pieces/hat-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "socks",
+   "slug": "socks",
+   "order": 2,
+   "nameKey": "garmentSocks",
+   "name": {
+    "en": "Socks",
+    "ru": "Носки",
+    "uk": "Шкарпетки",
+    "de": "Socken",
+    "es": "Calcetines",
+    "fr": "Chaussettes",
+    "it": "Calzini",
+    "pl": "Skarpetki",
+    "pt": "Meias"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "szFootCirc",
+    "szFootLen",
+    "szCuffHeight"
+   ],
+   "optionalMeasurements": [],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/socks-1.jpg",
+     "thumb": "/media/pieces/socks-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/socks-2.jpg",
+     "thumb": "/media/pieces/socks-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "raglan",
+   "slug": "raglan-sweater",
+   "order": 3,
+   "nameKey": "garmentRaglan",
+   "name": {
+    "en": "Raglan sweater",
+    "ru": "Свитер-реглан",
+    "uk": "Светр-реглан",
+    "de": "Raglanpullover",
+    "es": "Jersey raglán",
+    "fr": "Pull raglan",
+    "it": "Maglione raglan",
+    "pl": "Sweter raglan",
+    "pt": "Suéter raglan"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "rgChest",
+    "rgUpperArm",
+    "rgSleeveLen",
+    "rgBodyLen"
+   ],
+   "optionalMeasurements": [
+    "rgHead",
+    "rgNeck",
+    "rgWrist",
+    "rgYokeDepth",
+    "rgHip",
+    "rgWaist",
+    "rgBackWaist"
+   ],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/raglan-1.jpg",
+     "thumb": "/media/pieces/raglan-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/raglan-2.jpg",
+     "thumb": "/media/pieces/raglan-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "cardigan",
+   "slug": "raglan-cardigan",
+   "order": 4,
+   "nameKey": "garmentCardigan",
+   "name": {
+    "en": "Raglan cardigan",
+    "ru": "Кардиган-реглан",
+    "uk": "Кардиган-реглан",
+    "de": "Raglan-Strickjacke",
+    "es": "Cárdigan raglán",
+    "fr": "Cardigan raglan",
+    "it": "Cardigan raglan",
+    "pl": "Kardigan raglan",
+    "pt": "Cardigã raglan"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "rgChest",
+    "rgUpperArm",
+    "rgSleeveLen",
+    "rgBodyLen"
+   ],
+   "optionalMeasurements": [
+    "rgHead",
+    "rgNeck",
+    "rgWrist",
+    "rgYokeDepth",
+    "rgHip",
+    "rgWaist",
+    "rgBackWaist"
+   ],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/cardigan-1.jpg",
+     "thumb": "/media/pieces/cardigan-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/cardigan-2.jpg",
+     "thumb": "/media/pieces/cardigan-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "mittens",
+   "slug": "mittens",
+   "order": 5,
+   "nameKey": "garmentMittens",
+   "name": {
+    "en": "Mittens",
+    "ru": "Варежки",
+    "uk": "Рукавиці",
+    "de": "Fäustlinge",
+    "es": "Manoplas",
+    "fr": "Moufles",
+    "it": "Muffole",
+    "pl": "Rękawiczki z jednym palcem",
+    "pt": "Luvas de polegar"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "mitHandCirc",
+    "mitHandLen",
+    "mitCuffHeight"
+   ],
+   "optionalMeasurements": [],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/mittens-1.jpg",
+     "thumb": "/media/pieces/mittens-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/mittens-2.jpg",
+     "thumb": "/media/pieces/mittens-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "dropShoulder",
+   "slug": "drop-shoulder-sweater",
+   "order": 6,
+   "nameKey": "garmentDrop",
+   "name": {
+    "en": "Drop-shoulder sweater",
+    "ru": "Свитер со спущенным плечом",
+    "uk": "Светр зі спущеним плечем",
+    "de": "Pullover mit überschnittener Schulter",
+    "es": "Jersey de hombro caído",
+    "fr": "Pull à épaules tombantes",
+    "it": "Maglione a spalla scesa",
+    "pl": "Sweter z opuszczonym ramieniem",
+    "pt": "Suéter ombro caído"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "drChest",
+    "drUpperArm",
+    "drBodyLen"
+   ],
+   "optionalMeasurements": [
+    "dpSleeveUnder",
+    "drHead"
+   ],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/dropShoulder-1.jpg",
+     "thumb": "/media/pieces/dropShoulder-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/dropShoulder-2.jpg",
+     "thumb": "/media/pieces/dropShoulder-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "flat",
+   "slug": "blanket",
+   "order": 7,
+   "nameKey": "garmentBlanket",
+   "name": {
+    "en": "Blanket",
+    "ru": "Плед",
+    "uk": "Плед",
+    "de": "Decke",
+    "es": "Manta",
+    "fr": "Couverture",
+    "it": "Coperta",
+    "pl": "Koc",
+    "pt": "Manta"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "flWidth",
+    "flLength"
+   ],
+   "optionalMeasurements": [],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/flat-1.jpg",
+     "thumb": "/media/pieces/flat-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/flat-2.jpg",
+     "thumb": "/media/pieces/flat-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "dress",
+   "slug": "dress",
+   "order": 8,
+   "nameKey": "garmentDress",
+   "name": {
+    "en": "Dress",
+    "ru": "Платье",
+    "uk": "Сукня",
+    "de": "Kleid",
+    "es": "Vestido",
+    "fr": "Robe",
+    "it": "Abito",
+    "pl": "Sukienka",
+    "pt": "Vestido"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "dsChest",
+    "dsUpperArm",
+    "dsHip",
+    "dsBackWaist",
+    "dsLength",
+    "dsSleeveLen"
+   ],
+   "optionalMeasurements": [
+    "dsWaist",
+    "dsHead",
+    "dsShortSleeveLen",
+    "dpSleeveUnder",
+    "dsNeckCirc",
+    "dsWristCirc",
+    "dsYokeDepth",
+    "dsWaistToHip"
+   ],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/dress-1.jpg",
+     "thumb": "/media/pieces/dress-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/dress-2.jpg",
+     "thumb": "/media/pieces/dress-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "snood",
+   "slug": "snood",
+   "order": 9,
+   "nameKey": "garmentSnood",
+   "name": {
+    "en": "Snood and cowl",
+    "ru": "Снуд и хомут",
+    "uk": "Снуд і хомут",
+    "de": "Loop und Schlauchschal",
+    "es": "Cuello circular (snood)",
+    "fr": "Snood et tour de cou",
+    "it": "Scaldacollo e snood",
+    "pl": "Komin i szal kołowy",
+    "pt": "Gola e snood"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "snCirc",
+    "snHeight"
+   ],
+   "optionalMeasurements": [
+    "wzHead",
+    "snNeck"
+   ],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/snood-1.jpg",
+     "thumb": "/media/pieces/snood-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/snood-2.jpg",
+     "thumb": "/media/pieces/snood-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "yoke",
+   "slug": "round-yoke-sweater",
+   "order": 10,
+   "nameKey": "garmentYoke",
+   "name": {
+    "en": "Round-yoke sweater",
+    "ru": "Свитер с круглой кокеткой",
+    "uk": "Светр з круглою кокеткою",
+    "de": "Pullover mit runder Passe",
+    "es": "Jersey con canesú redondo",
+    "fr": "Pull à empiècement rond",
+    "it": "Maglione con sprone rotondo",
+    "pl": "Sweter z okrągłym karczkiem",
+    "pt": "Suéter com pala redonda"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "rgChest",
+    "rgUpperArm",
+    "rgSleeveLen",
+    "rgBodyLen"
+   ],
+   "optionalMeasurements": [
+    "rgHead",
+    "rgNeck",
+    "rgWrist",
+    "rgYokeDepth",
+    "rgHip",
+    "rgWaist",
+    "rgBackWaist",
+    "ykUnderarmWidth"
+   ],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/yoke-1.jpg",
+     "thumb": "/media/pieces/yoke-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/yoke-2.jpg",
+     "thumb": "/media/pieces/yoke-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  },
+  {
+   "id": "vest",
+   "slug": "vest",
+   "order": 11,
+   "nameKey": "garmentVest",
+   "name": {
+    "en": "Vest and top",
+    "ru": "Жилет и топ",
+    "uk": "Жилет і топ",
+    "de": "Weste und Top",
+    "es": "Chaleco y top",
+    "fr": "Gilet sans manches et top",
+    "it": "Gilet e top",
+    "pl": "Kamizelka i top",
+    "pt": "Colete e top"
+   },
+   "blurb": {
+    "en": "",
+    "ru": "",
+    "uk": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "it": "",
+    "pl": "",
+    "pt": ""
+   },
+   "measurements": [
+    "vsChest"
+   ],
+   "optionalMeasurements": [
+    "vsBodyLen",
+    "vsHead",
+    "vfWaist",
+    "vfBackWaist",
+    "vfHip",
+    "vfUnderarm"
+   ],
+   "gaugeKeys": [
+    "wzGaugeStitches10",
+    "szGaugeRows10"
+   ],
+   "photos": [
+    {
+     "src": "/media/pieces/vest-1.jpg",
+     "thumb": "/media/pieces/vest-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/vest-2.jpg",
+     "thumb": "/media/pieces/vest-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/top-1.jpg",
+     "thumb": "/media/pieces/top-1-640.jpg",
+     "width": 1200,
+     "height": 900
+    },
+    {
+     "src": "/media/pieces/top-2.jpg",
+     "thumb": "/media/pieces/top-2-640.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "schematic": null
+  }
+ ]
+}

@@ -2,6 +2,6 @@
   "name": "mobeosstudio-site",
   "private": true,
   "type": "module",
-  "scripts": { "dev": "astro dev", "build": "astro build", "preview": "astro preview", "check": "node scripts/check_dist.mjs", "test": "node --test tests/engine_parity.test.mjs tests/apptools_parity.test.mjs tests/appformat_parity.test.mjs" },
+  "scripts": { "dev": "astro dev", "build": "astro build", "preview": "astro preview", "check": "node scripts/check_dist.mjs", "test": "node --test tests/engine_parity.test.mjs tests/apptools_parity.test.mjs tests/appformat_parity.test.mjs tests/pieces_data.test.mjs" },
   "dependencies": { "astro": "^7.4.13", "@astrojs/sitemap": "^3.7.6" }
 }

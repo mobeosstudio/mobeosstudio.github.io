@@ -1,0 +1,96 @@
+---
+// «Patterns / pieces» section: the list of the app's garments (cards) and one page per garment.
+// Data: src/data/pieces.json (id, slug, photos, optional schematic, per-language name and blurb);
+// measurement labels are the app's own strings (src/i18n/pieces.app.json, from git claude/release-104).
+// An empty blurb is fine: the page then shows the name, the measurements the wizard asks for, the photos and the Google Play button.
+import data from '../data/pieces.json';
+import app from '../i18n/pieces.app.json';
+import { UI, href, type Locale } from '../i18n/locales';
+
+interface Props { locale: Locale; slug?: string }
+const { locale, slug } = Astro.props;
+const ui = UI[locale];
+const dict = (app as Record<string, Record<string, string>>)[locale];
+const PLAY = 'https://play.google.com/store/apps/details?id=com.mobeos.knitmetry';
+type Photo = { src: string; thumb: string; width: number; height: number };
+type Schematic = { src: string; width: number; height: number } | null;
+const pieces = [...data.pieces].sort((a, b) => a.order - b.order);
+const nameOf = (p: (typeof pieces)[number]) => (p.name as Record<string, string>)[locale];
+const blurbOf = (p: (typeof pieces)[number]) => ((p.blurb as Record<string, string>)[locale] ?? '').trim();
+const piece = slug ? pieces.find((p) => p.slug === slug) : undefined;
+const listPath = '/knitmetry/pieces';
+---
+{piece ? (
+  <article class="piece">
+    <p class="back"><a href={href(locale, listPath)}>← {ui.pieces}</a></p>
+    <h1>{nameOf(piece)}</h1>
+    {blurbOf(piece) ? <p class="lead">{blurbOf(piece)}</p> : null}
+
+    <div class="gallery">
+      {(piece.photos as Photo[]).map((ph, i) => (
+        <img src={ph.src} width={ph.width} height={ph.height} alt={nameOf(piece)} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+      ))}
+    </div>
+
+    {piece.schematic ? (
+      <figure class="schematic">
+        <img src={(piece.schematic as Schematic)!.src} width={(piece.schematic as Schematic)!.width} height={(piece.schematic as Schematic)!.height} alt={nameOf(piece)} loading="lazy" decoding="async" />
+      </figure>
+    ) : null}
+
+    <section class="card" aria-labelledby="m-title">
+      <h2 id="m-title">{dict.rgMeasures}</h2>
+      <ul class="list">
+        {piece.measurements.map((k) => <li>{dict[k]}</li>)}
+        {piece.gaugeKeys.map((k) => <li>{dict[k]}</li>)}
+      </ul>
+      {piece.optionalMeasurements.length > 0 ? (
+        <>
+          <h3>{dict.rgMore}</h3>
+          <ul class="list">
+            {piece.optionalMeasurements.map((k) => <li>{dict[k]}</li>)}
+          </ul>
+        </>
+      ) : null}
+    </section>
+
+    <p class="cta"><a class="btn" href={PLAY} rel="noopener">{ui.play}</a></p>
+  </article>
+) : (
+  <>
+    <h1>{ui.pieces}</h1>
+    <ul class="grid">
+      {pieces.map((p) => {
+        const ph = (p.photos as Photo[])[0];
+        return (
+          <li>
+            <a class="tile" href={href(locale, `${listPath}/${p.slug}`)}>
+              <img src={ph.thumb} width="640" height="480" alt={nameOf(p)} loading="lazy" decoding="async" />
+              <span class="name">{nameOf(p)}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+    <p class="cta"><a class="btn" href={PLAY} rel="noopener">{ui.play}</a></p>
+  </>
+)}
+<style>
+  .back { margin: 0 0 10px; font-size: 15px; }
+  .grid { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 18px; }
+  .grid li { min-width: 0; }
+  .tile { display: block; height: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; color: var(--text); text-decoration: none; }
+  .tile:hover { border-color: var(--accent); }
+  .tile:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .tile img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  .name { display: block; padding: 12px 16px 14px; font: 700 18px/1.3 var(--serif); overflow-wrap: anywhere; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; margin: 20px 0; }
+  .gallery img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--border); }
+  .schematic { margin: 20px 0; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+  .schematic img { display: block; margin: 0 auto; }
+  h2 { font: 700 22px/1.2 var(--serif); margin: 0 0 10px; }
+  h3 { font: 700 17px/1.3 var(--sans); margin: 18px 0 6px; color: var(--muted); }
+  .list { margin: 0; padding-left: 20px; }
+  .list li { margin: 3px 0; overflow-wrap: anywhere; }
+  .cta { margin: 24px 0 0; }
+</style>
