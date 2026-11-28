@@ -1,6 +1,10 @@
 export const LOCALES = ['en', 'ru', 'uk', 'de', 'es', 'fr', 'it', 'pl', 'pt', 'nb', 'nl'] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT: Locale = 'en';
+
+// ВКЛЮЧЁННЫЕ языки сайта. Включение языка — одна строка здесь. Сайт показывает только языки, которые уже есть в выпущенном приложении
+// (1.0.4: en ru uk de es fr it pl pt). nb и nl готовы, но включаются только после слова release, что 1.1.0 вышла (Кира 28.11).
+export const ENABLED: readonly Locale[] = ['en', 'ru', 'uk', 'de', 'es', 'fr', 'it', 'pl', 'pt'];
 export const NAMES: Record<Locale, string> = {
   en: 'English', ru: 'Русский', uk: 'Українська', de: 'Deutsch', es: 'Español', fr: 'Français',
   it: 'Italiano', pl: 'Polski', pt: 'Português', nb: 'Norsk', nl: 'Nederlands',

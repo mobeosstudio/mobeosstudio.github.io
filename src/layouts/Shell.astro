@@ -1,5 +1,5 @@
 ---
-import { LOCALES, NAMES, UI, href, DEFAULT, type Locale } from '../i18n/locales';
+import { ENABLED, NAMES, UI, href, DEFAULT, type Locale } from '../i18n/locales';
 interface Props { locale: Locale; path: string; title: string; description: string; theme: 'studio' | 'knit'; }
 const { locale, path, title, description, theme } = Astro.props;
 const ui = UI[locale];
@@ -17,7 +17,7 @@ const homePath = theme === 'studio' ? '/' : '/knitmetry';
   <title>{title}</title>
   <meta name="description" content={description}>
   <link rel="canonical" href={site + href(locale, path)}>
-  {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={site + href(l, path)} />)}
+  {ENABLED.map((l) => <link rel="alternate" hreflang={l} href={site + href(l, path)} />)}
   <link rel="alternate" hreflang="x-default" href={site + href(DEFAULT, path)}>
   <link rel="icon" href="/favicon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -41,7 +41,7 @@ const homePath = theme === 'studio' ? '/' : '/knitmetry';
       <label class="lang">
         <span class="sr">Language</span>
         <select id="lang" data-path={path}>
-          {LOCALES.map((l) => <option value={href(l, path)} selected={l === locale}>{NAMES[l]}</option>)}
+          {ENABLED.map((l) => <option value={href(l, path)} selected={l === locale}>{NAMES[l]}</option>)}
         </select>
       </label>
     </header>

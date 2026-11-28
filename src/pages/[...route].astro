@@ -1,12 +1,12 @@
 ---
 import StudioLayout from '../layouts/StudioLayout.astro';
 import KnitLayout from '../layouts/KnitLayout.astro';
-import { LOCALES, DEFAULT, UI, href } from '../i18n/locales';
+import { ENABLED, UI, href } from '../i18n/locales';
 import { PAGES } from '../pages-def';
 
 export function getStaticPaths() {
   const out = [];
-  for (const locale of LOCALES) {
+  for (const locale of ENABLED) {
     for (const page of PAGES) {
       const full = href(locale, page.path).replace(/^\/|\/$/g, '');
       out.push({ params: { route: full === '' ? undefined : full }, props: { locale, page } });
