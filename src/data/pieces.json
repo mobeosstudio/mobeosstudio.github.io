@@ -27,7 +27,7 @@
         "fr": "Un bonnet pour adulte, enfant ou bébé. Vous entrez le tour de tête, la hauteur du bord et votre échantillon, et le patron est calculé pour cette tête-là, pas pour une taille moyenne. Pas d'échantillon sous la main ? Pour le bonnet, vous pouvez partir de la catégorie de fil.",
         "it": "Un cappello per adulto, bambino o neonato, calcolato sulla circonferenza della testa e sull'altezza del bordo che vuoi tu. Inserisci maglie e ferri del tuo campione, oppure parti dalla classe del filato se il campione non l'hai fatto. Nei 7 giorni di prova il cappello è aperto per intero.",
         "pl": "Czapka dla dorosłego, dziecka albo niemowlaka, liczona na podstawie obwodu głowy i wysokości ściągacza. Oczka wynikają z Twojej próbki, a bez próbki możesz podać samą grubość włóczki. To jedyny model otwarty w całości przez 7 dni próbnych.",
-        "pt": "Um gorro para adulto, criança ou bebé, calculado para a volta da cabeça de quem o vai usar. Se não tiver amostra, basta indicar a categoria do fio (CYC 1 a 6) e a app parte daí. É a peça que fica totalmente aberta nos 7 dias de teste, sem cartão."
+        "pt": "Um gorro para adulto, criança ou bebê, calculado para a circunferência da cabeça de quem vai usá-lo. Se você não tiver amostra, basta indicar a categoria do fio (CYC 1 a 6) e o app parte daí. É a peça que fica totalmente aberta nos 7 dias de teste, sem cartão."
       },
       "measurements": [
         "wzHead",
@@ -79,7 +79,7 @@
         "fr": "Des chaussettes à la taille du pied qui les portera. Tour de pied, longueur du pied, hauteur de la tige et votre échantillon (mailles sur 10 cm, rangs si vous les avez comptés) : le patron en découle, étape par étape. Si les mesures de la jambe et du pied ne concordent pas, l'application vous le signale avant que vous ne commenciez à tricoter.",
         "it": "Calzini su misura del piede, non della taglia stampata sulla confezione. Bastano la circonferenza del piede, la lunghezza e l'altezza del gambale, più il tuo campione. Se gamba e piede non tornano tra loro, l'app te lo segnala prima di iniziare.",
         "pl": "Skarpetki na obwód i długość stopy oraz wysokość cholewki. Liczba oczek i rzędów bierze się z Twojej próbki, nie z tabeli rozmiarów. Jeśli długość stopy nie zgadza się z obwodem, aplikacja zwróci na to uwagę przed liczeniem.",
-        "pt": "Meias à medida do pé: volta do pé, comprimento e altura do cano, convertidos em malhas e carreiras pela sua amostra. Se as medidas não combinarem entre si, a app avisa antes de começar. No separador Aprender há lições curtas sobre calcanhar e grafting."
+        "pt": "Meias sob medida para o pé: circunferência do pé, comprimento e altura do cano, convertidos em pontos e carreiras pela sua amostra. Se as medidas não combinarem entre si, o app avisa antes de começar. Na aba Aprender há lições curtas sobre calcanhar e grafting."
       },
       "measurements": [
         "szFootCirc",
@@ -195,7 +195,7 @@
         "fr": "Le même principe que le pull raglan, mais ouvert devant : un cardigan tricoté de haut en bas, d'une seule pièce, sans couture. Quatre mesures suffisent pour lancer le calcul, les autres (encolure, poignet, hanches) affinent la coupe selon votre échantillon.",
         "it": "Lo stesso raglan dall'alto, ma aperto davanti e sempre senza cuciture. Le misure sono le tue: torace, braccio, maniche e lunghezza del corpo, con il tuo campione di maglie e ferri. Le misure facoltative mancanti vengono stimate e indicate nel testo.",
         "pl": "Kardigan reglanowy dziergany od góry na dół, bez szwów. Opis powstaje na Twoje miary i Twoją gęstość, więc nie szukasz najbliższego rozmiaru. Chcesz żakard na przodach albo rękawach — dołożysz własny motyw z konstruktora wzorów.",
-        "pt": "Para quem prefere uma peça aberta à frente: o mesmo corte raglan de cima para baixo, sem costuras, agora como casaco. Peito, braço, manga e comprimento do corpo com a sua tensão, e um desenho da peça com as medidas marcadas para acompanhar o passo a passo."
+        "pt": "Para quem prefere uma peça aberta na frente: o mesmo corte raglan de cima para baixo, sem costuras, agora como cardigã. Peito, braço, manga e comprimento do corpo com a sua tensão, e um desenho da peça com as medidas marcadas para acompanhar o passo a passo."
       },
       "measurements": [
         "rgChest",
@@ -257,7 +257,7 @@
         "fr": "Des moufles qui épousent la main. Tour de main, longueur de la main, hauteur du poignet et votre échantillon : le patron se lit étape par étape, pour cette main et ce fil. Vous pouvez y ajouter un motif jacquard, dessiné par vous ou choisi parmi les 16 motifs de la bibliothèque.",
         "it": "Muffole calcolate sulla circonferenza della mano, la sua lunghezza e l'altezza del polsino. Con il tuo campione il numero di maglie torna, sia per la mano di un bambino che per quella di un adulto. Se vuoi, ci metti sopra un motivo jacquard disegnato da te o preso dalla libreria.",
         "pl": "Rękawiczki z jednym palcem na obwód i długość dłoni oraz wysokość mankietu. Opis liczy się z Twojej gęstości, więc pasują na tę rękę, którą zmierzysz. Zapisane zestawy miar, na przykład „Mąż” czy „Dziecko”, wybierasz z listy i dziergasz kolejną parę.",
-        "pt": "Luvas de polegar feitas para a sua mão: volta da mão, comprimento e altura do punho, calculados pela sua amostra. Pode acrescentar um motivo jacquard desenhado por si quadrado a quadrado ou escolhido entre os 16 da biblioteca."
+        "pt": "Luvas de polegar feitas para a sua mão: circunferência da mão, comprimento e altura do punho, calculados pela sua amostra. Você pode acrescentar um motivo jacquard desenhado por você quadrado a quadrado ou escolhido entre os 16 da biblioteca."
       },
       "measurements": [
         "mitHandCirc",
@@ -310,7 +310,7 @@
         "fr": "Un pull à épaules tombantes, coupe simple et ample. Avec le tour de poitrine, le tour de bras, la longueur du corps et votre échantillon, la carrure et les manches sont calculées pour vos proportions. On peut aussi y ajouter un motif jacquard.",
         "it": "Un maglione a spalla scesa, dal taglio semplice e comodo. Servono torace, braccio e lunghezza del corpo, e il tuo campione fa il resto. La lunghezza della manica sotto il braccio è facoltativa: se la salti, l'app la stima.",
         "pl": "Luźny sweter z opuszczonym ramieniem, bez skomplikowanego kroju. Podajesz obwód klatki, obwód ramienia i długość korpusu, a oczka i rzędy wychodzą z Twojej próbki. Długość rękawa od pachy możesz wpisać sama albo zostawić do oszacowania.",
-        "pt": "Linhas simples e ombro caído: uma camisola calculada a partir do peito, da largura do braço e do comprimento do corpo, com a sua amostra em malhas e carreiras. O comprimento da manga por baixo do braço é opcional; se faltar, a app estima-o e assinala-o no texto."
+        "pt": "Linhas simples e ombro caído: um suéter calculado a partir do peito, da largura do braço e do comprimento do corpo, com a sua amostra em pontos e carreiras. O comprimento da manga por baixo do braço é opcional; se faltar, o app o estima e o marca no texto."
       },
       "measurements": [
         "drChest",
@@ -366,7 +366,7 @@
         "fr": "Une couverture aux dimensions que vous voulez, de la taille bébé au plaid de canapé. Vous donnez la largeur, la longueur et votre échantillon, l'application calcule les mailles à monter et les rangs à tricoter, avec une estimation du fil à acheter.",
         "it": "Per la coperta scegli larghezza e lunghezza, dalla misura Baby al plaid da divano, o scrivi le tue. Dal tuo campione l'app ricava il numero esatto di maglie da avviare e quanti ferri lavorare. Il motivo jacquard, se lo vuoi, si posiziona sulla griglia.",
         "pl": "Koc na szerokość i długość, które wpiszesz sama, albo z gotowych rozmiarów, jak kocyk dla niemowlaka czy narzuta na kanapę. Liczba oczek wynika z Twojej próbki, więc brzegi wychodzą równe. Dostaniesz też szacunkowe zużycie włóczki i listę zakupów.",
-        "pt": "Uma manta sem medidas do corpo: basta largura e comprimento, ou um dos tamanhos prontos, de bebé a manta de sofá. O número de malhas a montar sai da sua amostra, e a estimativa de fio diz quantos novelos comprar."
+        "pt": "Uma manta sem medidas do corpo: basta largura e comprimento, ou um dos tamanhos prontos, de bebê a manta de sofá. O número de pontos a montar sai da sua amostra, e a estimativa de fio diz quantos novelos comprar."
       },
       "measurements": [
         "flWidth",
@@ -418,7 +418,7 @@
         "fr": "Une robe tricotée à vos mesures. Poitrine, bras, hanches, longueur dos, longueur totale et longueur de manche fixent la silhouette avec votre échantillon. Le tour de taille et les autres mesures facultatives peuvent être sautés : ils sont alors estimés et marqués comme estimation dans le texte.",
         "it": "Un abito che segue il corpo: torace, braccio, fianchi, lunghezza della schiena, lunghezza totale e manica. Vita, polso, collo e altre misure sono facoltative; quelle che mancano l'app le stima e le segna nel testo come stime. Il calcolo parte dal tuo campione, non da una taglia media.",
         "pl": "Sukienka na drutach według Twoich obwodów klatki, bioder i ramienia oraz wybranej długości. Gęstość próbki zamienia centymetry na oczka i rzędy. Miary opcjonalne, na przykład obwód talii, możesz pominąć — aplikacja je oszacuje i oznaczy jako szacunek.",
-        "pt": "Um vestido tricotado às suas medidas de peito, anca, costas e comprimento, com a manga que escolher. Indique só as medidas principais: as opcionais são estimadas pelas outras e aparecem marcadas no texto. A amostra converte tudo em malhas e carreiras."
+        "pt": "Um vestido tricotado nas suas medidas de peito, quadril, costas e comprimento, com a manga que você escolher. Indique só as medidas principais: as opcionais são estimadas pelas outras e aparecem marcadas no texto. A amostra converte tudo em pontos e carreiras."
       },
       "measurements": [
         "dsChest",
@@ -483,7 +483,7 @@
         "fr": "Un snood ou un tour de cou fermé, à la circonférence et à la hauteur que vous choisissez. Votre échantillon donne le nombre de mailles à monter ; le tour de tête et le tour de cou, facultatifs, permettent de vérifier qu'il passe facilement par-dessus la tête et tombe joliment.",
         "it": "Scaldacollo o snood, calcolati sulla circonferenza e sull'altezza che preferisci. Testa e collo sono misure facoltative, utili se vuoi che passi comodo e non stia largo. Con il tuo campione Il numero di maglie per il giro viene calcolato sul tuo campione.",
         "pl": "Komin albo szal kołowy w rozmiarze, jaki lubisz: wpisujesz obwód i wysokość. Z Twojej próbki wychodzi dokładna liczba oczek do nabrania, bez zgadywania. Obwód głowy i szyi podajesz tylko wtedy, gdy chcesz.",
-        "pt": "Snood ou gola de tubo: indique o perímetro e a altura, e a app calcula as malhas pela sua amostra. A volta da cabeça e a do pescoço são opcionais e podem ser acrescentadas se quiser afinar o resultado."
+        "pt": "Snood ou gola de tubo: indique o perímetro e a altura, e o app calcula os pontos pela sua amostra. A circunferência da cabeça e a do pescoço são opcionais e podem ser acrescentadas se você quiser ajustar o resultado."
       },
       "measurements": [
         "snCirc",
@@ -538,7 +538,7 @@
         "fr": "Un pull à empiècement rond, qui existe aussi en version tricotée de bas en haut. Vos mesures de poitrine, de bras et de longueur, ainsi que votre échantillon, déterminent l'empiècement et le corps. Le jacquard de l'empiècement se dessine case par case dans le concepteur de motifs jacquard.",
         "it": "Un maglione con sprone rotondo, lavorato in tondo senza cuciture, dall'alto verso il basso oppure dal basso verso l'alto. Le misure sono le stesse del raglan, con in più la larghezza sotto il braccio se vuoi indicarla. Sullo sprone puoi mettere un motivo jacquard dalla libreria o disegnato da te.",
         "pl": "Sweter z okrągłym karczkiem, od góry albo od dołu, jak wolisz. Karczek liczy się pod Twój obwód klatki i ramienia oraz gęstość próbki. Na karczku możesz ułożyć jeden z 16 gotowych motywów żakardowych albo narysować własny po kratkach.",
-        "pt": "Pala redonda calculada para o seu peito, braço, manga e comprimento do corpo, com a sua amostra. Pode tricotar de cima para baixo ou de baixo para cima. É uma boa base para jacquard na pala, desenhado por si ou escolhido entre os 16 motivos prontos."
+        "pt": "Pala redonda calculada para o seu peito, braço, manga e comprimento do corpo, com a sua amostra. Você pode tricotar de cima para baixo ou de baixo para cima. É uma boa base para jacquard na pala, desenhado por você ou escolhido entre os 16 motivos prontos."
       },
       "measurements": [
         "rgChest",
@@ -601,7 +601,7 @@
         "fr": "Nouveau dans la version 1.0.3 : un gilet sans manches ou un top. Une seule mesure est obligatoire, le tour de poitrine ; longueur, taille et hanches affinent la coupe à votre échantillon si vous les donnez. Se tricote de haut en bas sans couture, ou en pièces à assembler.",
         "it": "Gilet o top: dall'alto senza cuciture, oppure a pezzi da cucire. L'unica misura obbligatoria è il torace; lunghezza, vita, fianchi e sottobraccio sono facoltativi e, se mancano, vengono stimati e segnalati. Il tuo campione decide maglie e ferri, come per ogni altro capo.",
         "pl": "Kamizelka albo top, nowość w wersji 1.0.3. Z miar obowiązkowych tylko obwód klatki, resztę aplikacja oszacuje i zaznaczy, a oczka policzy z Twojej próbki. Do wyboru dzierganie od góry bez szwów albo w częściach do zszycia.",
-        "pt": "A novidade da versão 1.0.3: colete e top. Só a volta do peito é obrigatória; as restantes medidas podem ser estimadas a partir dela e aparecem marcadas no texto. Escolha entre tricotar de cima para baixo sem costuras ou em peças cosidas."
+        "pt": "A novidade da versão 1.0.3: colete e top. Só a circunferência do peito é obrigatória; as demais medidas podem ser estimadas a partir dela e aparecem marcadas no texto. Escolha entre tricotar de cima para baixo sem costuras ou em partes costuradas."
       },
       "measurements": [
         "vsChest"

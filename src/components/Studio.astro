@@ -11,12 +11,12 @@ const FORM: Record<string, string[]> = {
   en: ['Your name', 'Your email', 'Message', 'Write an email'],
   ru: ['Ваше имя', 'Ваша почта', 'Сообщение', 'Написать письмо'],
   uk: ["Ваше ім'я", 'Ваша пошта', 'Повідомлення', 'Написати листа'],
-  de: ['Ihr Name', 'Ihre E-Mail', 'Nachricht', 'E-Mail schreiben'],
+  de: ['Dein Name', 'Deine E-Mail', 'Nachricht', 'E-Mail schreiben'],
   es: ['Tu nombre', 'Tu correo', 'Mensaje', 'Escribir un correo'],
   fr: ['Votre nom', 'Votre e-mail', 'Message', 'Écrire un e-mail'],
   it: ['Il tuo nome', 'La tua email', 'Messaggio', 'Scrivi una email'],
   pl: ['Imię', 'Twój e-mail', 'Wiadomość', 'Napisz e-mail'],
-  pt: ['O seu nome', 'O seu e-mail', 'Mensagem', 'Escrever um e-mail'],
+  pt: ['Seu nome', 'Seu e-mail', 'Mensagem', 'Escrever um e-mail'],
 };
 const f = FORM[locale] ?? FORM.en;
 const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

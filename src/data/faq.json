@@ -124,7 +124,7 @@
  "de": [
   {
    "q": "Was ist Knitmetry und was brauche ich dafür?",
-   "a": "Knitmetry ist eine Android-App, erhältlich bei Google Play,, die aus Ihren eigenen Maßen und Ihrer Maschenprobe eine Strickanleitung berechnet: Schritt für Schritt, mit Schnittskizze, PDF und Reihenzähler. Ein Konto gibt es nicht, die App sendet Ihre Maße und Projekte nicht weiter und zeigt keine Werbung; aus dem Netz lädt sie nur Artikel von der Website des Studios. Internet brauchen Sie nur zum Abschließen und Prüfen des Abos; ohne Verbindung bleibt ein Abo 30 Tage gültig."
+   "a": "Knitmetry ist eine Android-App, erhältlich bei Google Play, die aus deinen eigenen Maßen und deiner Maschenprobe eine Strickanleitung berechnet: Schritt für Schritt, mit Schnittskizze, PDF und Reihenzähler. Ein Konto gibt es nicht, die App sendet deine Maße und Projekte nicht weiter und zeigt keine Werbung; aus dem Netz lädt sie nur Artikel von der Website des Studios. Internet brauchst du nur zum Abschließen und Prüfen des Abos; ohne Verbindung bleibt ein Abo 30 Tage gültig."
   },
   {
    "q": "Welche Strickstücke kann die App berechnen?",
@@ -132,27 +132,27 @@
   },
   {
    "q": "Wie funktioniert die 7-Tage-Probezeit?",
-   "a": "Die Probezeit zählt die App selbst ab dem ersten Start, ohne Karte und ohne Anmeldung. In diesen sieben Tagen ist die Mütze vollständig freigeschaltet: Berechnung, Anleitung, Skizze, PDF und Reihenzähler in der Anleitung. Alle anderen Stücke sehen Sie als Vorschau mit Skizze und den ersten Schritten, ohne PDF und Zähler. Drei Tage vor dem Ende bekommen Sie einen Hinweis."
+   "a": "Die Probezeit zählt die App selbst ab dem ersten Start, ohne Karte und ohne Anmeldung. In diesen sieben Tagen ist die Mütze vollständig freigeschaltet: Berechnung, Anleitung, Skizze, PDF und Reihenzähler in der Anleitung. Alle anderen Stücke siehst du als Vorschau mit Skizze und den ersten Schritten, ohne PDF und Zähler. Drei Tage vor dem Ende bekommst du einen Hinweis."
   },
   {
    "q": "Was bleibt nach der Probezeit kostenlos?",
-   "a": "Dauerhaft kostenlos sind die 15 kurzen Lektionen, die vier Rechner (Maschenprobe, Umrechnen der Maschenzahl auf eine andere Maschenprobe, gleichmäßige Zu- und Abnahmen, Garnverbrauch), die Größentabellen und „Meine Größe“, der separate Reihenzähler, die Projektliste, die Einstellungen sowie Export und Import Ihrer Projekte. Die erste Mütze, die Sie in der Probezeit angefangen haben, bleibt zum Lesen offen, bis Sie sie als fertig markieren. Die Vorschau der übrigen Stücke bleibt ebenfalls erhalten, gelöscht wird nichts."
+   "a": "Dauerhaft kostenlos sind die 15 kurzen Lektionen, die vier Rechner (Maschenprobe, Umrechnen der Maschenzahl auf eine andere Maschenprobe, gleichmäßige Zu- und Abnahmen, Garnverbrauch), die Größentabellen und „Meine Größe“, der separate Reihenzähler, die Projektliste, die Einstellungen sowie Export und Import deiner Projekte. Die erste Mütze, die du in der Probezeit angefangen hast, bleibt zum Lesen offen, bis du sie als fertig markierst. Die Vorschau der übrigen Stücke bleibt ebenfalls erhalten, gelöscht wird nichts."
   },
   {
    "q": "Wie funktioniert das Abo und wie kündige ich es?",
-   "a": "Es gibt zwei Pläne, einen Jahres- und einen Monatsplan. Das Abo schaltet alle elf Modelle frei, den Reihenzähler in der Anleitung, den PDF-Export und den Musterbaukasten mit 16 fertigen Motiven. Das Abo läuft über Google Play; verwalten und kündigen Sie es dort in Ihren Abo-Einstellungen, nicht in der App."
+   "a": "Es gibt zwei Pläne, einen Jahres- und einen Monatsplan. Das Abo schaltet alle elf Modelle frei, den Reihenzähler in der Anleitung, den PDF-Export und den Musterbaukasten mit 16 fertigen Motiven. Das Abo läuft über Google Play; verwalte und kündige es dort in deinen Abo-Einstellungen, nicht in der App."
   },
   {
    "q": "Wie nehme ich die Maße richtig?",
-   "a": "Geben Sie die Maße in Zentimetern oder Zoll ein, die Einheit stellen Sie einmal für die ganze App ein; für Zoll gibt es eine Tastatur mit Brüchen wie ¼ und ½. Nur die Pflichtmaße sind nötig: fehlende Maße schätzt die App aus den übrigen und kennzeichnet sie in der Anleitung als Schätzung. Bei unstimmigen Werten oder einer ungewöhnlichen Bewegungszugabe warnt die App. Maßsätze wie „Ich“, „Mann“ oder „Kind“ lassen sich speichern und für jedes Stück wiederverwenden; unter „Meine Größe“ finden Sie Ihre Größe nach Brust-, Taillen- und Hüftumfang und Körpergröße in US- und Craft-Yarn-Council-Tabellen."
+   "a": "Gib die Maße in Zentimetern oder Zoll ein, die Einheit stellst du einmal für die ganze App ein; für Zoll gibt es eine Tastatur mit Brüchen wie ¼ und ½. Nur die Pflichtmaße sind nötig: fehlende Maße schätzt die App aus den übrigen und kennzeichnet sie in der Anleitung als Schätzung. Bei unstimmigen Werten oder einer ungewöhnlichen Bewegungszugabe warnt die App. Maßsätze wie „Ich“, „Mann“ oder „Kind“ lassen sich speichern und für jedes Stück wiederverwenden; unter „Meine Größe“ findest du deine Größe nach Brust-, Taillen- und Hüftumfang und Körpergröße in US- und Craft-Yarn-Council-Tabellen."
   },
   {
    "q": "Was ist die Maschenprobe und warum ist sie so wichtig?",
-   "a": "Die Maschenprobe ist ein kleines Stück, das Sie mit Ihrem Garn und Ihren Nadeln stricken, um zu zählen, wie viele Maschen (und auf Wunsch Reihen) auf 10 cm oder 4 Zoll kommen. Die ganze Anleitung wird aus dieser Zahl berechnet; stimmt sie nicht, passt am Ende das Strickstück nicht. Nur bei der Mütze können Sie statt der Probe die Garnklasse CYC 1 bis 6 wählen."
+   "a": "Die Maschenprobe ist ein kleines Stück, das du mit deinem Garn und deinen Nadeln strickst, um zu zählen, wie viele Maschen (und auf Wunsch Reihen) auf 10 cm oder 4 Zoll kommen. Die ganze Anleitung wird aus dieser Zahl berechnet; stimmt sie nicht, passt am Ende das Strickstück nicht. Nur bei der Mütze kannst du statt der Probe die Garnklasse CYC 1 bis 6 wählen."
   },
   {
    "q": "Bleiben meine Maße und Projekte privat?",
-   "a": "Ja. Die App hat kein Konto und sendet nichts an uns; Ihre Maße kommen nur dann bei uns an, wenn Sie uns selbst eine E-Mail schreiben. Projekte liegen in einer Datenbank auf dem Gerät, und die automatische Android-Sicherung in Ihr eigenes Google Drive ist eingeschaltet. Zusätzlich können Sie alle Projekte jederzeit kostenlos in eine Datei exportieren und wieder importieren."
+   "a": "Ja. Die App hat kein Konto und sendet nichts an uns; deine Maße kommen nur dann bei uns an, wenn du uns selbst eine E-Mail schreibst. Projekte liegen in einer Datenbank auf dem Gerät, und die automatische Android-Sicherung in dein eigenes Google Drive ist eingeschaltet. Zusätzlich kannst du alle Projekte jederzeit kostenlos in eine Datei exportieren und wieder importieren."
   },
   {
    "q": "Gibt es Knitmetry auch für iPhone?",
@@ -160,7 +160,7 @@
   },
   {
    "q": "Wie erreiche ich den Support?",
-   "a": "Schreiben Sie an support@mobeosstudio.com. In der App gibt es außerdem eine Schaltfläche, die eine E-Mail an uns vorbereitet. Beschreiben Sie kurz, welches Strickstück und welcher Schritt betroffen ist, dann können wir schneller helfen."
+   "a": "Schreib an support@mobeosstudio.com. In der App gibt es außerdem eine Schaltfläche, die eine E-Mail an uns vorbereitet. Beschreib kurz, welches Strickstück und welcher Schritt betroffen ist, dann können wir schneller helfen."
   }
  ],
  "es": [
@@ -333,44 +333,44 @@
  ],
  "pt": [
   {
-   "q": "O que é a Knitmetry e o que preciso para a usar? e o que preciso para o usar?",
-   "a": "É uma app Android que calcula a receita de uma peça de tricot a partir das suas medidas e da sua amostra. Recebe a descrição passo a passo, o esquema da peça com as medidas, o PDF e um contador de carreiras dentro da receita. Não precisa de conta nem de ligação à internet para calcular; a internet só é necessária para ativar ou verificar a subscrição."
+   "q": "O que é o Knitmetry e do que preciso para usá-lo?",
+   "a": "É um app Android que calcula a receita de uma peça de tricô a partir das suas medidas e da sua amostra. Você recebe a descrição passo a passo, o esquema da peça com as medidas, o PDF e um contador de carreiras dentro da receita. Você não precisa de conta nem de conexão com a internet para calcular; a internet só é necessária para ativar ou verificar a assinatura."
   },
   {
    "q": "Funciona sem internet?",
-   "a": "Sim. A app não envia as suas medidas nem os seus projetos; da rede só descarrega artigos do site do estúdio, e tudo é calculado no telemóvel. A subscrição mantém-se ativa até 30 dias sem ligação depois da última verificação com a loja."
+   "a": "Sim. O app não envia as suas medidas nem os seus projetos; da rede só baixa artigos do site do estúdio, e tudo é calculado no celular. A assinatura continua ativa por até 30 dias sem conexão depois da última verificação com a loja."
   },
   {
    "q": "Como funciona o período de teste de 7 dias?",
-   "a": "O teste é contado pela própria app a partir da primeira abertura, sem cartão. Durante esses 7 dias o gorro fica totalmente aberto: cálculo, descrição, esquema, PDF e contador. As outras dez peças aparecem em pré-visualização, com o esquema e o início da descrição, mas sem PDF nem contador. Três dias antes do fim recebe um aviso."
+   "a": "O teste é contado pelo próprio app a partir da primeira abertura, sem cartão. Durante esses 7 dias o gorro fica totalmente aberto: cálculo, descrição, esquema, PDF e contador. As outras dez peças aparecem em pré-visualização, com o esquema e o início da descrição, mas sem PDF nem contador. Três dias antes do fim você recebe um aviso."
   },
   {
    "q": "O que continua gratuito depois do teste?",
-   "a": "Ficam sempre gratuitos as 15 lições, as 4 calculadoras, as tabelas de tamanhos e o «Meu tamanho», o contador de carreiras independente, a lista de projetos, as definições e a exportação e importação dos projetos. O primeiro gorro começado durante o teste continua aberto só para leitura, e nada é apagado. A pré-visualização das outras peças mantém-se."
+   "a": "Ficam sempre gratuitos as 15 lições, as 4 calculadoras, as tabelas de tamanhos e o «Meu tamanho», o contador de carreiras independente, a lista de projetos, os ajustes e a exportação e importação dos projetos. O primeiro gorro começado durante o teste continua aberto só para leitura, e nada é apagado. A pré-visualização das outras peças continua disponível."
   },
   {
-   "q": "Como funciona a subscrição e como a cancelo?",
-   "a": "Há dois planos, anual e mensal, subscritos através do Google Play. A subscrição abre todas as 11 peças, o contador dentro da receita, o PDF e o editor de motivos jacquard. Para cancelar, abra a app Google Play, entre em Subscrições e cancele a da Knitmetry; o cancelamento é gerido pela Google, não por nós."
+   "q": "Como funciona a assinatura e como faço para cancelar?",
+   "a": "Há dois planos, anual e mensal, assinados pelo Google Play. A assinatura abre todas as 11 peças, o contador dentro da receita, o PDF e o editor de motivos jacquard. Para cancelar, abra o app Google Play, entre em Assinaturas e cancele a do Knitmetry; o cancelamento é gerenciado pelo Google, não por nós."
   },
   {
-   "q": "Que peças posso calcular?",
-   "a": "São 11: gorro, meias, camisola raglan, casaco raglan, mitenes, camisola de ombro descaído, manta, vestido, snood e gola, camisola de pala redonda e, desde a versão 1.0.3, colete e top. O raglan e o casaco raglan tricotam-se de cima para baixo, sem costuras. Pode aplicar um motivo jacquard em 10 das 11 peças; no colete e top não."
+   "q": "Quais peças posso calcular?",
+   "a": "São 11: gorro, meias, suéter raglan, cardigã raglan, luvas de polegar, suéter de ombro caído, manta, vestido, snood e gola, suéter de pala redonda e, desde a versão 1.0.3, colete e top. O suéter raglan e o cardigã raglan são tricotados de cima para baixo, sem costuras. Você pode aplicar um motivo jacquard em 10 das 11 peças; no colete e top não."
   },
   {
    "q": "Como tiro as medidas?",
-   "a": "Use a fita métrica sobre o corpo e introduza os valores em centímetros ou polegadas, conforme a definição da app. As medidas opcionais podem ficar em branco: a app estima-as a partir das outras e assinala-as no texto como estimativa. Se alguma medida não bater certo com as restantes ou a folga ficar fora do habitual, a app avisa. Pode guardar conjuntos de medidas («Eu», «Marido», «Filho») e usá-los em qualquer peça."
+   "a": "Use a fita métrica sobre o corpo e digite os valores em centímetros ou polegadas, conforme o ajuste do app. As medidas opcionais podem ficar em branco: o app as estima a partir das outras e as marca no texto como estimativa. Se alguma medida não combinar com as demais ou a folga ficar fora do normal, o app avisa. Você pode salvar conjuntos de medidas («Eu», «Marido», «Filho») e usá-los em qualquer peça."
   },
   {
-   "q": "O que é a amostra e porque é tão importante?",
-   "a": "A amostra é um quadrado tricotado com a sua lã e as suas agulhas, onde conta quantas malhas tem em 10 cm (ou 4 polegadas); as carreiras são opcionais. Toda a receita é calculada com base nesse número, por isso sem amostra as medidas finais não correspondem às suas. Só no gorro pode saltar a amostra e escolher a classe de fio CYC 1 a 6. No separador Ferramentas há uma calculadora que ajuda a converter a amostra."
+   "q": "O que é a amostra e por que ela é tão importante?",
+   "a": "A amostra é um quadrado tricotado com a sua lã e as suas agulhas, em que você conta quantos pontos há em 10 cm (ou 4 polegadas); as carreiras são opcionais. Toda a receita é calculada com base nesse número, por isso sem amostra as medidas finais não correspondem às suas. Só no gorro você pode pular a amostra e escolher a classe de fio CYC 1 a 6. Na aba Ferramentas há uma calculadora que ajuda a converter a amostra."
   },
   {
    "q": "As minhas medidas ficam privadas?",
-   "a": "Sim. Não há conta nem registo, e as suas medidas e projetos não chegam até nós. Os projetos ficam guardados no telemóvel; a cópia de segurança automática do Android pode guardá-los no seu próprio Google Drive. A única coisa que recebemos são as mensagens que nos enviar por e-mail."
+   "a": "Sim. Não há conta nem cadastro, e as suas medidas e projetos não chegam até nós. Os projetos ficam salvos no celular; o backup automático do Android pode salvá-los no seu próprio Google Drive. A única coisa que recebemos são as mensagens que você nos enviar por e-mail."
   },
   {
-   "q": "Existe versão para iPhone e como contacto o suporte?",
-   "a": "Por agora a Knitmetry existe só para Android. A versão para iPhone está prevista para mais tarde, ainda sem data. Para dúvidas ou problemas escreva para support@mobeosstudio.com."
+   "q": "Existe versão para iPhone e como entro em contato com o suporte?",
+   "a": "Por enquanto o Knitmetry existe só para Android. A versão para iPhone está prevista para mais tarde, ainda sem data. Para dúvidas ou problemas escreva para support@mobeosstudio.com."
   }
  ]
 }
