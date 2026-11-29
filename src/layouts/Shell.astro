@@ -1,5 +1,6 @@
 ---
 import { ENABLED, NAMES, UI, href, DEFAULT, type Locale } from '../i18n/locales';
+import Social from '../components/Social.astro';
 interface Props { locale: Locale; path: string; title: string; description: string; theme: 'studio' | 'knit'; alternates?: readonly Locale[]; }
 const { locale, path, title, description, theme, alternates = ENABLED } = Astro.props;
 const ui = UI[locale];
@@ -56,6 +57,7 @@ const OG_LOCALE: Record<string, string> = { en: 'en_US', ru: 'ru_RU', uk: 'uk_UA
     <main><slot /></main>
     <footer>
       <a href="/privacy">{ui.privacy}</a> · <a href={href(locale, '/contact')}>{ui.contact}</a> · © Mobeos Studio
+      <div class="soc"><Social /></div>
     </footer>
   </div>
 </body>

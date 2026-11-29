@@ -45,4 +45,7 @@ input[type=text], input[type=email], .grid input { font: 17px var(--sans); color
 @media (prefers-color-scheme: dark) { .res.err { color: #FFB4AB; } }
 footer { margin: 40px 0 32px; color: var(--muted); font-size: 14px; }
 footer a { color: var(--muted); }
+.social { display: flex; gap: 14px; margin-top: 10px; }
+.social a { display: inline-flex; padding: 6px; }
+.social a:hover, .social a:focus-visible { color: var(--accent, currentColor); }
 @media (min-width: 640px) { .hero { padding: 48px 40px; } .card { padding: 28px; } .units { flex-direction: row; gap: 24px; } }
