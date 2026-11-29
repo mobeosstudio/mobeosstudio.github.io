@@ -14,3 +14,6 @@ Reproduce:
 ```
 node scripts/sync_size_grids.mjs 5305a2bdfdfbb762b412af47bf1df687f65c82c3
 ```
+
+## Ручная правка поверх хеша 5305a2bd (29.11)
+Итальянские sgVarBoy «{name}, bambino» и sgVarGirl «{name}, bambina» взяты из коммита cf6047cd приложения (был «ragazzi» = подростки). При следующем запуске sync_size_grids.mjs с новым хешем, в котором уже есть cf6047cd, правка совпадёт; со старым хешем её нужно вернуть.
