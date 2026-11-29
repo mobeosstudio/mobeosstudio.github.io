@@ -1,0 +1,169 @@
+/** Wizard answers (all lengths in mm, gauge per 100 mm) -> the engine's HatInput. */
+import { rational, type CrownStyleId, type HatInput } from '@knit/engine';
+import { swatchGaugeFields, type SwatchAnswers } from './patternCommon';
+import { bodyFields, isBodyKind, DEFAULT_BODY, type BodyKind } from './hatBody';
+import { applyLayers, type InnerAnswers } from './hatLayers';
+
+export type Who = 'adult' | 'child' | 'baby';
+export type BrimKind = 'single' | 'double' | 'folded';
+export type RibKind = '1x1' | '2x2';
+export type Fit = 'default' | 'tight' | 'loose';
+export type GaugeWay = 'known' | 'weightClass';
+
+export interface HatWizard extends SwatchAnswers {
+  who: Who;
+  headMm: number;
+  /** CYC class 1..6 */
+  weightClass: number;
+  yarnName: string;
+  yarnColor: string;
+  metersPerSkein: number;
+  gramsPerSkein: number;
+  gaugeWay: GaugeWay;
+  /** stitches / rows per 100 mm (gauge is typed per 10 cm or per 4", see units.ts) */
+  stitchesPer100: number;
+  rowsPer100: number | null;
+  brim: BrimKind;
+  rib: RibKind;
+  brimHeightMm: number;
+  /** fit: default = the engine preset (-12 %), tight = -15 %, loose = -10 % of the head circumference */
+  fit: Fit;
+  /** age preset the head circumference was prefilled from (optional; files saved before presets have none) */
+  agePreset?: HatAge;
+  /** fabric stitch of the body and its crown (lib/hatBody.ts); none = stockinette with its own crown: files saved before have none */
+  body?: BodyKind;
+  crown?: CrownStyleId;
+  /** 1 = one layer; 2 = the double hat, kind A (lib/hatLayers.ts); files saved before have none */
+  layers?: 1 | 2;
+  /** the settings of the inner layer; a missing field = as the first layer */
+  inner?: InnerAnswers;
+}
+
+/** Defaults: sizes by "who" are typical round numbers inside the engine's head range (229..610 mm). */
+export const HEAD_BY_WHO: Record<Who, number> = { adult: 560, child: 510, baby: 440 };
+export const YARN_COLORS = ['#B5483A', '#4F7CA8', '#7E9C6B', '#C9A227', '#7A5C99', '#8A8A8A'] as const;
+
+/**
+ * Head circumference presets by age. No numbers are invented here: each is the mean of the female and male median (P50) of
+ * kb/body_measure_stats.json `head_circumference-*` (values_mm, 5 mm grid), adults are the middle of the CYC range of
+ * kb/body_sizes.json (`head-woman` 533..584 mm, `head-man` 559..610 mm). Newborns (0-3 months) have NO preset: the kb marks
+ * those cells "disputed" and says the engine must require a measured value (decision of 26.10), so the knitter measures.
+ */
+export type HatAge = 'newborn' | 'baby' | 'toddler' | 'child' | 'teen' | 'woman' | 'man';
+export const HAT_AGES: readonly HatAge[] = ['newborn', 'baby', 'toddler', 'child', 'teen', 'woman', 'man'];
+/** [a, b] -> preset = round((a + b) / 2); null = no preset (measure). baby = 6-12 months, toddler = 12-24 months, child = 4-8 years, teen = 12-16 years. */
+const HEAD_AGE_SOURCE_MM: Record<HatAge, readonly [number, number] | null> = {
+  newborn: null,
+  baby: [440, 450],
+  toddler: [465, 475],
+  child: [505, 515],
+  teen: [540, 545],
+  woman: [533, 584],
+  man: [559, 610],
+};
+export const WHO_BY_AGE: Record<HatAge, Who> = { newborn: 'baby', baby: 'baby', toddler: 'baby', child: 'child', teen: 'child', woman: 'adult', man: 'adult' };
+/** The ready sizes of one group. The wizard asks «who» once (step 0) and then offers only that group's sizes, so the knitter never answers «adult or child» twice. */
+export function agesForWho(who: Who): readonly HatAge[] {
+  return HAT_AGES.filter((a) => WHO_BY_AGE[a] === who);
+}
+
+/** Head circumference for an age preset, mm; null for newborns (no reliable value: measure the head). */
+export function headForAge(age: HatAge): number | null {
+  const src = HEAD_AGE_SOURCE_MM[age];
+  return src ? Math.round((src[0] + src[1]) / 2) : null;
+}
+
+/**
+ * The head circumference the size tables give for the answers so far, mm: the picked ready size, or the group's typical
+ * head while none is picked; null for newborns (the field is cleared, there is nothing from a table to speak of).
+ * The wizard shows «the value is from the size tables» only while the field still holds this value.
+ */
+export function tableHeadMm(draft: Pick<HatWizard, 'who' | 'agePreset'>): number | null {
+  const age = draft.agePreset;
+  return age && WHO_BY_AGE[age] === draft.who ? headForAge(age) : HEAD_BY_WHO[draft.who];
+}
+
+/**
+ * "Short swatch" helper: gauge per 100 mm from a small swatch measured with a ruler, e.g. 14 stitches over 7.5 cm.
+ * Rows are optional. Null when a number is missing or not positive.
+ */
+export function gaugeFromSmallSwatch(a: { stitches: number; widthMm: number; rows?: number | null; heightMm?: number | null }): { stitchesPer100: number; rowsPer100: number | null } | null {
+  if (!(a.stitches > 0) || !(a.widthMm > 0)) return null;
+  const rowsOk = a.rows != null && a.rows > 0 && a.heightMm != null && a.heightMm > 0;
+  return { stitchesPer100: (a.stitches * 100) / a.widthMm, rowsPer100: rowsOk ? ((a.rows as number) * 100) / (a.heightMm as number) : null };
+}
+
+/**
+ * The answers after picking "who": the typical head size for that group, and no age preset (it described the old head size).
+ * Picking the group that is already chosen changes nothing: the ready size and a typed head stay.
+ */
+export function draftAfterWho(draft: HatWizard, who: Who): HatWizard {
+  if (who === draft.who) return draft;
+  const { agePreset: _dropped, ...rest } = draft;
+  return { ...rest, who, headMm: HEAD_BY_WHO[who] };
+}
+
+/**
+ * The answers after picking a ready size: its head circumference (newborns have none: the head is measured).
+ * The group stays as answered on the first step; a size of another group is not taken.
+ */
+export function draftAfterAge(draft: HatWizard, age: HatAge): HatWizard {
+  if (WHO_BY_AGE[age] !== draft.who) return draft;
+  const mm = headForAge(age);
+  return { ...draft, agePreset: age, ...(mm !== null ? { headMm: mm } : {}) };
+}
+
+export function defaultWizard(who: Who = 'adult'): HatWizard {
+  return {
+    who,
+    headMm: HEAD_BY_WHO[who],
+    weightClass: 4,
+    yarnName: '',
+    yarnColor: YARN_COLORS[1],
+    metersPerSkein: 200,
+    gramsPerSkein: 100,
+    gaugeWay: 'weightClass',
+    stitchesPer100: 20,
+    rowsPer100: 28,
+    brim: 'single',
+    rib: '2x2',
+    brimHeightMm: 50,
+    fit: 'default',
+  };
+}
+
+export function wizardToHatInput(w: HatWizard): HatInput {
+  return applyLayers(plainHatInput(w), w.layers, w.inner, w.body && isBodyKind(w.body) ? w.body : DEFAULT_BODY);
+}
+
+function plainHatInput(w: HatWizard): HatInput {
+  const yarn = {
+    fiber: ['wool'],
+    weightClass: w.weightClass,
+    metersPerSkein: w.metersPerSkein,
+    gramsPerSkein: w.gramsPerSkein,
+    color: w.yarnColor,
+    ...(w.yarnName.trim() ? { name: w.yarnName.trim() } : {}),
+  };
+  const spec: HatInput['spec'] = {
+    type: 'hat',
+    craft: 'knit',
+    ease: w.fit === 'default' ? {} : { head: -Math.round((w.headMm * (w.fit === 'tight' ? 15 : 10)) / 100) },
+    rib: { brim: { kind: w.rib, heightMm: w.brimHeightMm } },
+    brim: w.brim,
+    ...bodyFields(w.body, w.crown),
+  };
+  const base = { measurements: { headCirc: { value: w.headMm, source: 'user' as const } }, spec, yarn };
+  if (w.gaugeWay === 'weightClass') return { ...base, gaugeSource: 'weightClass' };
+  return {
+    ...base,
+    gaugeSource: 'user',
+    gauge: {
+      stitches: rational(Math.round(w.stitchesPer100 * 2), 2),
+      ...(w.rowsPer100 ? { rows: rational(Math.round(w.rowsPer100 * 2), 2) } : {}),
+      perMm: 100,
+      washed: true,
+      ...swatchGaugeFields(w),
+    },
+  };
+}

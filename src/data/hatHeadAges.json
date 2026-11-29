@@ -1,0 +1,38 @@
+{
+ "order": [
+  "newborn",
+  "baby",
+  "toddler",
+  "child",
+  "teen",
+  "woman",
+  "man"
+ ],
+ "sourceMm": {
+  "newborn": null,
+  "baby": [
+   440,
+   450
+  ],
+  "toddler": [
+   465,
+   475
+  ],
+  "child": [
+   505,
+   515
+  ],
+  "teen": [
+   540,
+   545
+  ],
+  "woman": [
+   533,
+   584
+  ],
+  "man": [
+   559,
+   610
+  ]
+ }
+}

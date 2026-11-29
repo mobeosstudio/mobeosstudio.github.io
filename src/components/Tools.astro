@@ -5,7 +5,8 @@ import cta from '../i18n/cta.json';
 // All texts are the app's own strings (src/i18n/tools.json); numbers by src/engine/appTools.js, wording by src/engine/appToolsFormat.js.
 import dictAll from '../i18n/tools.json';
 import { makeFormat } from '../engine/appToolsFormat.js';
-import { UI } from '../i18n/locales';
+import { UI, href } from '../i18n/locales';
+import sizeText from '../data/sizeGridsText.json';
 
 interface Props { locale: keyof typeof dictAll }
 const { locale } = Astro.props;
@@ -13,6 +14,7 @@ const dict = dictAll[locale] as Record<string, string>;
 const { th, unitWord, perWord } = makeFormat(dict, locale);
 const ui = UI[locale as keyof typeof UI];
 const units = 'metric';
+const chartsLabel = (sizeText as Record<string, Record<string, string>>)[locale]?.toolsSizeGridsCard;
 const P = { u: unitWord(units), per: perWord(units) };
 
 type Field = { id: string; key: string; keyImperial?: string; mode?: 'decimal' | 'numeric' };
@@ -65,6 +67,8 @@ const json = JSON.stringify(dict).replace(/</g, '\\u003c');
     </div>
   ))}
 
+  <p class="more"><a href={href(locale as any, '/knitmetry/size-charts')}>{chartsLabel} →</a></p>
+
   <div class="cta card">
     <p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} />
   </div>
@@ -103,6 +107,7 @@ const json = JSON.stringify(dict).replace(/</g, '\\u003c');
   .result :global(h2) { margin: 0 0 8px; font: 700 20px/1.2 var(--serif); }
   .result :global(p) { margin: 6px 0; overflow-wrap: anywhere; }
   .result :global(p.muted), .muted { color: var(--muted); margin: 0; }
+  .more { margin: 18px 0 0; font-weight: 600; }
   .cta { display: flex; justify-content: center; text-align: center; }
   .cta .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
   @media (max-width: 420px) { .panel { padding: 16px; } .tools-bar { justify-content: stretch; } .units { width: 100%; } .units label { flex: 1; } .units span { text-align: center; } }
