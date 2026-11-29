@@ -12,9 +12,9 @@ import { href } from '../i18n/locales';
 
 interface Props { locale: keyof typeof textAll }
 const { locale } = Astro.props;
-const fmt = makeGridFormat(textAll[locale] as Record<string, string>, locale);
+const extra = ((pageText as Record<string, Record<string, string>>)[locale] ?? pageText.en) as Record<string, string>;
+const fmt = makeGridFormat(textAll[locale] as Record<string, string>, locale, extra);
 const groups = GRID_GROUPS.map((g) => ({ id: g, label: fmt.groupLabel(g), systems: SIZE_GRIDS.filter((s) => s.group === g) })).filter((g) => g.systems.length > 0);
-const extra = ((pageText as Record<string, Record<string, string>>)[locale] ?? pageText.en) as Record<string, string>; // TODO: 7 languages fall back to en
 const hatList = hatRows(fmt, hat, extra);
 const host = (u: string) => u.replace(/^https?:\/\//, '').split('/')[0];
 ---

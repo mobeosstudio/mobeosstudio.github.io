@@ -7,7 +7,7 @@ const GROUP_KEY = { women: 'sgGroupWomen', men: 'sgGroupMen', children: 'sgGroup
 const FIGURE_KEY = { Misses: 'sgFigMisses', Women: 'sgFigWomen', JrPetite: 'sgFigJrPetite' };
 const COL_KEY = { chest: 'sgColChest', waist: 'sgColWaist', hip: 'sgColHip', height: 'sgColHeight' };
 
-export function makeGridFormat(dict, locale) {
+export function makeGridFormat(dict, locale, extra) {
   const sep = locale === 'en' ? '.' : ',';
   const fill = (s, p) => Object.entries(p ?? {}).reduce((acc, [k, v]) => acc.split(`{${k}}`).join(String(v)), s);
   const th = (key, p) => fill(dict[key] ?? key, p);
@@ -34,7 +34,7 @@ export function makeGridFormat(dict, locale) {
     },
     // measures the system has at least one value for (app: measuresOfGroup over [system])
     columns: (s) => MEASURES.filter((m) => s.rows.some((r) => r[m] !== undefined)),
-    unitNote: () => th('sgUnitNote', { u: unit }),
+    unitNote: () => extra.unitNote, // site: no settings / unit switch here, unlike the app
     patternNote: (s) => (s.figure === null ? null : th('sgPatternSizes', { std: s.source.name.split(' / ')[0] ?? '' })),
     nudeNote(s) {
       const a = s.nudeAdjust;
@@ -42,7 +42,7 @@ export function makeGridFormat(dict, locale) {
     },
     allowanceNote(s) {
       const a = s.allowance;
-      return a ? th(s.allowanceBasis === 'underwear' ? 'sgAllowanceUnder' : 'sgAllowance', { chest: f(a.chest), waist: f(a.waist), hip: f(a.hip), u: unit }) : null;
+      return a ? fill(s.allowanceBasis === 'underwear' ? extra.allowanceUnder : extra.allowance, { chest: f(a.chest), waist: f(a.waist), hip: f(a.hip), u: unit }) : null;
     },
     sourceLine(s) {
       const name = s.source.name === 'Craft Yarn Council' ? th('sgSourceCyc')
@@ -57,6 +57,8 @@ export function makeGridFormat(dict, locale) {
 const AGE_KEY = { newborn: 'wzPresetNewborn', baby: 'wzPresetBaby', toddler: 'wzPresetToddler', child: 'wzPresetChild', teen: 'wzPresetTeen', woman: 'wzPresetWoman', man: 'wzPresetMan' };
 // baby..teen: [a, b] = female / male median (P50); woman, man: [a, b] = CYC range (comment of hatInput.ts)
 const CYC_AGES = ['woman', 'man'];
+// sources of the medians (Expert 29.11): baby, toddler = CDC Growth Charts; child, teen = AnthroKids (CPSC, NIST, 1977); NHANES is not used
+const HAT_SOURCE = { baby: 'CDC Growth Charts', toddler: 'CDC Growth Charts', child: 'AnthroKids (CPSC, NIST, 1977)', teen: 'AnthroKids (CPSC, NIST, 1977)' };
 
 export function hatRows(fmt, hat, extra) {
   const { th } = fmt;
@@ -71,7 +73,7 @@ export function hatRows(fmt, hat, extra) {
       data: cyc ? `${cm(src[0])}–${cm(src[1])}` : `${cm(src[0])} / ${cm(src[1])}`,
       preset: cm(Math.round((src[0] + src[1]) / 2)), // headForAge()
       kind: cyc ? extra.hatKindCyc : extra.hatKindP50,
-      source: th('sgSource', { name: cyc ? th('sgSourceCyc') : extra.hatSourceP50 }),
+      source: th('sgSource', { name: cyc ? th('sgSourceCyc') : HAT_SOURCE[age] }),
     };
   });
 }

@@ -5,71 +5,89 @@
     "hatPreset": "Value in the app, cm",
     "hatKindP50": "Median (P50), girls / boys",
     "hatKindCyc": "CYC range",
-    "hatSourceP50": "CDC, NHANES",
-    "footLink": "Socks and feet: how to take measurements"
+    "footLink": "Socks and feet: how to take measurements",
+    "unitNote": "Values in cm.",
+    "allowance": "Girths were taken over clothing; the numbers already include this: chest {chest}, waist {waist}, hips {hip} (cm). Do not add it again.",
+    "allowanceUnder": "Girths were taken over undergarments; the numbers already include this: chest {chest}, waist {waist}, hips {hip} (cm). Do not add it again."
   },
   "ru": {
     "hatData": "Исходные значения, см",
     "hatPreset": "Значение в приложении, см",
     "hatKindP50": "Медиана (P50), девочки / мальчики",
     "hatKindCyc": "Диапазон CYC",
-    "hatSourceP50": "CDC, NHANES",
-    "footLink": "Носки и стопа: как снять мерки"
+    "footLink": "Носки и стопа: как снять мерки",
+    "unitNote": "Значения в сантиметрах.",
+    "allowance": "Обхваты сняты поверх одежды; прибавка уже учтена в числах: грудь {chest}, талия {waist}, бёдра {hip} (см). Второй раз её добавлять не нужно.",
+    "allowanceUnder": "Обхваты сняты в нижнем белье; прибавка уже учтена в числах: грудь {chest}, талия {waist}, бёдра {hip} (см). Второй раз её добавлять не нужно."
   },
   "uk": {
     "hatKindP50": "Медіана (P50), дівчатка / хлопчики",
     "hatKindCyc": "Діапазон CYC",
     "footLink": "Шкарпетки і стопа: як зняти мірки",
-    "hatSourceP50": "CDC, NHANES",
     "hatData": "Вихідні значення, см",
-    "hatPreset": "Значення в застосунку, см"
+    "hatPreset": "Значення в застосунку, см",
+    "unitNote": "Значення в сантиметрах.",
+    "allowance": "Обхвати зняті поверх одягу; припуск уже враховано в числах: груди {chest}, талія {waist}, стегна {hip} (см). Удруге його додавати не треба.",
+    "allowanceUnder": "Обхвати зняті у нижній білизні; припуск уже враховано в числах: груди {chest}, талія {waist}, стегна {hip} (см). Удруге його додавати не треба."
   },
   "de": {
     "hatKindP50": "Median (P50), Mädchen / Jungen",
     "hatKindCyc": "CYC-Bereich",
     "footLink": "Socken und Fuß: so nimmst du die Maße",
-    "hatSourceP50": "CDC, NHANES",
     "hatData": "Ausgangswerte, cm",
-    "hatPreset": "Wert in der App, cm"
+    "hatPreset": "Wert in der App, cm",
+    "unitNote": "Werte in cm.",
+    "allowance": "Die Umfänge wurden über der Kleidung gemessen; die Zugabe steckt schon in den Zahlen: Brust {chest}, Taille {waist}, Hüfte {hip} (cm). Rechne sie nicht noch einmal dazu.",
+    "allowanceUnder": "Die Umfänge wurden über der Unterwäsche gemessen; die Zugabe steckt schon in den Zahlen: Brust {chest}, Taille {waist}, Hüfte {hip} (cm). Rechne sie nicht noch einmal dazu."
   },
   "fr": {
     "hatKindP50": "Médiane (P50), filles / garçons",
     "hatKindCyc": "Plage CYC",
     "footLink": "Chaussettes et pied : comment prendre les mesures",
-    "hatSourceP50": "CDC, NHANES",
     "hatData": "Valeurs d’origine, cm",
-    "hatPreset": "Valeur dans l’application, cm"
+    "hatPreset": "Valeur dans l’application, cm",
+    "unitNote": "Valeurs en cm.",
+    "allowance": "Les tours ont été pris par-dessus les vêtements ; la marge est déjà comprise dans les chiffres : poitrine {chest}, taille {waist}, hanches {hip} (cm). Ne l’ajoutez pas une seconde fois.",
+    "allowanceUnder": "Les tours ont été pris par-dessus les sous-vêtements ; la marge est déjà comprise dans les chiffres : poitrine {chest}, taille {waist}, hanches {hip} (cm). Ne l’ajoutez pas une seconde fois."
   },
   "es": {
     "hatKindP50": "Mediana (P50), niñas / niños",
     "hatKindCyc": "Rango CYC",
     "footLink": "Calcetines y pie: cómo tomar las medidas",
-    "hatSourceP50": "CDC, NHANES",
     "hatData": "Valores de origen, cm",
-    "hatPreset": "Valor en la app, cm"
+    "hatPreset": "Valor en la app, cm",
+    "unitNote": "Valores en cm.",
+    "allowance": "Los contornos se tomaron sobre la ropa; el margen ya está incluido en las cifras: pecho {chest}, cintura {waist}, cadera {hip} (cm). No lo sumes otra vez.",
+    "allowanceUnder": "Los contornos se tomaron sobre la ropa interior; el margen ya está incluido en las cifras: pecho {chest}, cintura {waist}, cadera {hip} (cm). No lo sumes otra vez."
   },
   "it": {
     "hatKindP50": "Mediana (P50), bambine / bambini",
     "hatKindCyc": "Intervallo CYC",
     "footLink": "Calzini e piede: come prendere le misure",
-    "hatSourceP50": "CDC, NHANES",
     "hatData": "Valori di origine, cm",
-    "hatPreset": "Valore nell’app, cm"
+    "hatPreset": "Valore nell’app, cm",
+    "unitNote": "Valori in cm.",
+    "allowance": "Le circonferenze sono state prese sopra i vestiti; il margine è già incluso nei numeri: torace {chest}, vita {waist}, fianchi {hip} (cm). Non aggiungerlo una seconda volta.",
+    "allowanceUnder": "Le circonferenze sono state prese sopra la biancheria intima; il margine è già incluso nei numeri: torace {chest}, vita {waist}, fianchi {hip} (cm). Non aggiungerlo una seconda volta."
   },
   "pl": {
     "hatKindP50": "Mediana (P50), dziewczynki / chłopcy",
     "hatKindCyc": "Zakres CYC",
     "footLink": "Skarpetki i stopa: jak zdjąć miarę",
-    "hatSourceP50": "CDC, NHANES",
     "hatData": "Wartości źródłowe, cm",
-    "hatPreset": "Wartość w aplikacji, cm"
+    "hatPreset": "Wartość w aplikacji, cm",
+    "unitNote": "Wartości w cm.",
+    "allowance": "Obwody mierzono na ubraniu; zapas jest już wliczony w liczby: klatka {chest}, talia {waist}, biodra {hip} (cm). Nie dodawaj go drugi raz.",
+    "allowanceUnder": "Obwody mierzono na bieliźnie; zapas jest już wliczony w liczby: klatka {chest}, talia {waist}, biodra {hip} (cm). Nie dodawaj go drugi raz."
   },
   "pt": {
     "hatKindP50": "Mediana (P50), meninas / meninos",
     "hatKindCyc": "Faixa CYC",
     "footLink": "Meias e pé: como tirar as medidas",
-    "hatSourceP50": "CDC, NHANES",
     "hatData": "Valores de origem, cm",
-    "hatPreset": "Valor no app, cm"
+    "hatPreset": "Valor no app, cm",
+    "unitNote": "Valores em cm.",
+    "allowance": "As medidas foram tiradas sobre a roupa; a folga já está incluída nos números: peito {chest}, cintura {waist}, quadril {hip} (cm). Não a some de novo.",
+    "allowanceUnder": "As medidas foram tiradas sobre a roupa íntima; a folga já está incluída nos números: peito {chest}, cintura {waist}, quadril {hip} (cm). Não a some de novo."
   }
 }
