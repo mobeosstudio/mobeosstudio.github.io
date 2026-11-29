@@ -1,0 +1,19 @@
+{
+  "_todo": "Strings of the size-charts page that have no counterpart in the app. Only en and ru are written; the other 7 languages fall back to en (TODO: texts by the texts session, not translated here).",
+  "en": {
+    "hatData": "Source values, cm",
+    "hatPreset": "Wizard value, cm",
+    "hatKindP50": "Median (P50), girls / boys",
+    "hatKindCyc": "CYC range",
+    "hatSourceP50": "CDC, NHANES",
+    "footLink": "Socks and feet: how to take measurements"
+  },
+  "ru": {
+    "hatData": "Исходные значения, см",
+    "hatPreset": "Значение в мастере, см",
+    "hatKindP50": "Медиана (P50), девочки / мальчики",
+    "hatKindCyc": "Диапазон CYC",
+    "hatSourceP50": "CDC, NHANES",
+    "footLink": "Носки и стопа: как снять мерки"
+  }
+}

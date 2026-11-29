@@ -1,0 +1,106 @@
+---
+import PlayBadge from './PlayBadge.astro';
+import cta from '../i18n/cta.json';
+// «Size charts»: the app's «Размерные сетки» screen as a static page. Numbers = src/data/sizeGrids.data.ts (copy, see SIZEGRIDS_SOURCE.md),
+// strings = src/data/sizeGridsText.json (the app's own), wording rules = src/engine/sizeGridsFormat.js (port of sizeGridsFormat.ts).
+import { SIZE_GRIDS } from '../data/sizeGrids.data';
+import textAll from '../data/sizeGridsText.json';
+import { GRID_GROUPS, makeGridFormat, hatRows } from '../engine/sizeGridsFormat.js';
+import hat from '../data/hatHeadAges.json';
+import pageText from '../data/sizeChartsPage.json';
+import { href } from '../i18n/locales';
+
+interface Props { locale: keyof typeof textAll }
+const { locale } = Astro.props;
+const fmt = makeGridFormat(textAll[locale] as Record<string, string>, locale);
+const groups = GRID_GROUPS.map((g) => ({ id: g, label: fmt.groupLabel(g), systems: SIZE_GRIDS.filter((s) => s.group === g) })).filter((g) => g.systems.length > 0);
+const extra = ((pageText as Record<string, Record<string, string>>)[locale] ?? pageText.en) as Record<string, string>; // TODO: 7 languages fall back to en
+const hatList = hatRows(fmt, hat, extra);
+const host = (u: string) => u.replace(/^https?:\/\//, '').split('/')[0];
+---
+<section class="sg">
+  <p class="intro">{fmt.th('sgIntro')}</p>
+  <nav class="jump" aria-label={fmt.th('toolsSizeGridsCard')}>
+    {groups.map((g) => <a href={`#sg-${g.id}`}>{g.label}</a>)}
+    <a href="#sg-hat">{fmt.th('wzHead')}</a>
+  </nav>
+
+  {groups.map((g) => (
+    <section class="group" id={`sg-${g.id}`} aria-labelledby={`sg-h-${g.id}`}>
+      <h2 id={`sg-h-${g.id}`}>{g.label}</h2>
+      {g.systems.map((s) => {
+        const cols = fmt.columns(s);
+        const notes = [fmt.unitNote(), fmt.patternNote(s), fmt.nudeNote(s), fmt.allowanceNote(s), fmt.sourceLine(s)].filter(Boolean);
+        return (
+          <article class="card grid" id={`sg-${s.id}`}>
+            <h3>{fmt.systemTitle(s)}</h3>
+            <div class="scroll" tabindex="0" role="region" aria-label={fmt.systemTitle(s)}>
+              <table>
+                <thead><tr><th scope="col">{fmt.th('sgColSize')}</th>{cols.map((m) => <th scope="col">{fmt.measureTitle(m)}</th>)}</tr></thead>
+                <tbody>
+                  {s.rows.map((r) => <tr><th scope="row">{r.label}</th>{cols.map((m) => <td>{fmt.rangeText(r[m])}</td>)}</tr>)}
+                </tbody>
+              </table>
+            </div>
+            {notes.map((n) => <p class="note">{n}</p>)}
+            <p class="note links">{s.links.map((l, i) => <>{i > 0 ? ' · ' : ''}<a href={l.url} rel="noopener" target="_blank">{host(l.url)}</a> ({l.accessed})</>)}</p>
+          </article>
+        );
+      })}
+    </section>
+  ))}
+
+  <section class="group" id="sg-hat" aria-labelledby="sg-h-hat">
+    <h2 id="sg-h-hat">{fmt.th('wzHead')}</h2>
+    <article class="card grid">
+      <h3>{fmt.th('wzPresetTitle')}</h3>
+      <div class="scroll" tabindex="0" role="region" aria-label={fmt.th('wzHead')}>
+        <table>
+          <thead><tr><th scope="col">{fmt.th('garmentHat')}</th><th scope="col">{extra.hatData}</th><th scope="col">{extra.hatPreset}</th></tr></thead>
+          <tbody>
+            {hatList.map((r) => (
+              <tr>
+                <th scope="row">{r.label}</th>
+                {r.kind
+                  ? <><td>{r.data}<small class="sub">{r.kind} · {r.source}</small></td><td>{r.preset}</td></>
+                  : <td colspan="2" class="wide">{r.preset}</td>}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">{fmt.th('wzPresetHint')}</p>
+      {/* TODO: href is a stub; point it to «Как снять мерки» (foot section) when that page exists */}
+      <p class="note"><a href={href(locale, '/knitmetry/articles')}>{extra.footLink}</a></p>
+    </article>
+  </section>
+
+  <p class="note">{fmt.th('sgSourceNote')}</p>
+  <div class="cta card">
+    <p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} />
+  </div>
+</section>
+
+<style>
+  .sg { min-width: 0; }
+  .intro { color: var(--muted); max-width: 66ch; margin: 0 0 14px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
+  .jump a { padding: 8px 16px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; }
+  .jump a:hover { border-color: var(--accent); }
+  .jump a:focus-visible, .scroll:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .group { margin-top: 26px; min-width: 0; scroll-margin-top: 16px; }
+  .group h2 { font: 700 clamp(24px, 4vw, 32px)/1.15 var(--serif); margin: 0 0 4px; }
+  .grid { min-width: 0; }
+  .grid h3 { font: 700 19px/1.3 var(--serif); margin: 0 0 12px; overflow-wrap: anywhere; }
+  .scroll { overflow-x: auto; max-width: 100%; border: 1px solid var(--border); border-radius: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; }
+  th, td { padding: 8px 12px; text-align: left; white-space: nowrap; border-bottom: 1px solid var(--border); }
+  thead th { color: var(--muted); font-weight: 600; }
+  tbody th { font-weight: 700; }
+  tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+  .sub { display: block; font-size: 13px; color: var(--muted); font-weight: 400; }
+  .wide { white-space: normal; min-width: 260px; color: var(--muted); }
+  .note { color: var(--muted); font-size: 15px; line-height: 1.5; margin: 10px 0 0; overflow-wrap: anywhere; }
+  .cta { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .cta-text { margin: 0 0 14px; max-width: 52ch; }
+</style>
