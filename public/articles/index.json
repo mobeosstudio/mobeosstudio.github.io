@@ -1,15 +1,224 @@
 {
   "v": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "articles": [
     {
       "id": "test-article",
       "updated": "2026-11-22",
-      "langs": ["ru", "en"],
-      "title": { "ru": "Тестовая статья", "en": "Test article" },
-      "summary": { "ru": "Проверка вёрстки: все элементы разметки в одной статье.", "en": "Layout check: every markup element in one article." },
+      "langs": [
+        "ru",
+        "en"
+      ],
+      "title": {
+        "ru": "Тестовая статья",
+        "en": "Test article"
+      },
+      "summary": {
+        "ru": "Проверка вёрстки: все элементы разметки в одной статье.",
+        "en": "Layout check: every markup element in one article."
+      },
       "cover": "test-article/img/sample.png",
       "draft": true
+    },
+    {
+      "id": "how-to-measure",
+      "updated": "2026-11-29",
+      "rev": "1",
+      "langs": [
+        "en",
+        "ru",
+        "uk",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "pl"
+      ],
+      "title": {
+        "en": "How to take measurements for knitting a sweater, socks, a hat or mittens",
+        "ru": "Как снять мерки для вязания свитера, носков, шапки или варежек спицами",
+        "uk": "Як зняти мірки для в’язання светра, шкарпеток, шапки чи рукавиць спицями",
+        "de": "Maße nehmen zum Stricken: Pullover, Socken, Mütze oder Fäustlinge richtig vermessen",
+        "fr": "Comment prendre ses mesures pour tricoter un pull, des chaussettes, un bonnet ou des moufles",
+        "es": "Cómo tomar medidas para tejer a dos agujas un jersey, calcetines, un gorro o manoplas",
+        "pt": "Como tirar medidas para tricô: suéter, meias, gorro ou luvas, passo a passo",
+        "it": "Come prendere le misure per lavorare ai ferri un maglione, calzini, un cappello o muffole",
+        "pl": "Jak zdjąć miary do swetra, skarpetek, czapki lub rękawiczek na drutach"
+      },
+      "summary": {
+        "en": "Where the tape starts and ends for every knitting measurement, from head and chest to foot and palm, how to stand, and the mistakes that make a garment too small or too big.",
+        "ru": "Откуда и докуда вести ленту при каждой мерке для вязания — от головы и груди до стопы и ладони, как стоять и какие ошибки делают вещь мала или велика.",
+        "uk": "Звідки й куди вести стрічку для кожної мірки для в’язання — від голови й грудей до стопи й долоні, як стати і які помилки роблять виріб замалим або завеликим.",
+        "de": "Wo das Maßband bei jedem Strickmaß beginnt und endet, von Kopf und Brust bis zu Fuß und Handfläche, wie du dabei stehst und welche Fehler ein Kleidungsstück zu klein oder zu groß machen.",
+        "fr": "D’où à où poser le mètre ruban pour chaque mesure de tricot, de la tête et de la poitrine jusqu’au pied et à la paume, comment se tenir, et les erreurs qui rendent un vêtement trop petit ou trop grand.",
+        "es": "Dónde empieza y dónde termina la cinta en cada medida para tejer, desde la cabeza y el pecho hasta el pie y la palma, cómo colocarte y los errores que hacen que una prenda salga pequeña o grande.",
+        "pt": "Onde a fita começa e termina em cada medida de tricô, da cabeça e do busto/peito ao pé e à palma da mão, como se posicionar e os erros que deixam uma peça pequena ou grande demais.",
+        "it": "Dove inizia e dove finisce il metro per ogni misura della maglia, dalla testa e dal torace al piede e al palmo, come metterti in posizione e gli errori che rendono un capo troppo piccolo o troppo grande.",
+        "pl": "Gdzie miarka zaczyna się i kończy przy każdym wymiarze do dziergania, od głowy i klatki piersiowej po stopę i dłoń, jak stanąć i jakie błędy sprawiają, że ubranie wychodzi za małe albo za duże."
+      },
+      "cover": "how-to-measure/img/cover.webp",
+      "published": "2026-11-29"
+    },
+    {
+      "id": "chest-ease",
+      "updated": "2026-11-29",
+      "rev": "1",
+      "langs": [
+        "en",
+        "ru",
+        "uk",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "pl"
+      ],
+      "title": {
+        "en": "How to take chest measurements for knitting a sweater, and how much ease to add",
+        "ru": "Как снять мерку обхвата груди для свитера спицами и сколько прибавить на свободу",
+        "uk": "Як зняти мірку обхвату грудей для светра спицями і скільки додати припуску",
+        "de": "Maße nehmen für einen Pullover: Brustumfang messen und Zugabe richtig wählen",
+        "fr": "Comment prendre les mesures pour tricoter un pull : tour de poitrine et aisance",
+        "es": "Cómo tomar medidas para tejer un jersey a dos agujas: contorno de pecho y holgura",
+        "pt": "Como tirar medidas para um suéter de tricô: busto e folga",
+        "it": "Come prendere le misure per un maglione ai ferri: torace e agio",
+        "pl": "Jak zmierzyć obwód klatki piersiowej do swetra na drutach i ile dodać luzu"
+      },
+      "summary": {
+        "en": "How a body measurement differs from a garment measurement, how to measure the chest, what positive, zero and negative ease mean, and how ease turns into stitches.",
+        "ru": "Чем мерка тела отличается от размера изделия, как измерить обхват груди, что значат положительная, нулевая и отрицательная прибавка и как прибавка превращается в петли.",
+        "uk": "Чим мірка тіла відрізняється від розміру виробу, як виміряти обхват грудей, що означають додатний, нульовий і від’ємний припуск і як припуск перетворюється на петлі.",
+        "de": "Wie sich Körpermaß und Fertigmaß unterscheiden, wie du den Brustumfang misst, was positive, keine und negative Zugabe bedeuten und wie aus der Zugabe Maschen werden.",
+        "fr": "Ce qui distingue une mesure du corps d’une mesure du vêtement, comment prendre le tour de poitrine, ce que signifient aisance positive, nulle et négative, et comment l’aisance se traduit en mailles.",
+        "es": "En qué se diferencia una medida del cuerpo de una medida de la prenda, cómo medir el contorno de pecho, qué significan la holgura positiva, cero y negativa, y cómo la holgura se convierte en puntos.",
+        "pt": "Como a medida do corpo difere da medida da peça, como medir o busto/peito, o que significam folga positiva, zero e negativa e como a folga vira pontos.",
+        "it": "In che cosa la misura del corpo differisce dalla misura del capo, come misurare il torace, che cosa significano agio positivo, zero e negativo e come l'agio diventa maglie.",
+        "pl": "Czym wymiar ciała różni się od wymiaru ubrania, jak zmierzyć obwód klatki piersiowej, co oznacza luz dodatni, zerowy i ujemny oraz jak luz zamienia się w oczka."
+      },
+      "cover": "chest-ease/img/cover.webp",
+      "published": "2026-11-29"
+    },
+    {
+      "id": "raglan-yoke-depth",
+      "updated": "2026-11-29",
+      "rev": "1",
+      "langs": [
+        "en",
+        "ru",
+        "uk",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "pl"
+      ],
+      "title": {
+        "en": "Top-down raglan: how to calculate the increases and the yoke depth before the split",
+        "ru": "Реглан сверху спицами: как рассчитать прибавки и глубину кокетки до разделения на рукава",
+        "uk": "Як розрахувати реглан зверху спицями: прибавки і глибина кокетки до розподілу на рукави",
+        "de": "Raglan von oben berechnen: Raglanzunahmen und Passentiefe vor der Ärmelteilung",
+        "fr": "Raglan top down au tricot : calculer les augmentations et la hauteur d’empiècement",
+        "es": "Raglán de arriba abajo a dos agujas: aumentos y altura del canesú antes de separar las mangas",
+        "pt": "Raglan de tricô de cima para baixo: aumentos e altura da pala antes de separar as mangas",
+        "it": "Raglan dall'alto ai ferri: aumenti e altezza dello sprone prima di separare le maniche",
+        "pl": "Jak obliczyć raglan robiony od góry: dodawanie oczek i głębokość karczku"
+      },
+      "summary": {
+        "en": "How a raglan yoke grows, what the increase rate does to the raglan line, how to turn yoke depth into rounds with your row gauge, and where to measure before dividing for the sleeves.",
+        "ru": "Как растёт реглановая кокетка, что темп прибавок делает с линией реглана, как перевести глубину кокетки в круги по своей плотности и где мерить перед разделением на рукава.",
+        "uk": "Як росте кокетка реглану, що темп прибавок робить із лінією реглану, як перевести глибину кокетки в ряди за своєю щільністю по рядах і де міряти перед розподілом на рукави.",
+        "de": "Wie eine Raglanpasse wächst, was das Zunahmetempo mit der Raglanlinie macht, wie aus der Passentiefe Runden werden und wo du vor der Teilung für die Ärmel misst.",
+        "fr": "Comment un empiècement raglan s’élargit, ce que le rythme des augmentations fait à la ligne de raglan, comment convertir la hauteur d’empiècement en tours avec votre tension en rangs, et où mesurer avant de séparer les manches.",
+        "es": "Cómo crece un canesú raglán, qué hace el ritmo de aumentos con la línea de raglán, cómo convertir la altura del canesú en vueltas con tu tensión de hileras y dónde medir antes de separar las mangas.",
+        "pt": "Como cresce a pala do raglan, o que o ritmo de aumentos faz com a linha do raglan, como transformar a altura da pala em voltas com a sua tensão em carreiras e onde medir antes de separar as mangas.",
+        "it": "Come cresce uno sprone raglan, che cosa fa la frequenza degli aumenti alla linea raglan, come trasformare l'altezza dello sprone in giri con la tua tensione in altezza e dove misurare prima di separare le maniche dal corpo.",
+        "pl": "Jak rośnie karczek raglanowy, co tempo dodawania oczek robi z linią raglanu, jak zamienić głębokość karczku w okrążenia według Twojej gęstości rzędów i gdzie mierzyć przed oddzieleniem rękawów."
+      },
+      "cover": "raglan-yoke-depth/img/cover.webp",
+      "published": "2026-11-29"
+    },
+    {
+      "id": "socks-negative-ease",
+      "updated": "2026-11-29",
+      "rev": "1",
+      "langs": [
+        "en",
+        "ru",
+        "uk",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "pl"
+      ],
+      "title": {
+        "en": "How many stitches to cast on for socks: negative ease and measuring the foot",
+        "ru": "Носки спицами: расчёт петель, отрицательная прибавка и мерки стопы",
+        "uk": "Шкарпетки спицями: розрахунок петель, від’ємний припуск і мірки стопи",
+        "de": "Wie viele Maschen für Socken? Negative Zugabe und den Fuß richtig messen",
+        "fr": "Combien de mailles pour des chaussettes au tricot : aisance négative et mesures du pied",
+        "es": "Calcetines a dos agujas: cuántos puntos montar, holgura negativa y medidas del pie",
+        "pt": "Meias de tricô: quantos pontos montar, folga negativa e medidas do pé",
+        "it": "Calzini ai ferri: quante maglie avviare, agio negativo e misure del piede",
+        "pl": "Skarpetki na drutach: ile oczek nabrać, ujemny luz i pomiar stopy"
+      },
+      "summary": {
+        "en": "Why a sock is knitted smaller than the foot, how to measure the foot standing, which fibers hold negative ease, why the swatch is knitted in the round, and a worked example with a 2×2 rib.",
+        "ru": "Почему носок вяжут меньше стопы, как измерить стопу стоя, какое волокно держит отрицательную прибавку, зачем образец вязать по кругу и пример расчёта с резинкой 2×2.",
+        "uk": "Чому шкарпетку в’яжуть меншою за стопу, як виміряти стопу стоячи, які волокна тримають від’ємний припуск, навіщо в’язати зразок по колу, і приклад розрахунку з резинкою 2×2.",
+        "de": "Warum eine Socke kleiner gestrickt wird als der Fuß, wie du den Fuß im Stehen misst, welche Faser negative Zugabe hält, warum die Probe in Runden gestrickt wird, und ein Rechenbeispiel mit 2×2-Bündchen.",
+        "fr": "Pourquoi on tricote une chaussette plus petite que le pied, comment mesurer le pied debout, quelles fibres tiennent l’aisance négative, pourquoi l’échantillon se tricote en rond, et un exemple chiffré avec des côtes 2/2.",
+        "es": "Por qué un calcetín se teje más pequeño que el pie, cómo medirse el pie estando de pie, qué fibras sostienen la holgura negativa, por qué la muestra se teje en redondo, y un ejemplo calculado con un elástico 2×2.",
+        "pt": "Por que a meia é tricotada menor que o pé, como medir o pé ficando em pé, quais fibras seguram a folga negativa, por que a amostra é tricotada em redondo e um exemplo de cálculo com canelado 2×2.",
+        "it": "Perché un calzino si lavora più piccolo del piede, come misurare il piede stando in piedi, quali fibre tengono l'agio negativo, perché il campione si lavora in tondo, e un esempio di calcolo con le coste 2×2.",
+        "pl": "Dlaczego skarpetkę robi się mniejszą niż stopa, jak zmierzyć stopę na stojąco, które włókna utrzymują ujemny luz, dlaczego próbkę robi się na okrągło, oraz przykład obliczeń ze ściągaczem 2×2."
+      },
+      "cover": "socks-negative-ease/img/cover.webp",
+      "published": "2026-11-29"
+    },
+    {
+      "id": "gauge-swatch",
+      "updated": "2026-11-29",
+      "rev": "1",
+      "langs": [
+        "en",
+        "ru",
+        "uk",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "pl"
+      ],
+      "title": {
+        "en": "How to measure knitting gauge: knit, wash and measure a swatch you can trust",
+        "ru": "Что такое плотность вязания и как связать, постирать и измерить образец спицами",
+        "uk": "Що таке щільність в’язання і як зв’язати, виперти й виміряти зразок спицями",
+        "de": "Wie macht man eine Maschenprobe? Stricken, waschen und richtig messen",
+        "fr": "Comment faire un échantillon au tricot, le laver et le mesurer (et s’il ne correspond pas)",
+        "es": "Cómo hacer la muestra de tensión a dos agujas: tejerla, lavarla y medirla",
+        "pt": "Como fazer amostra de tricô: tricotar, lavar e medir os pontos e as carreiras",
+        "it": "Come fare il campione di maglia ai ferri: lavorarlo, lavarlo e misurarlo",
+        "pl": "Jak zrobić próbkę na drutach, wyprać ją i dobrze zmierzyć"
+      },
+      "summary": {
+        "en": "Why half a stitch per inch changes a size, how big a swatch must be, why we wash it first, and how to measure stitches and rows with pins and a ruler.",
+        "ru": "Почему полпетли на дюйм меняют размер, каким большим должен быть образец, зачем его стирать и как измерить петли и ряды булавками и линейкой.",
+        "uk": "Чому пів петлі на дюйм змінює розмір, наскільки великим має бути зразок, навіщо ми його спершу перемо і як виміряти петлі й ряди за допомогою шпильок і лінійки.",
+        "de": "Warum eine halbe Masche pro Inch die Größe ändert, wie groß die Probe sein muss, warum wir sie zuerst waschen und wie man Maschen und Reihen mit Nadeln und Lineal misst.",
+        "fr": "Pourquoi une demi-maille par pouce change une taille, quelles dimensions doit avoir l’échantillon, pourquoi nous le lavons d’abord, et comment mesurer mailles et rangs avec des épingles et une règle.",
+        "es": "Por qué medio punto por pulgada cambia una talla, qué tamaño debe tener una muestra, por qué la lavamos primero y cómo medir puntos e hileras con alfileres y una regla.",
+        "pt": "Por que meio ponto por polegada muda um tamanho, de que tamanho a amostra precisa ser, por que a lavamos antes e como medir pontos e carreiras com alfinetes e régua.",
+        "it": "Perché mezza maglia per pollice cambia la taglia, quanto deve essere grande il campione, perché lo laviamo prima di tutto e come misurare maglie e ferri con spilli e righello.",
+        "pl": "Dlaczego pół oczka na cal zmienia rozmiar, jak duża musi być próbka, dlaczego najpierw ją pierzemy i jak szpilkami i linijką zmierzyć oczka i rzędy."
+      },
+      "cover": "gauge-swatch/img/cover.webp",
+      "published": "2026-11-29"
     }
   ]
 }
