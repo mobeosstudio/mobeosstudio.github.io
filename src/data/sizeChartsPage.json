@@ -1,8 +1,8 @@
 {
-  "_todo": "Strings of the size-charts page that have no counterpart in the app. en, ru written by site; hatKindP50, hatKindCyc, footLink for the other 7 languages by the texts session (29.11). STILL TODO for those 7 languages: hatData, hatPreset (fall back to en).",
+  "_todo": "Strings of the size-charts page that have no counterpart in the app: all 9 languages written (en, ru by site; the other 7 by the texts session, 29.11). Nothing left.",
   "en": {
     "hatData": "Source values, cm",
-    "hatPreset": "Wizard value, cm",
+    "hatPreset": "Value in the app, cm",
     "hatKindP50": "Median (P50), girls / boys",
     "hatKindCyc": "CYC range",
     "hatSourceP50": "CDC, NHANES",
@@ -10,7 +10,7 @@
   },
   "ru": {
     "hatData": "Исходные значения, см",
-    "hatPreset": "Значение в мастере, см",
+    "hatPreset": "Значение в приложении, см",
     "hatKindP50": "Медиана (P50), девочки / мальчики",
     "hatKindCyc": "Диапазон CYC",
     "hatSourceP50": "CDC, NHANES",
@@ -20,42 +20,56 @@
     "hatKindP50": "Медіана (P50), дівчатка / хлопчики",
     "hatKindCyc": "Діапазон CYC",
     "footLink": "Шкарпетки і стопа: як зняти мірки",
-    "hatSourceP50": "CDC, NHANES"
+    "hatSourceP50": "CDC, NHANES",
+    "hatData": "Вихідні значення, см",
+    "hatPreset": "Значення в застосунку, см"
   },
   "de": {
     "hatKindP50": "Median (P50), Mädchen / Jungen",
     "hatKindCyc": "CYC-Bereich",
     "footLink": "Socken und Fuß: so nimmst du die Maße",
-    "hatSourceP50": "CDC, NHANES"
+    "hatSourceP50": "CDC, NHANES",
+    "hatData": "Ausgangswerte, cm",
+    "hatPreset": "Wert in der App, cm"
   },
   "fr": {
     "hatKindP50": "Médiane (P50), filles / garçons",
     "hatKindCyc": "Plage CYC",
     "footLink": "Chaussettes et pied : comment prendre les mesures",
-    "hatSourceP50": "CDC, NHANES"
+    "hatSourceP50": "CDC, NHANES",
+    "hatData": "Valeurs d’origine, cm",
+    "hatPreset": "Valeur dans l’application, cm"
   },
   "es": {
     "hatKindP50": "Mediana (P50), niñas / niños",
     "hatKindCyc": "Rango CYC",
     "footLink": "Calcetines y pie: cómo tomar las medidas",
-    "hatSourceP50": "CDC, NHANES"
+    "hatSourceP50": "CDC, NHANES",
+    "hatData": "Valores de origen, cm",
+    "hatPreset": "Valor en la app, cm"
   },
   "it": {
     "hatKindP50": "Mediana (P50), bambine / bambini",
     "hatKindCyc": "Intervallo CYC",
     "footLink": "Calzini e piede: come prendere le misure",
-    "hatSourceP50": "CDC, NHANES"
+    "hatSourceP50": "CDC, NHANES",
+    "hatData": "Valori di origine, cm",
+    "hatPreset": "Valore nell’app, cm"
   },
   "pl": {
     "hatKindP50": "Mediana (P50), dziewczynki / chłopcy",
     "hatKindCyc": "Zakres CYC",
     "footLink": "Skarpetki i stopa: jak zdjąć miarę",
-    "hatSourceP50": "CDC, NHANES"
+    "hatSourceP50": "CDC, NHANES",
+    "hatData": "Wartości źródłowe, cm",
+    "hatPreset": "Wartość w aplikacji, cm"
   },
   "pt": {
     "hatKindP50": "Mediana (P50), meninas / meninos",
     "hatKindCyc": "Faixa CYC",
     "footLink": "Meias e pé: como tirar as medidas",
-    "hatSourceP50": "CDC, NHANES"
+    "hatSourceP50": "CDC, NHANES",
+    "hatData": "Valores de origem, cm",
+    "hatPreset": "Valor no app, cm"
   }
 }
