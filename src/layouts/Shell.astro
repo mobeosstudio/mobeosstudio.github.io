@@ -1,10 +1,20 @@
 ---
 import { ENABLED, NAMES, UI, href, DEFAULT, type Locale } from '../i18n/locales';
 import Social from '../components/Social.astro';
-interface Props { locale: Locale; path: string; title: string; description: string; theme: 'studio' | 'knit'; alternates?: readonly Locale[]; }
-const { locale, path, title, description, theme, alternates = ENABLED } = Astro.props;
+interface Props { locale: Locale; path: string; title: string; description: string; theme: 'studio' | 'knit'; alternates?: readonly Locale[]; article?: { image?: string; published: string; modified: string; url: string }; }
+const { locale, path, title, description, theme, alternates = ENABLED, article } = Astro.props;
 const ui = UI[locale];
 const site = 'https://mobeosstudio.com';
+// schema.org/Article: автор и издатель — студия Mobeos; "<" экранируем, чтобы текст не закрыл тег
+const articleLd = article ? JSON.stringify({
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, description,
+  inLanguage: locale, mainEntityOfPage: article.url, url: article.url,
+  ...(article.image ? { image: [article.image] } : {}),
+  ...(article.published ? { datePublished: article.published } : {}),
+  ...(article.modified ? { dateModified: article.modified } : {}),
+  author: { '@type': 'Organization', name: 'Mobeos Studio', url: site + '/' },
+  publisher: { '@type': 'Organization', name: 'Mobeos Studio', url: site + '/', logo: { '@type': 'ImageObject', url: site + '/logo-mark.png' } },
+}).replace(/</g, String.raw`<`) : '';
 
 // Лендинг Knitmetry (мост) — статика public/knitmetry/: языки, кроме en, открываются сразу с ?lang=, без страницы-переходника
 const knitHome = (l: Locale) => (l === 'en' ? '/knitmetry/' : `/knitmetry/?lang=${l}`);
@@ -29,11 +39,15 @@ const OG_LOCALE: Record<string, string> = { en: 'en_US', ru: 'ru_RU', uk: 'uk_UA
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
-  <meta property="og:type" content="website">
+  <meta property="og:type" content={article ? 'article' : 'website'}>
   <meta property="og:site_name" content={theme === 'studio' ? 'Mobeos Studio' : 'Knitmetry'}>
   <meta property="og:locale" content={OG_LOCALE[locale]}>
-  <meta property="og:image" content={site + '/logo-mark.png'}>
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content={article?.image ?? site + '/logo-mark.png'}>
+  <meta name="twitter:card" content={article?.image ? 'summary_large_image' : 'summary'}>
+  {article && article.published && <meta property="article:published_time" content={article.published}>}
+  {article && article.modified && <meta property="article:modified_time" content={article.modified}>}
+  {article && <meta property="article:author" content="Mobeos Studio">}
+  {article && <script type="application/ld+json" set:html={articleLd}></script>}
   <meta property="og:url" content={site + href(locale, path)}>
   <slot name="head" />
 </head>

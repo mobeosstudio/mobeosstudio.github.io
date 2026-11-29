@@ -31,13 +31,20 @@ export function getStaticPaths() {
     for (const a of articlesFor(locale)) {
       const path = `/knitmetry/articles/${a.id}`;
       const full = href(locale, path).replace(/^\/|\/$/g, '');
-      out.push({ params: { route: full }, props: { locale, page: { path, theme: 'knit', key: 'articles' }, articleId: a.id, articleTitle: a.title[locale], articleSummary: a.summary?.[locale] ?? '', articleLangs: a.langs } });
+      out.push({ params: { route: full }, props: { locale, page: { path, theme: 'knit', key: 'articles' }, articleId: a.id, articleTitle: a.title[locale], articleSummary: a.summary?.[locale] ?? '', articleLangs: a.langs, articleCover: a.cover ?? '', articleUpdated: a.updated ?? '', articlePublished: a.published ?? a.updated ?? '' } });
     }
   }
   return out;
 }
 
-const { locale, page, pieceSlug, articleId, articleTitle, articleSummary, articleLangs } = Astro.props;
+const { locale, page, pieceSlug, articleId, articleTitle, articleSummary, articleLangs, articleCover, articleUpdated, articlePublished } = Astro.props;
+// разметка статьи для соцсетей и поиска (Pinterest Article Rich Pin берёт og:* и schema.org/Article; журнал knit_app #pinterest 29.11)
+const SITE = 'https://mobeosstudio.com';
+const article = articleId ? {
+  image: articleCover ? `${SITE}/articles/${articleCover}` : undefined,
+  published: articlePublished, modified: articleUpdated,
+  url: SITE + href(locale, page.path),
+} : undefined;
 const ui = UI[locale];
 const heading = page.key ? (ui as Record<string, string>)[page.key] : page.brand;
 const bridgeRedirect = page.path === '/knitmetry' ? `/knitmetry/?lang=${locale}` : null;
@@ -55,7 +62,7 @@ const description = articleSummary || pieceBlurb || PAGE_DESC[page.path] || clip
 ---
 {bridgeRedirect
 ? <html lang={locale}><head><meta charset="utf-8"><title>Knitmetry</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content={'0; url=' + bridgeRedirect}></head><body><a href={bridgeRedirect}>Knitmetry</a></body></html>
-: <Layout locale={locale} path={page.path} title={title} description={description} alternates={articleLangs}>
+: <Layout locale={locale} path={page.path} title={title} description={description} alternates={articleLangs} article={article}>
   {page.path.startsWith('/knitmetry/pieces')
     ? <Pieces locale={locale} slug={pieceSlug} />
     : page.path.startsWith('/knitmetry/articles')
