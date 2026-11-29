@@ -1,5 +1,5 @@
 {
-  "_todo": "Strings of the size-charts page that have no counterpart in the app. Only en and ru are written; the other 7 languages fall back to en (TODO: texts by the texts session, not translated here).",
+  "_todo": "Strings of the size-charts page that have no counterpart in the app. en, ru written by site; hatKindP50, hatKindCyc, footLink for the other 7 languages by the texts session (29.11). STILL TODO for those 7 languages: hatData, hatPreset (fall back to en).",
   "en": {
     "hatData": "Source values, cm",
     "hatPreset": "Wizard value, cm",
@@ -15,5 +15,47 @@
     "hatKindCyc": "Диапазон CYC",
     "hatSourceP50": "CDC, NHANES",
     "footLink": "Носки и стопа: как снять мерки"
+  },
+  "uk": {
+    "hatKindP50": "Медіана (P50), дівчатка / хлопчики",
+    "hatKindCyc": "Діапазон CYC",
+    "footLink": "Шкарпетки і стопа: як зняти мірки",
+    "hatSourceP50": "CDC, NHANES"
+  },
+  "de": {
+    "hatKindP50": "Median (P50), Mädchen / Jungen",
+    "hatKindCyc": "CYC-Bereich",
+    "footLink": "Socken und Fuß: so nimmst du die Maße",
+    "hatSourceP50": "CDC, NHANES"
+  },
+  "fr": {
+    "hatKindP50": "Médiane (P50), filles / garçons",
+    "hatKindCyc": "Plage CYC",
+    "footLink": "Chaussettes et pied : comment prendre les mesures",
+    "hatSourceP50": "CDC, NHANES"
+  },
+  "es": {
+    "hatKindP50": "Mediana (P50), niñas / niños",
+    "hatKindCyc": "Rango CYC",
+    "footLink": "Calcetines y pie: cómo tomar las medidas",
+    "hatSourceP50": "CDC, NHANES"
+  },
+  "it": {
+    "hatKindP50": "Mediana (P50), bambine / bambini",
+    "hatKindCyc": "Intervallo CYC",
+    "footLink": "Calzini e piede: come prendere le misure",
+    "hatSourceP50": "CDC, NHANES"
+  },
+  "pl": {
+    "hatKindP50": "Mediana (P50), dziewczynki / chłopcy",
+    "hatKindCyc": "Zakres CYC",
+    "footLink": "Skarpetki i stopa: jak zdjąć miarę",
+    "hatSourceP50": "CDC, NHANES"
+  },
+  "pt": {
+    "hatKindP50": "Mediana (P50), meninas / meninos",
+    "hatKindCyc": "Faixa CYC",
+    "footLink": "Meias e pé: como tirar as medidas",
+    "hatSourceP50": "CDC, NHANES"
   }
 }
