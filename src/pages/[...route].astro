@@ -1,5 +1,4 @@
 ---
-import PlayBadge from '../components/PlayBadge.astro';
 import StudioLayout from '../layouts/StudioLayout.astro';
 import KnitLayout from '../layouts/KnitLayout.astro';
 import { ENABLED, UI, href } from '../i18n/locales';
@@ -9,7 +8,8 @@ import Pieces from '../components/Pieces.astro';
 import Faq from '../components/Faq.astro';
 import Articles from '../components/Articles.astro';
 import Studio from '../components/Studio.astro';
-import { articlesFor } from '../data/articles.js';
+import { articlesFor, listArticles } from '../data/articles.js';
+import studio from '../data/studio.json';
 import piecesData from '../data/pieces.json';
 
 export function getStaticPaths() {
@@ -31,27 +31,31 @@ export function getStaticPaths() {
     for (const a of articlesFor(locale)) {
       const path = `/knitmetry/articles/${a.id}`;
       const full = href(locale, path).replace(/^\/|\/$/g, '');
-      out.push({ params: { route: full }, props: { locale, page: { path, theme: 'knit', key: 'articles' }, articleId: a.id, articleTitle: a.title[locale] } });
+      out.push({ params: { route: full }, props: { locale, page: { path, theme: 'knit', key: 'articles' }, articleId: a.id, articleTitle: a.title[locale], articleSummary: a.summary?.[locale] ?? '', articleLangs: a.langs } });
     }
   }
   return out;
 }
 
-const { locale, page, pieceSlug, articleId, articleTitle } = Astro.props;
+const { locale, page, pieceSlug, articleId, articleTitle, articleSummary, articleLangs } = Astro.props;
 const ui = UI[locale];
 const heading = page.key ? (ui as Record<string, string>)[page.key] : page.brand;
 const bridgeRedirect = page.path === '/knitmetry' ? `/knitmetry/?lang=${locale}` : null;
 const studioKind = ({ '/': 'home', '/about': 'about', '/contact': 'contact', '/knitmetry/news': 'news' } as Record<string, 'home' | 'about' | 'contact' | 'news'>)[page.path];
 const Layout = page.theme === 'studio' ? StudioLayout : KnitLayout;
 const piece = pieceSlug ? piecesData.pieces.find((p) => p.slug === pieceSlug) : undefined;
-const pieceName = piece ? (piece.name as Record<string, string>)[locale] : '';
+const pieceName = piece ? ((piece.name as Record<string, string>)[locale] ?? (piece.name as Record<string, string>).en) : '';
 const pieceBlurb = piece ? ((piece.blurb as Record<string, string>)[locale] ?? '').trim() : '';
 const title = articleTitle ? `${articleTitle} — Knitmetry` : piece ? `${pieceName} — Knitmetry` : page.key ? `${heading} — ${page.theme === 'studio' ? 'Mobeos Studio' : 'Knitmetry'}` : `${heading}`;
-const description = pieceBlurb ? pieceBlurb : page.theme === 'studio' ? 'Mobeos Studio — apps for makers.' : 'Knitmetry — knitting patterns that fit your measurements.';
+// описания страниц — на языке страницы: из текстов студии (Fable), у статьи — её summary, у изделия — blurb
+const st = (studio as Record<string, any>)[locale] ?? (studio as Record<string, any>).en;
+const clip = (t: string, n = 200) => (t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)).replace(/[,;:—-]\s*$/, '') + '…');
+const PAGE_DESC: Record<string, string> = { '/': st.home.lead, '/about': clip(st.about.intro), '/contact': clip(st.contact.text) };
+const description = articleSummary || pieceBlurb || PAGE_DESC[page.path] || clip(st.home.knit_text);
 ---
 {bridgeRedirect
-? <html lang={locale}><head><meta charset="utf-8"><title>Knitmetry</title><meta name="robots" content="noindex"><link rel="canonical" href={'https://mobeosstudio.com' + bridgeRedirect}><meta http-equiv="refresh" content={'0; url=' + bridgeRedirect}></head><body><a href={bridgeRedirect}>Knitmetry</a></body></html>
-: <Layout locale={locale} path={page.path} title={title} description={description}>
+? <html lang={locale}><head><meta charset="utf-8"><title>Knitmetry</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content={'0; url=' + bridgeRedirect}></head><body><a href={bridgeRedirect}>Knitmetry</a></body></html>
+: <Layout locale={locale} path={page.path} title={title} description={description} alternates={articleLangs}>
   {page.path.startsWith('/knitmetry/pieces')
     ? <Pieces locale={locale} slug={pieceSlug} />
     : page.path.startsWith('/knitmetry/articles')
@@ -61,15 +65,10 @@ const description = pieceBlurb ? pieceBlurb : page.theme === 'studio' ? 'Mobeos 
     : studioKind
     ? <Studio locale={locale} kind={studioKind} />
     : <h1>{heading}</h1>}
-  {page.path === '/knitmetry'
-    ? <p class="lead">{description}</p>
-    : null}
+
   {page.path === '/knitmetry/tools'
     ? <Tools locale={locale} />
     : page.path.startsWith('/knitmetry/pieces') || page.path.startsWith('/knitmetry/articles') || page.path === '/knitmetry/support' || studioKind ? null
     : <div class="card"><p>{ui.soon}</p></div>}
-  {page.theme === 'knit' && page.path === '/knitmetry' && (
-    <PlayBadge locale={locale} />
-  )}
 </Layout>
 }

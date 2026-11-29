@@ -1,13 +1,17 @@
 ---
 import { ENABLED, NAMES, UI, href, DEFAULT, type Locale } from '../i18n/locales';
-interface Props { locale: Locale; path: string; title: string; description: string; theme: 'studio' | 'knit'; }
-const { locale, path, title, description, theme } = Astro.props;
+interface Props { locale: Locale; path: string; title: string; description: string; theme: 'studio' | 'knit'; alternates?: readonly Locale[]; }
+const { locale, path, title, description, theme, alternates = ENABLED } = Astro.props;
 const ui = UI[locale];
 const site = 'https://mobeosstudio.com';
+
+// Лендинг Knitmetry (мост) — статика public/knitmetry/: языки, кроме en, открываются сразу с ?lang=, без страницы-переходника
+const knitHome = (l: Locale) => (l === 'en' ? '/knitmetry/' : `/knitmetry/?lang=${l}`);
+const homeHref = theme === 'studio' ? href(locale, '/') : knitHome(locale);
 const nav = theme === 'studio'
-  ? [['/knitmetry', 'Knitmetry'], ['/about', ui.about], ['/contact', ui.contact]]
-  : [['/knitmetry/tools', ui.tools], ['/knitmetry/articles', ui.articles], ['/knitmetry/pieces', ui.pieces], ['/knitmetry/news', ui.news], ['/knitmetry/support', ui.faq]];
-const homePath = theme === 'studio' ? '/' : '/knitmetry';
+  ? [[knitHome(locale), 'Knitmetry'], [href(locale, '/about'), ui.about], [href(locale, '/contact'), ui.contact]]
+  : [[href(locale, '/knitmetry/tools'), ui.tools], [href(locale, '/knitmetry/articles'), ui.articles], [href(locale, '/knitmetry/pieces'), ui.pieces], [href(locale, '/knitmetry/news'), ui.news], [href(locale, '/knitmetry/support'), ui.faq]];
+const OG_LOCALE: Record<string, string> = { en: 'en_US', ru: 'ru_RU', uk: 'uk_UA', de: 'de_DE', es: 'es_ES', fr: 'fr_FR', it: 'it_IT', pl: 'pl_PL', pt: 'pt_PT' };
 ---
 <!doctype html>
 <html lang={locale} data-theme={theme}>
@@ -17,41 +21,42 @@ const homePath = theme === 'studio' ? '/' : '/knitmetry';
   <title>{title}</title>
   <meta name="description" content={description}>
   <link rel="canonical" href={site + href(locale, path)}>
-  {ENABLED.map((l) => <link rel="alternate" hreflang={l} href={site + href(l, path)} />)}
-  <link rel="alternate" hreflang="x-default" href={site + href(DEFAULT, path)}>
+  {alternates.map((l) => <link rel="alternate" hreflang={l} href={site + href(l, path)} />)}
+  {alternates.includes(DEFAULT) && <link rel="alternate" hreflang="x-default" href={site + href(DEFAULT, path)}>}
   <link rel="icon" href="/favicon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content={theme === 'studio' ? 'Mobeos Studio' : 'Knitmetry'}>
+  <meta property="og:locale" content={OG_LOCALE[locale]}>
+  <meta property="og:image" content={site + '/logo-mark.png'}>
+  <meta name="twitter:card" content="summary">
   <meta property="og:url" content={site + href(locale, path)}>
   <slot name="head" />
 </head>
 <body>
   <div class="wrap">
     <header class="top">
-      <a class="brand" href={href(locale, homePath)}>
+      <a class="brand" href={homeHref}>
         {theme === 'studio'
           ? <img src="/logo-lockup-dark.png" alt="Mobeos Studio" width="217" height="38">
           : <><img src="/knitmetry/icon-96.png" alt="" width="36" height="36"><span>Knitmetry</span></>}
       </a>
       <nav class="nav" aria-label="Main">
-        {nav.map(([p, label]) => <a href={href(locale, p)} aria-current={p === path ? 'page' : undefined}>{label}</a>)}
+        {nav.map(([p, label]) => <a href={p} aria-current={p === href(locale, path) ? 'page' : undefined}>{label}</a>)}
       </nav>
-      <label class="lang">
-        <span class="sr">Language</span>
-        <select id="lang" data-path={path}>
-          {ENABLED.map((l) => <option value={href(l, path)} selected={l === locale}>{NAMES[l]}</option>)}
-        </select>
-      </label>
+      <details class="lang">
+        <summary aria-label="Language">{NAMES[locale]}</summary>
+        <ul>
+          {alternates.map((l) => <li><a href={href(l, path)} hreflang={l} lang={l} aria-current={l === locale ? 'true' : undefined}>{NAMES[l]}</a></li>)}
+        </ul>
+      </details>
     </header>
     <main><slot /></main>
     <footer>
       <a href="/privacy">{ui.privacy}</a> · <a href={href(locale, '/contact')}>{ui.contact}</a> · © Mobeos Studio
     </footer>
   </div>
-  <script is:inline>
-    document.getElementById('lang').addEventListener('change', function (e) { location.href = e.target.value; });
-  </script>
 </body>
 </html>

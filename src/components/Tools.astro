@@ -14,7 +14,6 @@ const { th, unitWord, perWord } = makeFormat(dict, locale);
 const ui = UI[locale as keyof typeof UI];
 const units = 'metric';
 const P = { u: unitWord(units), per: perWord(units) };
-const PLAY = 'https://play.google.com/store/apps/details?id=com.mobeos.knitmetry';
 
 type Field = { id: string; key: string; keyImperial?: string; mode?: 'decimal' | 'numeric' };
 const TOOLS: { id: string; tab: string; hint: string; fields: Field[] }[] = [

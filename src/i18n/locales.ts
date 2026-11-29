@@ -10,7 +10,7 @@ export const NAMES: Record<Locale, string> = {
   it: 'Italiano', pl: 'Polski', pt: 'Português', nb: 'Norsk', nl: 'Nederlands', tr: 'Türkçe', fi: 'Suomi', ja: '日本語',
 };
 
-// ВРЕМЕННЫЕ подписи навигации для каркаса. Финальные тексты пишет агент Fable, каждый язык проверяет носитель (задание Киры 28.11).
+// Подписи навигации (проверены носителем вместе с текстами сайта, заказ Opus 28.11).
 type Nav = {
   about: string; contact: string; tools: string; articles: string; pieces: string;
   news: string; faq: string; privacy: string; soon: string; play: string;

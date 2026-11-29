@@ -7,11 +7,12 @@ const { locale } = Astro.props;
 const items = (faq as Record<string, { q: string; a: string }[]>)[locale] ?? faq.en;
 const title = (UI as Record<string, { faq: string }>)[locale]?.faq ?? 'FAQ';
 const EMAIL = 'support@mobeosstudio.com';
-const linkify = (s: string) => s.replace(EMAIL, `<a href="mailto:${EMAIL}">${EMAIL}</a>`);
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const linkify = (s: string) => esc(s).replace(EMAIL, `<a href="mailto:${EMAIL}">${EMAIL}</a>`);
 const ld = JSON.stringify({
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: items.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })),
-});
+}).replace(/</g, String.raw`<`);
 ---
 <h1>{title}</h1>
 <div class="faq">

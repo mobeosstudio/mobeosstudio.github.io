@@ -19,7 +19,9 @@ const FORM: Record<string, string[]> = {
   pt: ['O seu nome', 'O seu e-mail', 'Mensagem', 'Escrever um e-mail'],
 };
 const f = FORM[locale] ?? FORM.en;
-const linkify = (t: string) => t.replace(EMAIL, `<a href="mailto:${EMAIL}">${EMAIL}</a>`);
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const linkify = (t: string) => esc(t).replace(EMAIL, `<a href="mailto:${EMAIL}">${EMAIL}</a>`);
+const knitHref = locale === 'en' ? '/knitmetry/' : `/knitmetry/?lang=${locale}`;
 const fmt = (d: string) => new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(d));
 ---
 {kind === 'home' && (<>
@@ -28,7 +30,7 @@ const fmt = (d: string) => new Intl.DateTimeFormat(locale, { dateStyle: 'long', 
   <div class="card">
     <h2>{s.home.knit_title}</h2>
     <p>{s.home.knit_text}</p>
-    <p><a class="btn" href={href(locale, '/knitmetry')}>{s.home.cta}</a></p>
+    <p><a class="btn" href={knitHref}>{s.home.cta}</a></p>
     <PlayBadge locale={locale} />
   </div>
 </>)}
@@ -41,7 +43,7 @@ const fmt = (d: string) => new Intl.DateTimeFormat(locale, { dateStyle: 'long', 
 {kind === 'contact' && (<>
   <h1>{s.contact.title}</h1>
   <p class="lead" set:html={linkify(s.contact.text)} />
-  <form class="card" id="cform" data-email={EMAIL}>
+  <form class="card" id="cform" data-email={EMAIL} method="post" action={`mailto:${EMAIL}`} enctype="text/plain">
     <label>{f[0]}<input name="n" autocomplete="name"></label>
     <label>{f[1]}<input name="e" type="email" autocomplete="email"></label>
     <label>{f[2]}<textarea name="m" rows="6" required></textarea></label>

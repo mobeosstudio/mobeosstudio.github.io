@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /p/
 Sitemap: https://mobeosstudio.com/sitemap-index.xml

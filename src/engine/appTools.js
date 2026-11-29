@@ -169,6 +169,8 @@ export function evenScreen(fromText, toText) {
   if (fromText.trim() === '' || toText.trim() === '') return null;
   const a = parseNumber(fromText);
   const b = parseNumber(toText);
+  // веб: числа вне разумного предела не считаем (иначе spread() выделяет массив в миллионы элементов на каждый ввод)
+  if (a !== null && b !== null && (!Number.isSafeInteger(a) || !Number.isSafeInteger(b) || a > 10000 || b > 10000)) return { error: 'invalid' };
   return a !== null && b !== null ? evenDistribution(a, b) : { error: 'invalid' };
 }
 

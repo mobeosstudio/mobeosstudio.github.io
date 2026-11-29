@@ -14,11 +14,10 @@ interface Props { locale: Locale; slug?: string }
 const { locale, slug } = Astro.props;
 const ui = UI[locale];
 const dict = (app as Record<string, Record<string, string>>)[locale];
-const PLAY = 'https://play.google.com/store/apps/details?id=com.mobeos.knitmetry';
 type Photo = { src: string; thumb: string; width: number; height: number };
 type Schematic = { src: string; width: number; height: number } | null;
 const pieces = [...data.pieces].sort((a, b) => a.order - b.order);
-const nameOf = (p: (typeof pieces)[number]) => (p.name as Record<string, string>)[locale];
+const nameOf = (p: (typeof pieces)[number]) => (p.name as Record<string, string>)[locale] ?? (p.name as Record<string, string>).en;
 const blurbOf = (p: (typeof pieces)[number]) => ((p.blurb as Record<string, string>)[locale] ?? '').trim();
 const piece = slug ? pieces.find((p) => p.slug === slug) : undefined;
 const listPath = '/knitmetry/pieces';
@@ -28,8 +27,9 @@ const drawings = (dir?: string) => {
   return ['whole', 'parts'].map((kind) => {
     const lang = fs.existsSync(`public/media/pieces/${dir}/${kind}-${locale}.svg`) ? locale : 'en';
     const file = `public/media/pieces/${dir}/${kind}-${lang}.svg`;
-    const m = /viewBox="0 0 (\d+) (\d+)"/.exec(fs.readFileSync(file, 'utf8'))!;
-    return { src: `/media/pieces/${dir}/${kind}-${lang}.svg`, width: +m[1], height: +m[2] };
+    const m = /viewBox=["']\s*[\d.-]+[\s,]+[\d.-]+[\s,]+([\d.]+)[\s,]+([\d.]+)/.exec(fs.readFileSync(file, 'utf8'));
+    if (!m) throw new Error(`no viewBox in ${file}`);
+    return { src: `/media/pieces/${dir}/${kind}-${lang}.svg`, width: Math.round(+m[1]), height: Math.round(+m[2]) };
   });
 };
 const drawn = piece ? drawings((piece as { schematicDir?: string }).schematicDir) : [];
@@ -42,13 +42,13 @@ const drawn = piece ? drawings((piece as { schematicDir?: string }).schematicDir
 
     <div class="gallery">
       {(piece.photos as Photo[]).map((ph, i) => (
-        <img src={ph.src} width={ph.width} height={ph.height} alt={nameOf(piece)} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+        <img src={ph.src} width={ph.width} height={ph.height} alt={i === 0 ? nameOf(piece) : `${nameOf(piece)} (${i + 1})`} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
       ))}
     </div>
 
     {drawn.length > 0 ? (
       <figure class="schematic">
-        {drawn.map((d) => <img src={d.src} width={d.width} height={d.height} alt={nameOf(piece)} loading="lazy" decoding="async" />)}
+        {drawn.map((d, i) => <img src={d.src} width={d.width} height={d.height} alt={`${nameOf(piece)} (${i + 1}/${drawn.length})`} loading="lazy" decoding="async" />)}
       </figure>
     ) : piece.schematic ? (
       <figure class="schematic">
@@ -72,7 +72,7 @@ const drawn = piece ? drawings((piece as { schematicDir?: string }).schematicDir
       ) : null}
     </section>
 
-    <p class="cta"><p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} /></p>
+    <div class="cta"><p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} /></div>
   </article>
 ) : (
   <>
@@ -90,7 +90,7 @@ const drawn = piece ? drawings((piece as { schematicDir?: string }).schematicDir
         );
       })}
     </ul>
-    <p class="cta"><p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} /></p>
+    <div class="cta"><p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} /></div>
   </>
 )}
 <style>
@@ -113,5 +113,5 @@ const drawn = piece ? drawings((piece as { schematicDir?: string }).schematicDir
   .list li { margin: 3px 0; overflow-wrap: anywhere; }
   .cta { margin: 24px 0 0; }
   .cta-text { margin: 0 0 14px; max-width: 52ch; }
-  .cta { flex-direction: column; align-items: center; }
+  .cta { display: flex; flex-direction: column; align-items: center; text-align: center; }
 </style>
