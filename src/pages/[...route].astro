@@ -65,7 +65,7 @@ const PAGE_DESC: Record<string, string> = { '/': st.home.lead, '/about': clip(st
 const description = chartsText?.toolsSizeGridsHint || articleSummary || pieceBlurb || PAGE_DESC[page.path] || clip(st.home.knit_text);
 ---
 {bridgeRedirect
-? <html lang={locale}><head><meta charset="utf-8"><title>Knitmetry</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content={'0; url=' + bridgeRedirect}></head><body><a href={bridgeRedirect}>Knitmetry</a></body></html>
+? <html lang={locale}><head><meta charset="utf-8"><title>Knitmetry</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content={'0; url=' + bridgeRedirect}><script is:inline set:html={`var q=location.search.slice(1);location.replace(${JSON.stringify(bridgeRedirect)}+(q?'&'+q:''));`}></script></head><body><a href={bridgeRedirect}>Knitmetry</a></body></html>
 : <Layout locale={locale} path={page.path} title={title} description={description} alternates={articleLangs} article={article}>
   {page.path.startsWith('/knitmetry/pieces')
     ? <Pieces locale={locale} slug={pieceSlug} />
