@@ -29,11 +29,14 @@ LIMITS = {"title": 80, "body": 600, "label": 30, "alt": 120}
 MAX_IMG_BYTES = 300 * 1024
 MAX_IMG_SIDE = 2000
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,39}$")
-VER_RE = re.compile(r"^\d+\.\d+\.\d+$")
+VER_RE = re.compile(r"^\d{1,4}\.\d{1,4}\.\d{1,4}$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 ROUTE_RE = re.compile(r"^[A-Za-z0-9/_-]{1,60}$")
-PLAY_PKG_RE = re.compile(r"^[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+$")
-MARKUP_RE = re.compile(r"<[a-zA-Z/!]|\*\*|\[[^\]]*\]\([^)]*\)|&[a-z]+;")
+PLAY_PKG_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+$")  # as in the app (allow.ts)
+BAD_URL_CHARS = re.compile(r"[\s\x00-\x1f\x7f-\x9f\\]")
+BAD_TEXT_CHARS = re.compile(r"[\x00-\x09\x0b-\x1f\x7f]")
+MAX_TARGET = 300
+MARKUP_RE = re.compile(r"<[a-zA-Z/!?]|\*\*|\[[^\]]*\]\([^)]*\)|&[a-z]+;")
 
 
 def parse_date(s):
@@ -48,6 +51,9 @@ def parse_date(s):
 def check_https(url, hosts, where, errs):
     if not isinstance(url, str):
         errs.append(f"{where}: not a string")
+        return None
+    if not url or len(url) > MAX_TARGET or BAD_URL_CHARS.search(url):
+        errs.append(f"{where}: empty, longer than {MAX_TARGET}, or has spaces/control characters/backslash")
         return None
     p = urlparse(url)
     if p.scheme != "https" or p.hostname not in hosts or p.netloc != p.hostname or p.username or p.password:
@@ -82,6 +88,8 @@ def check_one_text(v, limit, where, allow_name, errs):
         if not isinstance(x, str) or not x.strip():
             errs.append(f"{w}: empty or not a string")
             continue
+        if BAD_TEXT_CHARS.search(x):
+            errs.append(f"{w}: control characters are not allowed (a line break is fine)")
         has_name = NAME in x
         rest = x.replace(NAME, "")
         if "{" in rest or "}" in rest:
@@ -93,7 +101,7 @@ def check_one_text(v, limit, where, allow_name, errs):
         if not k and has_name:
             errs.append(f"{w}: text with {NAME} needs the forms object {{\"n\": text without {NAME}, \"f\": .., \"m\": ..}} "
                         f"(without a name a {NAME} text is never shown)")
-        shown = len(x.replace(NAME, "x" * NAME_LEN))
+        shown = len(x.strip().replace(NAME, "x" * NAME_LEN))
         if shown > limit:
             errs.append(f"{w}: {shown} chars (with a {NAME_LEN}-char name), limit {limit}")
         if MARKUP_RE.search(rest):
