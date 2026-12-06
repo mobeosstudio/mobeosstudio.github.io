@@ -1,5 +1,6 @@
 ---
 import PlayBadge from './PlayBadge.astro';
+import Related from './Related.astro';
 import cta from '../i18n/cta.json';
 // «Patterns / pieces» section: the list of the app's garments (cards) and one page per garment.
 // Data: src/data/pieces.json (id, slug, photos, optional schematic, per-language name and blurb);
@@ -72,6 +73,7 @@ const drawn = piece ? drawings((piece as { schematicDir?: string }).schematicDir
       ) : null}
     </section>
 
+    <Related locale={locale} only={['how-to-measure']} />
     <div class="cta"><p class="cta-text">{(cta as Record<string, string>)[locale]}</p><PlayBadge locale={locale} /></div>
   </article>
 ) : (

@@ -2,6 +2,7 @@
 import { articlesFor, renderArticle } from '../data/articles.js';
 import { href } from '../i18n/locales';
 import app from '../i18n/articles.app.json';
+import Related from './Related.astro';
 interface Props { locale: string; id?: string }
 const { locale, id } = Astro.props;
 const t = (app as Record<string, Record<string, string>>)[locale] ?? app.en;
@@ -14,6 +15,7 @@ const body = article ? renderArticle(article.id, locale) : '';
     <p class="muted"><a href={href(locale, '/knitmetry/articles')}>← {t.learnArticlesAll}</a></p>
     <h1>{article.title[locale]}</h1>
     <div class="prose" set:html={body} />
+    <Related locale={locale} exclude={article.id} />
   </article>
 ) : (
   <section>
