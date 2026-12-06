@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "test-notice-1",
+      "start": "2026-01-01T00:00:00Z",
+      "end": "2036-01-01T00:00:00Z",
+      "title": {
+        "en": "Test notice",
+        "en-US": "Test notice",
+        "en-GB": "Test notice",
+        "ru": "Пробное уведомление",
+        "uk": "Пробне сповіщення",
+        "de": "Testmitteilung",
+        "fr": "Notification de test",
+        "es": "Aviso de prueba",
+        "it": "Avviso di prova",
+        "pl": "Powiadomienie testowe",
+        "pt": "Aviso de teste",
+        "nb": "Testvarsel",
+        "nl": "Testmelding",
+        "tr": "Test bildirimi",
+        "fi": "Testi-ilmoitus",
+        "ja": "テスト通知"
+      },
+      "body": {
+        "en": "This is a test notice from Mobeos Studio. If you can read it, the notice window works. You can close it.",
+        "en-US": "This is a test notice from Mobeos Studio. If you can read it, the notice window works. You can close it.",
+        "en-GB": "This is a test notice from Mobeos Studio. If you can read it, the notice window works. You can close it.",
+        "ru": "Это пробное уведомление от Mobeos Studio. Если вы его читаете, окно уведомлений работает. Его можно закрыть.",
+        "uk": "Це пробне сповіщення від Mobeos Studio. Якщо ви його читаєте, вікно сповіщень працює. Його можна закрити.",
+        "de": "Dies ist eine Testmitteilung von Mobeos Studio. Wenn du sie lesen kannst, funktioniert das Mitteilungsfenster. Du kannst es schließen.",
+        "fr": "Ceci est une notification de test de Mobeos Studio. Si vous la lisez, la fenêtre de notifications fonctionne. Vous pouvez la fermer.",
+        "es": "Este es un aviso de prueba de Mobeos Studio. Si puedes leerlo, la ventana de avisos funciona. Puedes cerrarla.",
+        "it": "Questo è un avviso di prova di Mobeos Studio. Se riesci a leggerlo, la finestra degli avvisi funziona. Puoi chiuderla.",
+        "pl": "To jest testowe powiadomienie od Mobeos Studio. Jeśli je widzisz, okno powiadomień działa. Możesz je zamknąć.",
+        "pt": "Este é um aviso de teste da Mobeos Studio. Se você consegue lê-lo, a janela de avisos funciona. Pode fechá-la.",
+        "nb": "Dette er et testvarsel fra Mobeos Studio. Hvis du kan lese det, fungerer varselvinduet. Du kan lukke det.",
+        "nl": "Dit is een testmelding van Mobeos Studio. Als je dit kunt lezen, werkt het meldingsvenster. Je kunt het sluiten.",
+        "tr": "Bu, Mobeos Studio'dan bir test bildirimidir. Bunu okuyabiliyorsanız bildirim penceresi çalışıyor demektir. Kapatabilirsiniz.",
+        "fi": "Tämä on Mobeos Studion testi-ilmoitus. Jos voit lukea tämän, ilmoitusikkuna toimii. Voit sulkea sen.",
+        "ja": "これは Mobeos Studio からのテスト通知です。このメッセージが読めれば、通知ウィンドウは正常に動作しています。閉じて構いません。"
+      },
+      "image": {
+        "url": "https://mobeosstudio.com/knitmetry/notices/img/test.png",
+        "w": 512,
+        "h": 512,
+        "alt": {
+          "en": "Knitmetry yarn ball icon",
+          "en-US": "Knitmetry yarn ball icon",
+          "en-GB": "Knitmetry yarn ball icon",
+          "ru": "Значок Knitmetry: клубок пряжи",
+          "uk": "Значок Knitmetry: клубок пряжі",
+          "de": "Knitmetry-Symbol: Wollknäuel",
+          "fr": "Icône Knitmetry : pelote de laine",
+          "es": "Icono de Knitmetry: ovillo de lana",
+          "it": "Icona di Knitmetry: gomitolo di lana",
+          "pl": "Ikona Knitmetry: kłębek wełny",
+          "pt": "Ícone do Knitmetry: novelo de lã",
+          "nb": "Knitmetry-ikon: garnnøste",
+          "nl": "Knitmetry-pictogram: bol wol",
+          "tr": "Knitmetry simgesi: yün yumağı",
+          "fi": "Knitmetry-kuvake: lankakerä",
+          "ja": "Knitmetry のアイコン：毛糸玉"
+        }
+      },
+      "button": {
+        "label": {
+          "en": "Open Knitmetry page",
+          "en-US": "Open Knitmetry page",
+          "en-GB": "Open Knitmetry page",
+          "ru": "Открыть страницу Knitmetry",
+          "uk": "Відкрити сторінку Knitmetry",
+          "de": "Knitmetry-Seite öffnen",
+          "fr": "Ouvrir la page Knitmetry",
+          "es": "Abrir la página de Knitmetry",
+          "it": "Apri la pagina di Knitmetry",
+          "pl": "Otwórz stronę Knitmetry",
+          "pt": "Abrir a página do Knitmetry",
+          "nb": "Åpne Knitmetry-siden",
+          "nl": "Knitmetry-pagina openen",
+          "tr": "Knitmetry sayfasını aç",
+          "fi": "Avaa Knitmetry-sivu",
+          "ja": "Knitmetry のページを開く"
+        },
+        "action": "url",
+        "target": "https://mobeosstudio.com/knitmetry/"
+      }
+    }
+  ]
+}

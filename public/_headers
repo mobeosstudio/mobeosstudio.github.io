@@ -2,6 +2,9 @@
   X-Robots-Tag: noindex, nofollow
 /articles/*
   X-Robots-Tag: noindex
+/knitmetry/notices/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=600
 /*
   Strict-Transport-Security: max-age=31536000
   X-Frame-Options: SAMEORIGIN
