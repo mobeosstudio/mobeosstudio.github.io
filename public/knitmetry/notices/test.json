@@ -86,6 +86,69 @@
         "action": "url",
         "target": "https://mobeosstudio.com/knitmetry/"
       }
+    },
+    {
+      "id": "test-notice-2",
+      "start": "2026-12-01T00:00:00Z",
+      "end": "2036-01-01T00:00:00Z",
+      "title": {
+        "en": "Test notice 2",
+        "ru": "Пробное уведомление 2",
+        "uk": "Пробне сповіщення 2",
+        "de": "Testmitteilung 2",
+        "fr": "Notification de test 2",
+        "es": "Aviso de prueba 2",
+        "it": "Avviso di prova 2",
+        "pl": "Powiadomienie testowe 2",
+        "pt": "Aviso de teste 2",
+        "nb": "Testvarsel 2",
+        "nl": "Testmelding 2",
+        "tr": "Test bildirimi 2",
+        "fi": "Testi-ilmoitus 2",
+        "ja": "テスト通知 2",
+        "en-US": "Test notice 2",
+        "en-GB": "Test notice 2"
+      },
+      "body": {
+        "en": "A second test notice, without a picture but with a button. Seen only in test builds.",
+        "ru": "Второе пробное уведомление: без картинки, с кнопкой. Его видят только тестовые сборки.",
+        "uk": "Друге пробне сповіщення: без картинки, з кнопкою. Його бачать лише тестові збірки.",
+        "de": "Eine zweite Testmitteilung, ohne Bild, aber mit Schaltfläche. Nur in Testversionen sichtbar.",
+        "fr": "Deuxième notification de test, sans image mais avec un bouton. Visible uniquement dans les versions de test.",
+        "es": "Un segundo aviso de prueba, sin imagen pero con botón. Solo se ve en versiones de prueba.",
+        "it": "Un secondo avviso di prova, senza immagine ma con un pulsante. Visibile solo nelle versioni di test.",
+        "pl": "Drugie powiadomienie testowe: bez obrazka, z przyciskiem. Widoczne tylko w wersjach testowych.",
+        "pt": "Um segundo aviso de teste, sem imagem, mas com botão. Visível apenas em versões de teste.",
+        "nb": "Et andre testvarsel, uten bilde, men med knapp. Vises bare i testversjoner.",
+        "nl": "Een tweede testmelding, zonder afbeelding maar met een knop. Alleen zichtbaar in testversies.",
+        "tr": "İkinci test bildirimi: resimsiz, ama düğmeli. Yalnızca test sürümlerinde görünür.",
+        "fi": "Toinen testi-ilmoitus ilman kuvaa mutta painikkeella. Näkyy vain testiversioissa.",
+        "ja": "2つ目のテスト通知です。画像はなく、ボタンのみ付いています。テスト版でのみ表示されます。",
+        "en-US": "A second test notice, without a picture but with a button. Seen only in test builds.",
+        "en-GB": "A second test notice, without a picture but with a button. Seen only in test builds."
+      },
+      "button": {
+        "label": {
+          "en": "Open Knitmetry page",
+          "en-US": "Open Knitmetry page",
+          "en-GB": "Open Knitmetry page",
+          "ru": "Открыть страницу Knitmetry",
+          "uk": "Відкрити сторінку Knitmetry",
+          "de": "Knitmetry-Seite öffnen",
+          "fr": "Ouvrir la page Knitmetry",
+          "es": "Abrir la página de Knitmetry",
+          "it": "Apri la pagina di Knitmetry",
+          "pl": "Otwórz stronę Knitmetry",
+          "pt": "Abrir a página do Knitmetry",
+          "nb": "Åpne Knitmetry-siden",
+          "nl": "Knitmetry-pagina openen",
+          "tr": "Knitmetry sayfasını aç",
+          "fi": "Avaa Knitmetry-sivu",
+          "ja": "Knitmetry のページを開く"
+        },
+        "action": "url",
+        "target": "https://mobeosstudio.com/knitmetry/size-charts/"
+      }
     }
   ]
 }
