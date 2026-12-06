@@ -23,6 +23,7 @@ ALLOWED_KEYS = set(NON_EN) | {"en", "en-US", "en-GB"}
 HOSTS = {"mobeosstudio.com", "mobeosstudio.github.io", "play.google.com"}
 IMG_HOSTS = {"mobeosstudio.com", "mobeosstudio.github.io"}
 ACTIONS = {"url", "play", "screen"}
+ROUTES = {"home", "projects", "learn", "tools", "settings", "about", "motifs", "size-grids"}  # the app's own allow-list
 MAX_ITEMS = 20
 LIMITS = {"title": 80, "body": 600, "label": 30, "alt": 120}
 MAX_IMG_BYTES = 300 * 1024
@@ -49,14 +50,14 @@ def check_https(url, hosts, where, errs):
         errs.append(f"{where}: not a string")
         return None
     p = urlparse(url)
-    if p.scheme != "https" or p.hostname not in hosts or p.username or p.password:
+    if p.scheme != "https" or p.hostname not in hosts or p.netloc != p.hostname or p.username or p.password:
         errs.append(f"{where}: must be https on {sorted(hosts)}: {url!r}")
         return None
     return p
 
 
 NAME = "{name}"
-NAME_LEN = 15  # length counted for {name} (the app allows names up to 30; a typical one is shorter)
+NAME_LEN = 30  # the app counts {name} as a 30-character name (its maximum) and drops the notice if a limit is exceeded
 FORMS = {"f", "m", "n"}
 
 
@@ -172,8 +173,8 @@ def check_button(btn, where, errs, warns):
     elif action == "play":
         if not (PLAY_PKG_RE.match(target) or check_https(target, {"play.google.com"}, f"{where}.button.target", [])):
             errs.append(f"{where}.button.target: a package id or an https://play.google.com link")
-    elif action == "screen" and not ROUTE_RE.match(target):
-        errs.append(f"{where}.button.target: route name expected (the app checks it against its own list)")
+    elif action == "screen" and target not in ROUTES:
+        errs.append(f"{where}.button.target: route must be one of {sorted(ROUTES)} (the app's list)")
 
 
 def check_item(it, idx, ids, errs, warns):
