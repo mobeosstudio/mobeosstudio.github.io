@@ -24,6 +24,10 @@ A change goes live in the app within ~10 minutes of the deploy.
 - Language keys: `ru uk de fr es it pl pt nb nl tr fi ja` and `en` (also `en-US`, `en-GB` when they differ). The app picks its language, else `en`.
   All 15 app languages, or at least `en`; a text without `en` and not complete fails the check.
 - Plain text only (no HTML, no markdown). Limits: title 80, body 600, button label 30, image alt 120 characters; up to 20 items.
+- Addressing by name: `title`, `body` and button `label` may contain `{name}` (the name the person gave the app, stored on the phone only).
+  A language value is then an object `{"f": "...", "m": "...", "n": "..."}` (female / male / not specified-or-no name); a plain string is also fine when it has no `{name}`.
+  Rules the check enforces: a text with `{name}` must be in the object form; `n` is required and has no `{name}`; no other `{...}` in texts; `{name}` counts as 15 characters toward the limits; not allowed in `image.alt`.
+  The app picks: name given → form by gender, else `n`; no name → `n`. A `{name}` text is never shown without a name.
 - `start`/`end` — UTC, `YYYY-MM-DDTHH:MM:SSZ`; `minApp`/`maxApp` — `x.y.z`, optional. `id` — `a-z 0-9 -`, up to 40, never reused (shown once per id).
 - Image: ≤300 KB, side ≤2000, `w`/`h` must match the file; hosts mobeosstudio.com / mobeosstudio.github.io only. If it fails to load the app shows the notice without it.
 - Button `action`: `url` (https on mobeosstudio.com, mobeosstudio.github.io, play.google.com), `play` (package id or play.google.com link), `screen` (an app route name; the app keeps its own allow-list).

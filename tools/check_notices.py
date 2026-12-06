@@ -55,7 +55,51 @@ def check_https(url, hosts, where, errs):
     return p
 
 
-def check_texts(obj, field, limit, where, errs, warns, required=True):
+NAME = "{name}"
+NAME_LEN = 15  # length counted for {name} (the app allows names up to 30; a typical one is shorter)
+FORMS = {"f", "m", "n"}
+
+
+def check_one_text(v, limit, where, allow_name, errs):
+    """One language value: a string, or (title/body/label only) {"f":..,"m":..,"n":..} for the addressing-by-name forms."""
+    if isinstance(v, dict):
+        if not allow_name:
+            errs.append(f"{where}: forms {{f,m,n}} are only for title, body and button label")
+            return
+        bad = set(v) - FORMS
+        if bad:
+            errs.append(f"{where}: unknown form keys {sorted(bad)} (allowed f, m, n)")
+        if "n" not in v:
+            errs.append(f"{where}: forms need 'n' (no name / not specified)")
+        parts = {k: x for k, x in v.items() if k in FORMS}
+        if not parts:
+            return
+    else:
+        parts = {"": v}
+    for k, x in parts.items():
+        w = f"{where}.{k}" if k else where
+        if not isinstance(x, str) or not x.strip():
+            errs.append(f"{w}: empty or not a string")
+            continue
+        has_name = NAME in x
+        rest = x.replace(NAME, "")
+        if "{" in rest or "}" in rest:
+            errs.append(f"{w}: only the {NAME} placeholder is allowed in braces")
+        if has_name and not allow_name:
+            errs.append(f"{w}: {NAME} is not allowed here")
+        if has_name and k == "n":
+            errs.append(f"{w}: the 'n' form (no name) must not contain {NAME}")
+        if not k and has_name:
+            errs.append(f"{w}: text with {NAME} needs the forms object {{\"n\": text without {NAME}, \"f\": .., \"m\": ..}} "
+                        f"(without a name a {NAME} text is never shown)")
+        shown = len(x.replace(NAME, "x" * NAME_LEN))
+        if shown > limit:
+            errs.append(f"{w}: {shown} chars (with a {NAME_LEN}-char name), limit {limit}")
+        if MARKUP_RE.search(rest):
+            errs.append(f"{w}: HTML/markdown is not allowed")
+
+
+def check_texts(obj, field, limit, where, errs, warns, required=True, allow_name=True):
     """A {lang: text} map. Needs en, or every app language (en-US + en-GB count as English)."""
     if not isinstance(obj, dict) or not obj:
         if required:
@@ -64,13 +108,8 @@ def check_texts(obj, field, limit, where, errs, warns, required=True):
     for k, v in obj.items():
         if k not in ALLOWED_KEYS:
             errs.append(f"{where}.{field}.{k}: unknown language key (allowed: {sorted(ALLOWED_KEYS)})")
-        elif not isinstance(v, str) or not v.strip():
-            errs.append(f"{where}.{field}.{k}: empty or not a string")
         else:
-            if len(v) > limit:
-                errs.append(f"{where}.{field}.{k}: {len(v)} chars, limit {limit}")
-            if MARKUP_RE.search(v):
-                errs.append(f"{where}.{field}.{k}: HTML/markdown is not allowed")
+            check_one_text(v, limit, f"{where}.{field}.{k}", allow_name, errs)
     english = "en" in obj or ("en-US" in obj and "en-GB" in obj)
     missing = [k for k in NON_EN if k not in obj]
     if not english and missing:
@@ -112,7 +151,7 @@ def check_image(img, where, errs, warns):
         v = img.get(k)
         if not isinstance(v, int) or isinstance(v, bool) or not 16 <= v <= MAX_IMG_SIDE:
             errs.append(f"{where}.image.{k}: integer 16..{MAX_IMG_SIDE} required")
-    check_texts(img.get("alt"), "alt", LIMITS["alt"], f"{where}.image", errs, warns)
+    check_texts(img.get("alt"), "alt", LIMITS["alt"], f"{where}.image", errs, warns, allow_name=False)
 
 
 def check_button(btn, where, errs, warns):
