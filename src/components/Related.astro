@@ -1,0 +1,24 @@
+---
+// Internal links for readers and crawlers: articles (their own translated titles), size charts, tools. No new strings to translate.
+import { articlesFor } from '../data/articles.js';
+import { href, UI, type Locale } from '../i18n/locales';
+import sizeText from '../data/sizeGridsText.json';
+interface Props { locale: Locale; exclude?: string; only?: string[] }
+const { locale, exclude, only } = Astro.props;
+const ui = UI[locale];
+const chartsLabel = (sizeText as Record<string, Record<string, string>>)[locale]?.toolsSizeGridsCard;
+const arts = articlesFor(locale).filter((a) => a.id !== exclude && (!only || only.includes(a.id)));
+const links = [
+  ...arts.map((a) => ({ to: href(locale, `/knitmetry/articles/${a.id}`), label: a.title[locale] as string })),
+  ...(chartsLabel ? [{ to: href(locale, '/knitmetry/size-charts'), label: chartsLabel }] : []),
+  { to: href(locale, '/knitmetry/tools'), label: ui.tools },
+];
+---
+<nav class="related" aria-label={ui.articles}>
+  <ul>{links.map((l) => <li><a href={l.to}>{l.label}</a></li>)}</ul>
+</nav>
+<style>
+  .related { margin: 28px 0 0; padding-top: 16px; border-top: 1px solid var(--border); }
+  .related ul { margin: 0; padding-left: 20px; }
+  .related li { margin: 6px 0; overflow-wrap: anywhere; }
+</style>
