@@ -219,6 +219,26 @@ def check_item(it, idx, ids, errs, warns):
         check_image(it["image"], where, errs, warns)
     if "button" in it:
         check_button(it["button"], where, errs, warns)
+    known_window_issues(it, where, warns)
+
+
+# Defects of the notice window in app 1.2.0 (release, 07.12), fixed in 1.3.0; until then a notice must work around them.
+SHORT_BODY_WITH_IMAGE = 110  # chars: with a picture the window shows only ~3 lines, the rest hides behind a silent scroll
+
+
+def known_window_issues(it, where, warns):
+    texts = [it.get("title"), it.get("body")] + [(it.get("button") or {}).get("label"), (it.get("image") or {}).get("alt")]
+    partial = [m for m in texts if isinstance(m, dict) and m and any(k not in m for k in NON_EN)]
+    if partial:
+        warns.append(f"{where}: not all 15 languages in every text -> on fallback to English the 'Understood' button stays in the "
+                     f"app language and the window is mixed (app 1.2.0 issue; give all 15 languages)")
+    body = it.get("body")
+    if isinstance(it.get("image"), dict) and isinstance(body, dict):
+        long_ = [k for k, v in body.items() if isinstance(v, (str, dict))
+                 and max([len(s) for s in ([v] if isinstance(v, str) else v.values()) if isinstance(s, str)] or [0]) > SHORT_BODY_WITH_IMAGE]
+        if long_:
+            warns.append(f"{where}: image + body longer than {SHORT_BODY_WITH_IMAGE} chars in {long_}: the window shows ~3 lines, "
+                         f"the rest is hidden behind a silent scroll (app 1.2.0 issue; shorten the text or drop the image)")
 
 
 def check_file(path):

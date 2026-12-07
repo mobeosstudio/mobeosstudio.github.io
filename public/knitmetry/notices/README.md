@@ -39,3 +39,8 @@ A change goes live in the app within ~10 minutes of the deploy.
 3. Edit `v1.json`, run `python tools/check_notices.py` (the build runs it too and fails on any error).
 4. **Menu to Lyosha before the deploy** (it is a publication), then push `astro-site`, wait for the Cloudflare deploy and open the live file.
 5. To withdraw a notice: remove the item (or set `end` in the past), same menu and deploy.
+
+## Known window issues in app 1.2.0 (release, 07.12; fixed in 1.3.0)
+Until people update, every notice in `v1.json` must work around two defects (the check warns about both):
+- **All 15 languages in every text** (title, body, button label, image alt). With a fallback to English the "Understood" button stays in the app language and the window comes out mixed.
+- **Picture + long text:** with a picture the window shows only ~3 lines of the body, the rest hides behind a scroll with no hint. Use no picture, or a very short text (the check warns above 110 characters).
