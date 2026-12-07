@@ -49,3 +49,18 @@ footer a { color: var(--muted); }
 .social a { display: inline-flex; padding: 6px; }
 .social a:hover, .social a:focus-visible { color: var(--accent, currentColor); }
 @media (min-width: 640px) { .hero { padding: 48px 40px; } .card { padding: 28px; } .units { flex-direction: row; gap: 24px; } }
+
+/* Brand style (BRAND_STYLE.md 07.12): Nunito from our own files, knitted edge. The wordmark stays Georgia. Same as src/styles/knit.css. */
+@font-face { font-family: "Nunito"; font-weight: 600; font-style: normal; font-display: swap; src: url(/fonts/nunito-600SemiBold.woff) format("woff"); }
+@font-face { font-family: "Nunito"; font-weight: 700; font-style: normal; font-display: swap; src: url(/fonts/nunito-700Bold.woff) format("woff"); }
+@font-face { font-family: "Nunito"; font-weight: 800; font-style: normal; font-display: swap; src: url(/fonts/nunito-800ExtraBold.woff) format("woff"); }
+:root {
+  --sans: "Nunito", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Nunito", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+body { font-weight: 600; overflow-x: hidden; }
+h1, h2 { font-weight: 800; }
+.brand { font-family: Georgia, "Noto Serif", "Times New Roman", serif; }
+.knit-edge { height: 28px; background: url(/knitmetry/knit-edge.png) repeat-x 0 0 / 36.5px 28px; }
+.knit-edge-foot { transform: scaleY(-1); width: 100vw; margin: 40px 0 0 calc(50% - 50vw); }
+@media (prefers-color-scheme: dark) { .knit-edge { filter: brightness(.92); } }
