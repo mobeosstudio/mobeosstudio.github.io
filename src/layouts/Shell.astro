@@ -52,6 +52,7 @@ const OG_LOCALE: Record<string, string> = { en: 'en_US', ru: 'ru_RU', uk: 'uk_UA
   <slot name="head" />
 </head>
 <body>
+  {theme === 'knit' && <div class="knit-edge" aria-hidden="true"></div>}
   <div class="wrap">
     <header class="top">
       <a class="brand" href={homeHref}>
@@ -70,6 +71,7 @@ const OG_LOCALE: Record<string, string> = { en: 'en_US', ru: 'ru_RU', uk: 'uk_UA
       </details>
     </header>
     <main><slot /></main>
+    {theme === 'knit' && <div class="knit-edge knit-edge-foot" aria-hidden="true"></div>}
     <footer>
       <a href="/privacy">{ui.privacy}</a> · <a href={href(locale, '/contact')}>{ui.contact}</a> · © Mobeos Studio
       <div class="soc"><Social /></div>

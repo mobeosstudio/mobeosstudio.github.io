@@ -8,3 +8,20 @@
 @media (prefers-color-scheme: dark) {
   :root { --bg: #161114; --surface: #21191D; --text: #F3E9EE; --muted: #BBA8B2; --border: #40323A; --accent: #EE97BF; --on-accent: #33101F; }
 }
+
+/* Стиль Knitmetry (BRAND_STYLE.md 07.12): шрифт Nunito (свои файлы, OFL, без CDN) и вязаный край как на баннере Play.
+   Вордмарк «Knitmetry» в шапке остаётся Georgia (логотип). Страницы студии этот файл не грузят. */
+@font-face { font-family: "Nunito"; font-weight: 600; font-style: normal; font-display: swap; src: url(/fonts/nunito-600SemiBold.woff) format("woff"); }
+@font-face { font-family: "Nunito"; font-weight: 700; font-style: normal; font-display: swap; src: url(/fonts/nunito-700Bold.woff) format("woff"); }
+@font-face { font-family: "Nunito"; font-weight: 800; font-style: normal; font-display: swap; src: url(/fonts/nunito-800ExtraBold.woff) format("woff"); }
+html[data-theme="knit"] {
+  --sans: "Nunito", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Nunito", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+html[data-theme="knit"] body { font-weight: 600; }
+html[data-theme="knit"] h1, html[data-theme="knit"] h2 { font-weight: 800; }
+html[data-theme="knit"] .brand { font-family: Georgia, "Noto Serif", "Times New Roman", serif; }
+/* Полотно: 28 px (правило 24-32), тайл из brand/video/promo_assets/bg_light_top_row.png до тайла Визуала */
+.knit-edge { height: 28px; background: url(/knitmetry/knit-edge.png) repeat-x 0 0 / 36.5px 28px; }
+.knit-edge-foot { transform: scaleY(-1); width: 100vw; margin: 40px 0 0 calc(50% - 50vw); }
+@media (prefers-color-scheme: dark) { .knit-edge { filter: brightness(.92); } }
