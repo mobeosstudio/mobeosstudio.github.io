@@ -149,53 +149,6 @@
         "action": "url",
         "target": "https://mobeosstudio.com/knitmetry/size-charts/"
       }
-    },
-    {
-      "id": "hello-2026-12",
-      "start": "2026-12-07T00:00:00Z",
-      "end": "2027-02-05T00:00:00Z",
-      "minApp": "1.2.0",
-      "title": {
-        "ru": {
-          "f": "Рады, что вы с нами, {name}!",
-          "m": "Рады, что вы с нами, {name}!",
-          "n": "Рады, что вы с нами"
-        },
-        "en": {
-          "f": "We're glad you're here, {name}!",
-          "m": "We're glad you're here, {name}!",
-          "n": "We're glad you're here"
-        },
-        "de": {
-          "f": "Schön, dass du da bist, {name}!",
-          "m": "Schön, dass du da bist, {name}!",
-          "n": "Schön, dass du da bist"
-        }
-      },
-      "body": {
-        "ru": "Мы — Mobeos, маленькая студия, и делаем Knitmetry для тех, кто вяжет. Каждую неделю выходит обновление: новые изделия, уроки, удобные мелочи. Расчёты и счёт рядов берём на себя, а вам остаётся самое приятное — вязать.\n\nНам важно, чтобы вязать с Knitmetry было как можно удобнее. Напишите, что понравилось, что неудобно и чего не хватает, — мы читаем каждый отзыв и по ним решаем, что улучшить.",
-        "en": "We're Mobeos, a small studio, and we make Knitmetry for people who knit. Every week there's an update: new patterns, lessons, little conveniences. We do the maths and count the rows, so you're left with the best part — knitting.\n\nWe want knitting with Knitmetry to be as comfortable as it can be. Tell us what you like, what gets in your way and what's missing — we read every review and use them to decide what to improve.",
-        "de": "Wir sind Mobeos, ein kleines Studio, und machen Knitmetry für alle, die stricken. Jede Woche gibt es ein Update: neue Modelle, Lektionen, kleine Erleichterungen. Rechnen und Reihenzählen übernehmen wir – dir bleibt das Schönste: das Stricken.\n\nUns ist wichtig, dass Stricken mit Knitmetry so bequem wie möglich ist. Schreib uns, was dir gefällt, was stört und was fehlt – wir lesen jede Bewertung und entscheiden danach, was wir verbessern."
-      },
-      "image": {
-        "url": "https://mobeosstudio.com/knitmetry/notices/img/hello-2026-12.png",
-        "w": 512,
-        "h": 512,
-        "alt": {
-          "ru": "Клубок Knitmetry",
-          "en": "Knitmetry yarn ball",
-          "de": "Knitmetry-Wollknäuel"
-        }
-      },
-      "button": {
-        "label": {
-          "ru": "Написать отзыв",
-          "en": "Leave a review",
-          "de": "Bewertung schreiben"
-        },
-        "action": "play",
-        "target": "com.mobeos.knitmetry"
-      }
     }
   ]
 }
